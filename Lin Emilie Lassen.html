@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<title>Lin Emilie Lassen</title>
+<meta name="claude:search" content="A personal website homepage for a product leader who cares about human agency. Visitors push a giant orange-red ball and each push shows one career chapter. The page also has a circle that visitors pull past its limit, four product demos, working principles, a puppet podcast with a vote, a bio, and contact. Sky blue, oxblood, tomato, and pink. Also known as a portfolio or personal site.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400..900&display=swap">
+<style>
+:root{color-scheme:light;--sky:#A9D6F5;--deep:#3B0B1B;--hot:#FF4A22;--pink:#FFB9D2;--white:#FFFFFF;--font-sans:"Schibsted Grotesk","Helvetica Neue",Arial,sans-serif}
+body{margin:0;background:var(--sky);overflow-x:clip}html{scroll-behavior:smooth}
+.pad{padding-inline:clamp(18px,3.4vw,52px)}
+h1,.shout{margin:0;font-weight:900;letter-spacing:-.045em;line-height:.88}
+.shout{font-size:clamp(50px,9vw,136px);text-wrap:balance}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+.s{display:block;text-wrap:pretty}.l{display:block;white-space:nowrap}
+/* Lin Emilie Lassen. Two shapes: a ball and a bar. The ball moves, the words do not. */
+.lin{font-family:var(--font-sans);color:var(--deep);-webkit-font-smoothing:antialiased}
+.lin *{box-sizing:border-box}
+.ball{display:block;overflow:visible}
+.ball .hot{fill:var(--ball,var(--hot))}.ball .ink{fill:var(--ball-ink,var(--deep))}.ball .alt{fill:var(--ball-alt,var(--pink))}
+.ball .eye{fill:var(--white)}.ball .bar{fill:var(--ball-bar,var(--deep))}.ball .hole{fill:var(--w-bg,var(--sky))}
+.ball .rule{fill:none;stroke:var(--ball-ink,var(--deep))}
+
+/* Ball button: the ball rolls to the far end when you reach for it */
+.push{--d:36px;position:relative;display:inline-flex;align-items:center;min-height:52px;padding:0 26px 0 56px;border:0;border-radius:999px;background:var(--deep);color:var(--white);font:700 17px/1 var(--font-sans);text-decoration:none;cursor:pointer;overflow:hidden}
+.push::before{content:"";position:absolute;left:8px;top:8px;width:var(--d);height:var(--d);border-radius:50%;background:radial-gradient(ellipse 5.5px 9.5px at center,var(--deep) 96%,#0000 100%),var(--hot);transition:left .45s cubic-bezier(.3,1.3,.5,1),transform .45s cubic-bezier(.3,1.3,.5,1)}
+.push span{transition:transform .45s cubic-bezier(.3,1.3,.5,1)}
+.push:active::before{left:calc(100% - var(--d) - 8px);transform:rotate(360deg)}.push:active span{transform:translateX(-30px)}
+@media(hover:hover){.push:hover::before{left:calc(100% - var(--d) - 8px);transform:rotate(360deg)}.push:hover span{transform:translateX(-30px)}}
+.quiet{display:inline-flex;align-items:center;min-height:52px;padding:0 24px;border:2px solid currentColor;border-radius:999px;background:none;color:inherit;font:700 17px/1 var(--font-sans);text-decoration:none;cursor:pointer}
+@media(hover:hover){.quiet:hover{background:var(--deep);border-color:var(--deep);color:var(--white)}}
+.lin [hidden]{display:none!important}
+@media(hover:hover){.floor .quiet:hover{background:var(--white);border-color:var(--white);color:var(--deep)}}
+.lin :focus-visible{outline:3px solid var(--deep);outline-offset:3px}
+.floor :focus-visible,.dark :focus-visible{outline-color:var(--white)}
+
+/* Stage: one big ball on one floor */
+.stage{position:relative;overflow:hidden;background:var(--sky)}
+.stage>.roller{position:absolute;left:0;bottom:0;width:calc(var(--r)*2);height:calc(var(--r)*2);cursor:grab;touch-action:pan-y;will-change:transform}
+.stage>.roller:active{cursor:grabbing}
+.floor{background:var(--deep);color:var(--white)}
+.floor .cap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:18px 40px}
+.floor .cap h2{margin:0 0 4px;font-size:22px;line-height:1.2;font-weight:800;text-wrap:balance}
+.floor .cap p{margin:0;font-size:18px;line-height:1.45;max-width:46ch;color:var(--pink)}
+.floor .keys{display:flex;gap:10px}
+.floor .push{background:var(--pink);color:var(--deep)}.floor .push::before{background:radial-gradient(ellipse 5.5px 9.5px at center,var(--pink) 96%,#0000 100%),var(--hot)}
+
+/* World: a product keeps its own colours, the site keeps the shape */
+.world{position:relative;display:flex;flex-direction:column;min-height:560px;padding:28px 26px 26px;overflow:hidden;background:var(--w-bg);color:var(--w-ink);text-decoration:none}
+.world h3{margin:0;font-size:34px;line-height:1.02;font-weight:900;letter-spacing:-.025em;max-width:12ch;text-wrap:balance;position:relative;z-index:1}
+.world p{margin:14px 0 0;font-size:17px;line-height:1.45;max-width:34ch;position:relative;z-index:1}
+.world b{position:relative;z-index:1;margin-top:auto;align-self:flex-start;padding:14px 20px;border-radius:999px;background:var(--w-btn);color:var(--w-btn-ink);font-size:17px;line-height:1.1;font-weight:700}
+.world .art{position:absolute;right:-19%;bottom:-6%;width:86%;transition:transform .9s cubic-bezier(.3,1.1,.5,1)}
+@media(hover:hover){.world:hover .art{transform:translateX(-22%) rotate(-62deg)}}
+.world:focus-visible{outline-offset:-6px;outline-color:currentColor}
+
+/* Belief: a statement, its proof, and one small drawing standing on the rule */
+.belief{display:grid;grid-template-columns:minmax(0,1fr);gap:8px 48px;align-items:end;border-bottom:4px solid var(--deep);padding-top:44px}
+.belief h3{margin:0;font-size:clamp(38px,5.6vw,80px);line-height:.95;font-weight:900;letter-spacing:-.035em;text-wrap:balance}
+.belief p{margin:0;font-size:18px;line-height:1.5;max-width:44ch}
+.belief>div{padding-bottom:28px;display:grid;gap:14px}
+.belief svg{display:block;width:min(66%,300px);height:auto;margin-left:auto}
+@media(min-width:760px){.belief{grid-template-columns:minmax(0,1fr) 300px}.belief svg{width:100%}}
+
+/* Reach: one circle that outgrows its old limit when someone pulls its edge */
+.reach{display:flex;flex-direction:column}
+.reach .field{position:relative;flex:1;min-height:360px;background:var(--sky);overflow:hidden;container-type:size}
+.reach .field>*{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);border-radius:50%}
+.reach .you{width:var(--w);height:var(--w);background:var(--deep);transition:width .8s cubic-bezier(.3,1.35,.5,1),height .8s cubic-bezier(.3,1.35,.5,1)}
+.reach .old{width:34cqmin;height:34cqmin;border:5px dotted var(--hot)}
+.reach.held .you,.reach.held .grip{transition:none}
+.reach .grip{width:52px;height:52px;padding:0;border:0;background:var(--hot);cursor:grab;touch-action:none;transform:translate(-50%,-50%) translate(var(--x),var(--y));transition:transform .8s cubic-bezier(.3,1.35,.5,1)}
+.reach .grip::before{content:"";position:absolute;inset:-10px;border-radius:50%}
+.reach .grip svg{display:block;width:52px;height:52px;transform:rotate(var(--a))}
+.reach.held .grip{cursor:grabbing}.reach .grip:focus-visible{outline-color:var(--white);box-shadow:0 0 0 3px var(--deep)}
+.reach b{pointer-events:none;color:var(--white);font-size:24px;line-height:1}
+
+.nav{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:18px clamp(18px,3.4vw,52px);font-weight:700;font-size:17px}
+.nav a{color:inherit;text-decoration:none;display:inline-flex;align-items:center;gap:10px;min-height:44px}
+.nav ul{display:flex;gap:28px;margin:0;padding:0;list-style:none}
+.nav li a{text-decoration:underline;text-decoration-color:#0000;text-decoration-thickness:3px;text-underline-offset:6px}.nav li a:hover{text-decoration-color:var(--hot)}
+@media(max-width:640px){.nav li:not(:last-child){display:none}}
+@media(prefers-reduced-motion:reduce){.push::before,.push span,.world .art,.reach .you,.reach .grip{transition:none!important}}
+
+</style>
+</head>
+<body class="lin">
+
+<style>
+#top{min-height:max(100svh,660px);display:flex;flex-direction:column}
+#top .stage{--home:.735;--r:min(37svh,24vw);flex:1;display:flex;flex-direction:column}
+#top .words{position:relative;z-index:1;pointer-events:none;padding-top:clamp(6px,2.4vh,30px)}
+#top .nav{position:relative;z-index:2;pointer-events:none}#top .nav a{pointer-events:auto}
+h1{font-size:clamp(40px,12vw,196px)}h1 span{display:block}
+#top .words p{margin:clamp(16px,2.6vw,34px) 0 0;font-size:clamp(18px,1.6vw,23px);line-height:1.42;max-width:31ch;font-weight:500}
+#top .floor{padding-block:22px 24px}
+#top .cap>div:first-child{min-height:110px}
+@media(max-width:760px){#top .stage{--home:.6;--r:42vw;min-height:calc(84vw + 330px)}h1{font-size:14.2vw}#top .words p{max-width:34ch}#top .cap>div:first-child{min-height:136px}}
+</style>
+<header id="top">
+  <div class="stage" id="stage">
+    <nav class="nav" aria-label="Main"><a href="#top"><span id="mark"></span>Lin Emilie Lassen</a><ul><li><a href="#point">The point</a></li><li><a href="#work">Work</a></li><li><a href="#how">How I work</a></li><li><a href="#about">About</a></li><li><a href="#hello">Say hello</a></li></ul></nav>
+    <div class="words pad"><h1><span>Big problem?</span><span>Great.</span></h1><p>I build products from nothing to expand what people can do and become.</p></div>
+    <div class="roller"></div>
+  </div>
+  <div class="floor pad"><div class="cap"><div aria-live="polite"><h2 id="ct"></h2><p id="cp"></p></div><div class="keys"><button class="quiet" id="back" type="button">Back</button><button class="push" id="go" type="button"><span>Push it</span></button></div></div></div>
+</header>
+
+<style>
+#work{background:var(--pink)}
+#work .head{padding-block:clamp(56px,8vw,120px) clamp(28px,4vw,56px);display:grid;gap:clamp(22px,2.6vw,38px)}
+#work .shout{font-size:min(9.1vw,136px)}
+#work .head p{margin:0;font-size:clamp(18px,1.75vw,24px);line-height:1.45}.c{display:inline-block;white-space:nowrap}
+.worlds{display:grid}
+@media(min-width:860px){.worlds{grid-template-columns:repeat(2,minmax(0,1fr))}.world{min-height:min(76vh,640px);padding:40px}.world h3{font-size:clamp(38px,4.6vw,70px)}.world p{font-size:20px}.world .art{width:min(60%,480px);right:-7%;bottom:-16%}}
+</style>
+<main>
+<style>
+#point{background:var(--white);display:grid;grid-template-columns:minmax(0,1fr)}
+#point .words{padding-block:clamp(56px,8vw,120px)}
+#point .shout{font-size:min(11.5vw,88px)}
+#point .copy{display:grid;gap:.8em;margin-top:clamp(26px,3vw,42px);font-size:clamp(20px,1.8vw,26px);line-height:1.38;font-weight:500;max-width:27em}#point .copy p{margin:0}
+#point .cap{padding-block:22px 24px}#point .cap>div{min-height:86px;flex:1 1 230px}
+@media(min-width:980px){#point .shout{font-size:min(5.6vw,120px)}#point{grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);min-height:min(100svh,820px)}#point .words{align-self:center}}
+@media(max-width:979px){#point .field{flex:none;height:390px}}
+</style>
+<section id="point">
+  <div class="words pad"><h2 class="shout"><span class="l">AI should</span> <span class="l">make you bigger</span></h2>
+  <div class="copy"><p>Most of us stop where our time, money, or training runs out. I want AI to move that line.|You choose the direction and it takes you further.</p><p>That’s human agency and it’s why I build.</p></div></div>
+  <div class="reach" id="reach">
+    <div class="field"><div class="you"></div><div class="old"></div><b>You</b><button class="grip" type="button" role="slider" aria-label="How far you can reach" aria-valuemin="0" aria-valuemax="4" aria-valuenow="0"></button></div>
+    <div class="floor pad"><div class="cap"><div aria-live="polite"><h2 id="rh"></h2><p id="rp"></p></div></div></div>
+  </div>
+</section>
+
+<section id="work">
+  <div class="head pad"><h2 class="shout"><span class="l">Don’t read about it.</span> <span class="l">Play with it.</span></h2><p><span class="c">Here are a few small versions</span> <span class="c">of products I have built.</span> <span class="c">Try to price a car,</span> <span class="c">assess the risk of a security,</span> <span class="c">turn your goals into a portfolio,</span> <span class="c">and find your next job.</span></p></div>
+  <div class="worlds" id="worlds"></div>
+</section>
+
+<style>
+#crowd{display:block;width:100%;margin-bottom:10px}.belief:has(#crowd){grid-template-columns:minmax(0,1fr)}
+#how{background:var(--sky);padding-block:clamp(56px,8vw,120px)}
+</style>
+<section id="how" class="pad">
+  <h2 class="shout">How I work</h2>
+  <div id="beliefs"></div>
+</section>
+
+<style>
+#show{background:var(--pink);padding-top:clamp(56px,8vw,120px);display:grid;gap:36px 60px}
+#show .shout{font-size:min(12.2vw,84px)}
+#show .copy{font-size:clamp(18px,1.6vw,22px);line-height:1.48;max-width:36em}#show p{margin:0}#show .copy p{margin-top:clamp(20px,2.4vw,34px)}
+.booth{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:0 6%;align-items:end;padding-inline:4%;overflow:hidden;height:clamp(250px,30vw,420px)}
+.booth>div{align-self:start}.booth>div:last-child{--ball:var(--sky);margin-top:34px}
+#pitch{background:var(--deep);color:var(--white);margin-inline:calc(-1*clamp(18px,3.4vw,52px));padding-block:30px 36px}
+#pitch .top{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:22px 48px}
+#idea{font-size:clamp(26px,3.2vw,46px);line-height:1.04;font-weight:900;letter-spacing:-.03em;max-width:20em;min-height:2.1em;text-wrap:balance}
+#pitch .keys{display:flex;flex-wrap:wrap;gap:10px}
+#verdict{font-size:18px;line-height:1.45;color:var(--pink);min-height:3em;padding-top:12px}#pitch small{font-size:15px;color:var(--pink)}
+@media(min-width:980px){#show .shout{font-size:min(7vw,120px)}#show{grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);align-items:end}#show .copy{padding-bottom:64px}#pitch{grid-column:1/-1;margin-top:-36px}}
+@media(max-width:979px){#pitch{margin-top:-36px}}
+</style>
+<section id="show" class="pad">
+  <div class="copy"><h2 class="shout"><span class="l">I’m making</span> <span class="l">a puppet show</span> <span class="l">about the end</span> <span class="l">of the world</span></h2><p>I’m starting a podcast for adults with a friend. We take ideas from Silicon Valley and dissect them as products. Then we decide whether humanity should want them.</p></div>
+  <div class="booth"><div id="p1"></div><div id="p2"></div></div>
+  <div id="pitch" class="floor pad"><div class="top"><p id="idea"></p><div class="keys"><button class="quiet" type="button" data-v="yes">We want this</button><button class="quiet" type="button" data-v="no">We don’t want this</button></div></div><p id="verdict" aria-live="polite"></p><small>These ideas are made up.</small></div>
+</section>
+
+<style>
+#about{background:var(--white);padding-block:clamp(64px,9vw,140px);display:grid;gap:36px 60px}
+#about .shout{font-size:min(10.3vw,96px)}
+#about .copy{font-size:clamp(19px,1.7vw,24px);line-height:1.5;display:grid;gap:1em;max-width:34em}#about p{margin:0}.k{white-space:nowrap}
+@media(min-width:980px){#about .shout{font-size:min(5.1vw,112px)}#about{grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);align-items:end}}
+</style>
+<section id="about" class="pad">
+  <h2 class="shout"><span class="l">I used to chase</span> <span class="l">number ones</span> <span class="l">at Universal Music</span></h2>
+  <div class="copy">
+    <p>I signed Years &amp; Years. We did the billion streams and got the platinum and gold records.</p><p>Building products is a similar job. You find something early and back it before it is obvious.</p>
+    <p>Since then I have built products in shipping, <span class="k">e-commerce</span>, fintech, and financial markets. I also <span class="k">co-founded</span> a startup.</p>
+    <p>I’m Danish and I live in London.</p>
+  </div>
+</section>
+</main>
+
+<style>
+#hello{position:relative;background:var(--hot);overflow:hidden;padding-block:clamp(64px,9vw,130px) 0}
+#hello .shout{font-size:min(12.2vw,136px)}
+#hello .last{margin:clamp(18px,2vw,28px) 0 0;font-size:clamp(20px,1.9vw,27px);font-weight:500}
+#hello .row{display:flex;flex-wrap:wrap;gap:12px;padding-top:32px}
+#hello .push::before{background:radial-gradient(ellipse 5.5px 9.5px at center,var(--deep) 96%,#0000 100%),var(--pink)}
+#hello small{display:block;font-size:15px;padding-block:20px}
+#end{display:block;width:100%;height:auto;margin-top:clamp(36px,5vw,70px)}
+</style>
+<footer id="hello">
+  <div class="pad"><h2 class="shout"><span class="l">Got something</span> <span class="l">impossible?</span></h2><p class="last">I thrive at the start of something new.</p><div class="row"><a class="push" href="https://www.linkedin.com/in/linlassen"><span>Get in touch</span></a></div></div>
+  <svg id="end" viewBox="0 0 1200 360" aria-hidden="true"><path fill="var(--pink)" fill-rule="evenodd" d="M830 0A180 180 0 1 1 830 360A180 180 0 1 1 830 0ZM830 83A56 97 0 1 0 830 277A56 97 0 1 0 830 83Z"/><path fill="var(--deep)" d="M1034 0h112v360h-112z"/></svg>
+  <div class="floor pad"><small>The demos use invented data and are not Bloomberg or Cazoo pages.</small></div>
+</footer>
+
+<script>
+/* @ds-bundle: {"format":4,"namespace":"Lin","components":[{"name":"Stage"},{"name":"BallFaces"},{"name":"PushButton"},{"name":"World"},{"name":"Belief"},{"name":"Agency"},{"name":"Puppets"},{"name":"Nav"}]} */
+window.Lin = (() => {
+  const ring = (n, f) => Array.from({ length: n }, (_, i) => f(i * 360 / n)).join('');
+  // Every face is the same hot disc, radius 100. Only the marks change.
+  const disc = '<circle class="hot" r="100"/>';
+  const faces = {
+    zero: '<path class="hot" fill-rule="evenodd" d="M0-100A100 100 0 1 1 0 100A100 100 0 1 1 0-100ZM0-54A31 54 0 1 0 0 54A31 54 0 1 0 0-54Z"/>',
+    record: disc + [90, 82, 74, 66, 58, 50].map((r, i) => `<circle class="rule" r="${r}" stroke-width="1.6" stroke-dasharray="${r * 2.5} ${r * .64}" transform="rotate(${i * 11})"/>`).join('') + '<circle class="alt" r="36"/><path class="ink" d="M-20-17h40v6h-40zM-12 12h24v5h-24z"/><circle class="ink" r="4.5"/>',
+    clock: disc + ring(12, a => `<path class="ink" d="M-3-90h6v${a % 90 ? 14 : 26}h-6z" transform="rotate(${a})"/>`) + '<path class="ink" d="M-5-52h10V8h-10z" transform="rotate(-52)"/><path class="alt" d="M-4-74h8V8h-8z" transform="rotate(62)"/><circle class="ink" r="10"/>',
+    pie: disc + '<path class="alt" d="M0 0V-100A100 100 0 0 1 95.1-30.9Z"/><path class="rule" stroke-width="4" d="M0-100V0L95.1-30.9"/>',
+    wheel: disc + '<circle class="rule" r="80" stroke-width="4"/><circle class="alt" r="66"/>' + ring(5, a => `<path class="ink" d="M-17-54A57 57 0 0 1 17-54L8-24H-8Z" transform="rotate(${a})"/>`) + ring(5, a => `<circle class="ink" r="3" cy="-15" transform="rotate(${a + 36})"/>`),
+    coin: disc + '<circle class="rule" r="86" stroke-width="7" stroke-dasharray="3 6.005"/><path class="ink" d="M34 52V36H-6C2 27 4 18 3 8H24V-6H0C-3-15-5-21-5-28C-5-39 2-45 12-45C22-45 28-39 29-28L47-31C45-51 32-61 12-61C-10-61-25-48-25-28C-25-20-22-13-20-6H-34V8H-17C-16 21-21 32-34 39V52Z"/>',
+    folio: disc + '<path class="alt" d="M0 0V-100A100 100 0 0 1 95.1 30.9Z"/><path class="ink" d="M0 0L95.1 30.9A100 100 0 0 1 0 100Z"/><circle class="hole" r="40"/>',
+    five: disc + [[0, 0], [-34, -34], [34, -34], [-34, 34], [34, 34]].map(([x, y], i) => `<circle class="${i ? 'ink' : 'alt'}" r="14" cx="${x}" cy="${y}"/>`).join('')
+  };
+  // Ball plus bar makes a puppet. mood: 'flat' | 'yes' | 'no'
+  const MOUTH = { flat: 'M-26 34H26V44H-26Z', yes: 'M-40 22H40A40 40 0 0 1-40 22Z', no: 'M-34 58A34 34 0 0 1 34 58H22A22 22 0 0 0-22 58Z' };
+  const puppet = (mood = 'flat', look = 0) => `<svg class="ball" viewBox="-100 -100 200 360" width="100%" aria-hidden="true"><path class="bar" d="M-13 80H13V260H-13Z"/><circle class="hot" r="100"/>${[-36, 36].map(x => `<circle class="eye" r="25" cx="${x}" cy="-20"/><circle class="ink" r="12" cx="${x + look * 10}" cy="${mood === 'no' ? -13 : -20}"/>`).join('')}<path class="ink" d="${MOUTH[mood]}"/></svg>`;
+  const ball = (face, size) => `<svg class="ball" viewBox="-100 -100 200 200" ${size ? `width="${size}" height="${size}"` : 'width="100%" height="100%"'} aria-hidden="true">${faces[face]}</svg>`;
+
+  // Stage: el holds .roller. list = face names. onface(i) fires when a new ball rolls in.
+  function stage(el, list, onface) {
+    const roller = el.querySelector('.roller'), calm = matchMedia('(prefers-reduced-motion:reduce)');
+    let i = 0, x = 0, v = 0, turn = 0, mode = 'rest', dir = 1, last = 0, raf = 0, W = 0, R = 0, home = 0, drag = null;
+    const size = () => { W = el.clientWidth; R = roller.offsetWidth / 2; home = W * (parseFloat(getComputedStyle(el).getPropertyValue('--home')) || .5); };
+    const draw = () => { roller.style.transform = `translateX(${home - R + x}px)`; roller.firstElementChild.style.transform = `rotate(${turn}rad)`; };
+    const show = () => { roller.innerHTML = ball(list[i]); onface && onface(i); };
+    const move = d => { x += d; turn += d / R; };             // no sliding: turn always equals distance over radius
+    function frame(t) {
+      const dt = Math.min(.032, (t - last) / 1000 || .016); last = t;
+      if (mode === 'out') {
+        v += dir * 3600 * dt; move(v * dt);
+        if (dir > 0 ? home + x > W + R : home + x < -R) enter(dir);
+      } else if (mode === 'in') {
+        v += (-24 * x - 7.4 * v) * dt; move(v * dt);
+        if (Math.abs(x) < .4 && Math.abs(v) < 4) { mode = 'rest'; x = 0; }
+      }
+      draw(); raf = mode === 'rest' || mode === 'drag' ? 0 : requestAnimationFrame(frame);
+    }
+    const run = () => { if (!raf) { last = performance.now(); raf = requestAnimationFrame(frame); } };
+    function enter(d) { i = (i + d + list.length) % list.length; show(); x = d > 0 ? -home - R : W + R - home; turn = x / R; v = 0; mode = 'in'; }
+    function push(d = 1, speed = 500) {
+      if (mode === 'out') return;
+      if (calm.matches) { i = (i + d + list.length) % list.length; x = turn = 0; show(); draw(); return; }
+      dir = d; v = d * Math.max(speed, 500); mode = 'out'; run();
+    }
+    roller.addEventListener('pointerdown', e => { if (mode === 'out') return; mode = 'drag'; roller.setPointerCapture(e.pointerId); drag = { x: e.clientX, t: e.timeStamp, start: e.clientX, v: 0 }; });
+    roller.addEventListener('pointermove', e => { if (!drag) return; const d = e.clientX - drag.x, dt = Math.max(1, e.timeStamp - drag.t); drag.v = .6 * drag.v + .4 * d / dt * 1000; drag.x = e.clientX; drag.t = e.timeStamp; move(d); draw(); });
+    const drop = e => {
+      if (!drag) return; const g = drag, total = g.x - g.start; drag = null; mode = 'rest';
+      if (e.type === 'pointerup' && Math.abs(total) < 6) return push(1);
+      if (e.type === 'pointerup' && (Math.abs(g.v) > 320 || Math.abs(total) > R * .7)) return push(Math.sign(Math.abs(g.v) > 320 ? g.v : total), Math.abs(g.v));
+      if (calm.matches) { x = turn = 0; draw(); } else { v = g.v; mode = 'in'; run(); }
+    };
+    roller.addEventListener('pointerup', drop); roller.addEventListener('pointercancel', drop);
+    const ro = new ResizeObserver(() => { size(); draw(); }); ro.observe(el);
+    size(); show();
+    draw();                                                   // rests until someone pushes it
+    return { push, get index() { return i; } };
+  }
+  // Reach: el holds .field > .you and .grip. Pull the grip outwards and the circle follows. onstep(0 to 4) fires as it grows.
+  function reach(el, onstep) {
+    const field = el.querySelector('.field'), you = el.querySelector('.you'), grip = el.querySelector('.grip');
+    const START = .27, AT = [.27, .46, .66, .86], FULL = .94;    // circle size as a share of the frame
+    let f = START, a = -.62, step = -1, drag = null;
+    grip.innerHTML = '<svg viewBox="-26 -26 52 52" aria-hidden="true"><path d="M-11 0H9M1-9L10 0L1 9" fill="none" stroke="#3B0B1B" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+    const half = () => Math.min(field.clientWidth, field.clientHeight) / 2;
+    const edge = () => Math.min((field.clientWidth / 2 - 38) / Math.max(.001, Math.abs(Math.cos(a))), (field.clientHeight / 2 - 38) / Math.max(.001, Math.abs(Math.sin(a))));
+    function draw() {
+      const full = f >= FULL, r = f * half(), d = full ? edge() : Math.min(r, edge());
+      you.style.setProperty('--w', (full ? Math.hypot(field.clientWidth, field.clientHeight) * 1.1 : r * 2) + 'px');
+      grip.style.setProperty('--x', d * Math.cos(a) + 'px'); grip.style.setProperty('--y', d * Math.sin(a) + 'px'); grip.style.setProperty('--a', a + (full ? Math.PI : 0) + 'rad');
+      const n = full ? 4 : f > .76 ? 3 : f > .56 ? 2 : f > .36 ? 1 : 0;
+      if (n !== step) { step = n; grip.setAttribute('aria-valuenow', n); onstep(n); }
+    }
+    const go = n => { f = n > 3 ? 1 : AT[n]; draw(); };
+    const at = e => { const b = field.getBoundingClientRect(); return [e.clientX - b.left - b.width / 2, e.clientY - b.top - b.height / 2]; };
+    grip.addEventListener('pointerdown', e => { const [x, y] = at(e); grip.setPointerCapture(e.pointerId); drag = { x, y, off: Math.hypot(x, y) - (step === 4 ? edge() : f * half()), moved: false }; });
+    grip.addEventListener('pointermove', e => {
+      if (!drag) return; const [x, y] = at(e);
+      if (!drag.moved && Math.hypot(x - drag.x, y - drag.y) < 5) return;
+      drag.moved = true; const was = step; a = Math.atan2(y, x);
+      f = Math.max(.2, (Math.hypot(x, y) - drag.off) / half()); if (was === 4 && f > .88) f = 1;
+      el.classList.toggle('held', f < FULL && was !== 4); draw();       // the last stretch bursts instead of following the finger
+    });
+    const drop = e => { if (!drag) return; const tap = !drag.moved && e.type === 'pointerup'; drag = null; el.classList.remove('held'); if (tap) return go((step + 1) % 5); if (f < START) f = START; draw(); };
+    grip.addEventListener('pointerup', drop); grip.addEventListener('pointercancel', drop);
+    grip.addEventListener('keydown', e => { const d = { ArrowRight: 1, ArrowUp: 1, ArrowLeft: -1, ArrowDown: -1 }[e.key]; if (d) { e.preventDefault(); go(Math.min(4, Math.max(0, step + d))); } });
+    const ro = new ResizeObserver(draw); ro.observe(field); draw();
+  }
+  return { faces, ball, puppet, stage, reach };
+})();
+
+</script>
+<script>
+{
+const $ = i => document.getElementById(i);
+// Text flows on its own. A | in the copy is a deliberate break, and the last words stay together
+const lines = t => t.split('|').map(x => `<span class="s">${x.trim().replace(/ (\S{1,12})$/, '\u00a0$1')}</span>`).join(' ');
+const STORY = [
+  ['zero', 'Pushing things forward since 2012', 'Six stops in three cities.'],
+  ['record', 'Universal Music, Copenhagen 2012', 'Signed Years & Years. We did the billion streams.'],
+  ['clock', 'Swire, Singapore 2019', 'We saved customers 600,000 hours of waiting.'],
+  ['pie', 'Bacon, London 2020', 'Took a social investing app for women from idea to proof of concept.'],
+  ['wheel', 'Cazoo, London 2021', 'Built the system that bought 100,000 used cars at the right price.'],
+  ['coin', 'Wise, London 2022', 'Kept £1.4BN a year in cross-currency payments moving during anti-money laundering checks.'],
+  ['five', 'Bloomberg, London present', 'I lead the team teaching AI agents the difference between a trader, an analyst, and a portfolio manager.']];
+const st = Lin.stage($('stage'), STORY.map(s => s[0]), i => { $('ct').textContent = STORY[i][1]; $('cp').innerHTML = lines(STORY[i][2]); $('back').disabled = false; });
+$('go').onclick = () => st.push(1); $('back').onclick = () => st.push(-1);
+$('mark').innerHTML = Lin.ball('zero', 30);
+
+const WORLDS = [
+  ['Buying the right car', 'Add a few dents to a car and watch the bid move.', 'Price a car', 'https://claude.ai/artifact/GT2r5TstMarhGXUHH1Grba', 'wheel', '--w-bg:#bfd2c4;--w-ink:#222624;--w-btn:#222624;--w-btn-ink:#fff;--ball:#cf4230;--ball-ink:#222624;--ball-alt:#fff'],
+  ['Would you still hold it?', 'Built for institutional investors who need to know how much a controversy changes the risk of a security.', 'Assess the risk', 'https://claude.ai/artifact/6jH3eUCjUPsQ98fMMiKmNX', 'sev', '--w-bg:#000;--w-ink:#fff;--w-btn:#fff;--w-btn-ink:#000;--ball:#fb8b1e;--ball-ink:#000;--ball-alt:#ff433d'],
+  ['From curious to invested', 'We built this to get women investing instead of only reading about it. Answer twelve questions to find your risk profile and get started.', 'Fry your portfolio', 'https://claude.ai/artifact/Gsn463hotV6Ku3EwmPXxh6', 'folio', '--w-bg:#ffcf3f;--w-ink:#4a0d22;--w-btn:#4a0d22;--w-btn-ink:#fff;--ball:#f0587d;--ball-ink:#4a0d22;--ball-alt:#fff'],
+  ['An agent that reads your CV', 'It tells you which jobs fit and what to change.', 'See the agent', 'https://claude.ai/artifact/Hv2azV6T9TW6BCBzRiPuAG', 'radar', '--w-bg:#2340e8;--w-ink:#fff;--w-btn:#0b1450;--w-btn-ink:#fff;--ball:#fff;--ball-ink:#2340e8;--ball-alt:#2340e8']];
+Lin.faces.sev = '<circle class="hot" r="100"/><path class="ink" d="M-34-58H34V-38H-12L-14-14C-8-18 0-20 8-20C28-20 42-6 42 16C42 40 25 56 0 56C-22 56-38 45-42 26L-20 20C-18 30-10 36 0 36C12 36 20 28 20 16C20 5 12-2 1-2C-7-2-13 1-17 6L-36 3Z"/>';
+Lin.faces.radar = '<circle class="hot" r="100"/><circle class="rule" r="74" stroke-width="5"/><circle class="rule" r="48" stroke-width="5"/><path class="ink" opacity=".22" d="M0 0L0-74A74 74 0 0 1 64-37Z"/><circle class="ink" r="16"/><circle class="ink" r="9" cx="38" cy="-46"/><circle class="ink" r="7" cx="-52" cy="20"/>';
+$('worlds').innerHTML = WORLDS.map(w => `<${w[3] ? `a href="${w[3]}"` : 'div'} class="world" style="${w[5]}"><h3>${w[0]}</h3><p>${lines(w[1])}</p><b>${w[2]}</b><div class="art">${Lin.ball(w[4])}</div></${w[3] ? 'a' : 'div'}>`).join('');
+
+const D = 'fill="var(--deep)"', H = 'fill="var(--hot)"';
+const BELIEFS = [
+  ['Ask 6,000\u00a0people', 'At Swire I surveyed more than 6,000 enterprise customers about their needs and pain points. I shared the answers every quarter in research reports that people wanted to read. Each dot is one customer.', ''],
+  ['Safe should feel fast', 'At Wise 60% of business checks stopped blocking customers. The checks still ran and customers could carry on.', `<path ${D} d="M0 118h96v8H0zM30 146h80v8H30zM8 174h70v8H8z"/><circle ${H} r="62" cx="222" cy="128"/>`],
+  ['Trust is where I start', 'People can only do more with something they trust. If an AI product can’t point to where an answer came from, it isn’t finished.', `<path ${D} d="M60 176L214 74" stroke="var(--deep)" stroke-width="6"/><circle ${H} r="58" cx="220" cy="70"/><circle ${D} r="16" cx="60" cy="174"/>`],
+  ['Attention is up in value', 'Nobody does their best work while babysitting a chatbot. Agents should get on with the job and leave people free to think.', `<path ${D} d="M20 160h76v30H20zM104 128h76v62h-76zM188 92h100v98H188z"/><circle ${H} r="45" cx="238" cy="47"/>`],
+  ['Show it before anyone is sure', 'I put something real in front of customers before anyone else is sure it can work.', `<path ${D} d="M0 120h196v70H0z"/><circle ${H} r="58" cx="192" cy="62"/>`]];
+$('beliefs').innerHTML = BELIEFS.map(b => `<article class="belief"><div><h3>${b[0]}</h3><p>${lines(b[1])}</p></div>${b[2] ? `<svg viewBox="0 0 300 190" aria-hidden="true">${b[2]}</svg>` : '<canvas id="crowd" role="img" aria-label="6,000 dots, one for each customer"></canvas>'}</article>`).join('');
+
+// 6,000 real dots, redrawn to fit the width
+const crowd = $('crowd');
+function drawCrowd() {
+  const w = crowd.clientWidth, cols = w > 700 ? 200 : 100, rows = 6000 / cols, g = w / cols, k = Math.min(3, devicePixelRatio || 1), c = crowd.getContext('2d');
+  crowd.width = w * k; crowd.height = rows * g * k; crowd.style.height = rows * g + 'px'; c.scale(k, k);
+  const css = getComputedStyle(document.documentElement), one = 6000 - Math.round(cols * 5.3);
+  const dot = (i, r, ink) => { c.fillStyle = css.getPropertyValue(ink); c.beginPath(); c.arc((i % cols + .5) * g, (Math.floor(i / cols) + .5) * g, r * g, 0, 7); c.fill(); };
+  for (let i = 0; i < 6000; i++) dot(i, .34, '--deep');
+  dot(one, 2.5, '--sky'); dot(one, 1.9, '--hot');
+}
+const crowdSize = new ResizeObserver(drawCrowd); crowdSize.observe($('beliefs'));
+
+const REACH = [
+  ['This is you', 'The dotted line is as far as you get alone.|Pull yourself past it.'],
+  ['You learn faster', 'An agent reads the thousand pages and you work out what they mean.'],
+  ['You build more', 'You have never written code and your idea is live by Friday.'],
+  ['You aim higher', 'You take on the problem you used to leave to someone else.'],
+  ['You outgrow the picture', 'Nobody has found the edge yet.']];
+Lin.reach($('reach'), n => { $('rh').textContent = REACH[n][0]; $('rp').innerHTML = lines(REACH[n][1]); $('reach').querySelector('.grip').setAttribute('aria-valuetext', REACH[n][0]); });
+
+const IDEAS = [
+  ['An AI that calls your mum so you don’t have to', 'Your mum will know within four seconds.', 'Your mum is waiting for your call.'],
+  ['A fridge that negotiates with your insurance company', 'Your insurer now knows about the cheese.', 'Your cheese stays private.'],
+  ['Software that tells you what you just agreed to', 'Everyone should know what they signed.', 'A lawyer somewhere is very happy with you.'],
+  ['A digital you that goes on the first three dates', 'Your digital self is getting married in June.', 'You can be awkward in person like everyone else.']];
+let n = 0, done = false;
+const cast = (m, l) => { $('p1').innerHTML = Lin.puppet(m, l ?? 1); $('p2').innerHTML = Lin.puppet(m === 'yes' ? 'no' : m === 'no' ? 'yes' : 'flat', l == null ? -1 : -l); };
+const votes = [...document.querySelectorAll('#pitch button')];
+function pitch() { done = false; $('idea').textContent = IDEAS[n][0]; $('verdict').textContent = ''; votes[0].textContent = 'We want this'; votes[1].hidden = false; cast('flat'); }
+votes.forEach(b => b.onclick = () => {
+  if (done) { n = (n + 1) % IDEAS.length; return pitch(); }
+  const v = b.dataset.v; $('verdict').textContent = IDEAS[n][v === 'yes' ? 1 : 2]; cast(v); done = true; votes[0].textContent = 'Next idea'; votes[1].hidden = true; votes[0].focus({ preventScroll: true });
+});
+pitch();
+document.querySelectorAll('.words p,.copy p,.last,footer small').forEach(p => p.innerHTML = lines(p.innerHTML));
+}
+</script>
+</body>
+</html>
