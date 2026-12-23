@@ -77,11 +77,19 @@ h1,.shout{margin:0;font-weight:900;letter-spacing:-.045em;line-height:.88}
 .reach.held .grip{cursor:grabbing}.reach .grip:focus-visible{outline-color:var(--white);box-shadow:0 0 0 3px var(--deep)}
 .reach b{pointer-events:none;color:var(--white);font-size:24px;line-height:1}
 
-.nav{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:18px clamp(18px,3.4vw,52px);font-weight:700;font-size:17px}
+.nav{position:fixed;z-index:20;inset:0 0 auto;transition:background-color .25s,padding .25s;display:flex;align-items:center;justify-content:space-between;gap:20px;padding:18px clamp(18px,3.4vw,52px);font-weight:700;font-size:17px}
 .nav a{color:inherit;text-decoration:none;display:inline-flex;align-items:center;gap:10px;min-height:44px}
 .nav ul{display:flex;gap:28px;margin:0;padding:0;list-style:none}
 .nav li a{text-decoration:underline;text-decoration-color:#0000;text-decoration-thickness:3px;text-underline-offset:6px}.nav li a:hover{text-decoration-color:var(--hot)}
-@media(max-width:640px){.nav li:not(:last-child){display:none}}
+/* The bar stays put, takes the colour of the section under it, and marks where you are */
+html{scroll-padding-top:56px}.nav.moved{padding-block:8px;background-color:var(--bar,var(--sky))}
+.nav li a[aria-current]{text-decoration-color:var(--line,var(--hot))}
+#mark{display:block}#where{display:none}
+@media(max-width:640px){
+#where{display:inline-flex;align-items:center;gap:10px;min-height:44px;padding:0;border:0;background:none;color:inherit;font:inherit;cursor:pointer}
+#where::after{content:"";width:9px;height:9px;border:solid currentColor;border-width:0 3px 3px 0;transform:translateY(-3px) rotate(45deg)}#where[aria-expanded=true]::after{transform:translateY(3px) rotate(225deg)}
+.nav ul{display:none;position:absolute;inset:100% 0 auto;padding:4px clamp(18px,3.4vw,52px) 20px;background-color:var(--bar,var(--sky));border-bottom:4px solid var(--deep)}#where[aria-expanded=true]+ul{display:grid;gap:0}
+.nav li a{display:flex;min-height:52px;font-size:30px;font-weight:900;letter-spacing:-.03em}}
 @media(prefers-reduced-motion:reduce){.push::before,.push span,.world .art,.reach .you,.reach .grip{transition:none!important}}
 
 </style>
@@ -92,16 +100,16 @@ h1,.shout{margin:0;font-weight:900;letter-spacing:-.045em;line-height:.88}
 #top{min-height:max(100svh,660px);display:flex;flex-direction:column}
 #top .stage{--home:.735;--r:min(37svh,24vw);flex:1;display:flex;flex-direction:column}
 #top .words{position:relative;z-index:1;pointer-events:none;padding-top:clamp(2px,1vh,12px)}
-#top .nav{position:relative;z-index:2;pointer-events:none}#top .nav a{pointer-events:auto}
+#top .stage{padding-top:80px}
 h1{font-size:clamp(40px,11.4vw,186px)}h1 span{display:block}
 #top .words p{margin:clamp(16px,2.6vw,34px) 0 0;font-size:clamp(18px,1.6vw,23px);line-height:1.42;max-width:31ch;font-weight:500}
 #top .floor{padding-block:22px 24px}
 #top .cap>div:first-child{min-height:110px}
 @media(max-width:760px){#top .stage{--home:.6;--r:42vw;min-height:calc(84vw + 330px)}h1{font-size:14.2vw}#top .words p{max-width:34ch}#top .cap>div:first-child{min-height:136px}}
 </style>
+<nav class="nav" aria-label="Main"><a href="#top"><span id="mark"></span>Lin Emilie Lassen</a><button id="where" type="button" aria-expanded="false" aria-controls="menu"><span>Menu</span></button><ul id="menu"><li><a href="#why">Why</a></li><li><a href="#what">What</a></li><li><a href="#how">How</a></li><li><a href="#who">Who</a></li><li><a href="#hello">Say hello</a></li></ul></nav>
 <header id="top">
   <div class="stage" id="stage">
-    <nav class="nav" aria-label="Main"><a href="#top"><span id="mark"></span>Lin Emilie Lassen</a><ul><li><a href="#why">Why</a></li><li><a href="#what">What</a></li><li><a href="#how">How</a></li><li><a href="#who">Who</a></li><li><a href="#hello">Say hello</a></li></ul></nav>
     <div class="words pad"><h1><span>Big problem?</span><span>Great.</span></h1><p>I build products from zero that expand what people can do and become.</p></div>
     <div class="roller"></div>
   </div>
@@ -344,6 +352,26 @@ const STORY = [
 const st = Lin.stage($('stage'), STORY.map(s => s[0]), i => { $('ct').textContent = STORY[i][1]; $('cp').innerHTML = lines(STORY[i][2]); $('back').disabled = false; });
 $('go').onclick = () => st.push(1); $('back').onclick = () => st.push(-1);
 $('mark').innerHTML = Lin.ball('zero', 30);
+// The bar follows the page. The puppet show has no link of its own so it counts as Who
+{
+  const bar = document.querySelector('.nav'), where = $('where'), links = [...bar.querySelectorAll('li a')], parts = [...document.querySelectorAll('#top,main>section,#hello')], calm = matchMedia('(prefers-reduced-motion:reduce)');
+  const open = on => where.setAttribute('aria-expanded', on);
+  const at = y => parts.filter(p => p.getBoundingClientRect().top <= y).pop() || parts[0];
+  const follow = () => {
+    const end = innerHeight + scrollY >= document.documentElement.scrollHeight - 4, under = at(60).id, here = end ? 'hello' : at(innerHeight * .4).id, id = here === 'show' ? 'who' : here;
+    bar.classList.toggle('moved', scrollY > 8);
+    const tone = getComputedStyle(under === 'top' ? $('stage') : $(under)).backgroundColor;
+    bar.style.setProperty('--bar', tone); for (const v of ['--line', '--ball']) under === 'hello' ? bar.style.setProperty(v, 'var(--deep)') : bar.style.removeProperty(v);
+    links.forEach(a => a.hash === '#' + id ? a.setAttribute('aria-current', 'true') : a.removeAttribute('aria-current'));
+    where.firstElementChild.textContent = links.find(a => a.hash === '#' + id)?.textContent || 'Menu';
+    if (!calm.matches) $('mark').style.transform = `rotate(${scrollY / 6}deg)`;
+  };
+  addEventListener('scroll', follow, { passive: true }); addEventListener('resize', follow); follow();
+  where.onclick = () => open(where.getAttribute('aria-expanded') !== 'true');
+  links.forEach(a => a.addEventListener('click', () => open(false)));
+  addEventListener('keydown', e => { if (e.key === 'Escape' && where.getAttribute('aria-expanded') === 'true') { open(false); where.focus(); } });
+  addEventListener('pointerdown', e => { if (!bar.contains(e.target)) open(false); });
+}
 
 const WORLDS = [
   ['Buying the right car', 'Add a few dents to a car and watch the bid move.', 'Price a car', 'https://claude.ai/artifact/GT2r5TstMarhGXUHH1Grba', 'wheel', '--w-bg:#bfd2c4;--w-ink:#222624;--w-btn:#222624;--w-btn-ink:#fff;--ball:#cf4230;--ball-ink:#222624;--ball-alt:#fff'],
