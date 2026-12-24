@@ -53,7 +53,8 @@ h1,.shout{margin:0;font-weight:900;letter-spacing:-.045em;line-height:.88}
 .world p{margin:14px 0 0;font-size:17px;line-height:1.45;max-width:34ch;position:relative;z-index:1}
 .world b{position:relative;z-index:1;margin-top:auto;align-self:flex-start;padding:14px 20px;border-radius:999px;background:var(--w-btn);color:var(--w-btn-ink);font-size:17px;line-height:1.1;font-weight:700}
 .world .art{position:absolute;right:-19%;bottom:-6%;width:86%;transition:transform .9s cubic-bezier(.3,1.1,.5,1)}
-@media(hover:hover){.world:hover .art{transform:translateX(-22%) rotate(-62deg)}}
+div.world b{box-shadow:inset 0 0 0 2px currentColor}
+@media(hover:hover){a.world:hover .art{transform:translateX(-22%) rotate(-62deg)}}
 .world:focus-visible{outline-offset:-6px;outline-color:currentColor}
 
 /* Belief: a statement, its proof, and one small drawing standing on the rule */
@@ -144,7 +145,7 @@ h1{font-size:clamp(40px,11.4vw,186px)}h1 span{display:block}
 </section>
 
 <section id="what">
-  <div class="head pad"><h2 class="shout"><span class="l">Don’t read about it.</span> <span class="l">Play with it.</span></h2><p><span class="c">Here are a few small versions</span> <span class="c">of products I have built.</span> <span class="c">Try to price a car,</span> <span class="c">assess the risk of a security,</span> <span class="c">turn your goals into a portfolio,</span> <span class="c">and find your next job.</span></p></div>
+  <div class="head pad"><h2 class="shout"><span class="l">Don’t read about it.</span> <span class="l">Play with it.</span></h2><p><span class="c">Here are a few small versions</span> <span class="c">of products I have built.</span> <span class="c">Try to price a car,</span> <span class="c">make your first investment,</span> <span class="c">and find your next job.</span></p></div>
   <div class="worlds" id="worlds"></div>
 </section>
 
@@ -374,10 +375,10 @@ $('mark').innerHTML = Lin.ball('zero', 30);
 }
 
 const WORLDS = [
-  ['Buying the right car', 'Add a few dents to a car and watch the bid move.', 'Price a car', 'https://claude.ai/artifact/GT2r5TstMarhGXUHH1Grba', 'wheel', '--w-bg:#bfd2c4;--w-ink:#222624;--w-btn:#222624;--w-btn-ink:#fff;--ball:#cf4230;--ball-ink:#222624;--ball-alt:#fff'],
-  ['Would you still hold it?', 'Built for institutional investors who need to know how much a controversy changes the risk of a security.', 'Assess the risk', 'https://claude.ai/artifact/6jH3eUCjUPsQ98fMMiKmNX', 'sev', '--w-bg:#000;--w-ink:#fff;--w-btn:#fff;--w-btn-ink:#000;--ball:#fb8b1e;--ball-ink:#000;--ball-alt:#ff433d'],
-  ['From curious to invested', 'We built this to get women investing instead of only reading about it. Answer twelve questions to find your risk profile and get started.', 'Fry your portfolio', 'https://claude.ai/artifact/Gsn463hotV6Ku3EwmPXxh6', 'folio', '--w-bg:#ffcf3f;--w-ink:#4a0d22;--w-btn:#4a0d22;--w-btn-ink:#fff;--ball:#f0587d;--ball-ink:#4a0d22;--ball-alt:#fff'],
-  ['An agent that reads your CV', 'It tells you which jobs fit and what to change.', 'See the agent', 'https://claude.ai/artifact/Hv2azV6T9TW6BCBzRiPuAG', 'radar', '--w-bg:#2340e8;--w-ink:#fff;--w-btn:#0b1450;--w-btn-ink:#fff;--ball:#fff;--ball-ink:#2340e8;--ball-alt:#2340e8']];
+  ['Buying the right car', 'A high bid loses money and a low bid loses the car. Cazoo’s purchasing system found the right price 100,000 times in its first year.', 'Price a car', 'https://claude.ai/artifact/GT2r5TstMarhGXUHH1Grba', 'wheel', '--w-bg:#bfd2c4;--w-ink:#222624;--w-btn:#222624;--w-btn-ink:#fff;--ball:#cf4230;--ball-ink:#222624;--ball-alt:#fff'],
+  ['Closing the gender wealth gap', 'Women in the UK have £678 billion less invested than men. I co-founded an app to make the first step easy.', 'Take the first step', 'https://claude.ai/artifact/Gsn463hotV6Ku3EwmPXxh6', 'folio', '--w-bg:#fff;--w-ink:#1f423c;--w-btn:#1f423c;--w-btn-ink:#fff;--ball:#6bd7c9;--ball-ink:#1f423c;--ball-alt:#f2bcc3'],
+  ['Let the job find you', 'Job hunting eats the hours you should spend on better things. This agent does the searching and brings you only the roles worth your attention.', 'See the agent', 'https://claude.ai/artifact/Hv2azV6T9TW6BCBzRiPuAG', 'radar', '--w-bg:#2340e8;--w-ink:#fff;--w-btn:#0b1450;--w-btn-ink:#fff;--ball:#fff;--ball-ink:#2340e8;--ball-alt:#2340e8'],
+  ['The cost of bad behaviour', 'New product for institutional investors.|In beta and launching in H1 2027.', 'Coming soon', '', 'sev', '--w-bg:#000;--w-ink:#fff;--w-btn:#000;--w-btn-ink:#fff;--ball:#fb8b1e;--ball-ink:#000;--ball-alt:#ff433d']];
 Lin.faces.sev = '<circle class="hot" r="100"/><path class="ink" d="M-34-58H34V-38H-12L-14-14C-8-18 0-20 8-20C28-20 42-6 42 16C42 40 25 56 0 56C-22 56-38 45-42 26L-20 20C-18 30-10 36 0 36C12 36 20 28 20 16C20 5 12-2 1-2C-7-2-13 1-17 6L-36 3Z"/>';
 Lin.faces.radar = '<circle class="hot" r="100"/><circle class="rule" r="74" stroke-width="5"/><circle class="rule" r="48" stroke-width="5"/><path class="ink" opacity=".22" d="M0 0L0-74A74 74 0 0 1 64-37Z"/><circle class="ink" r="16"/><circle class="ink" r="9" cx="38" cy="-46"/><circle class="ink" r="7" cx="-52" cy="20"/>';
 $('worlds').innerHTML = WORLDS.map(w => `<${w[3] ? `a href="${w[3]}"` : 'div'} class="world" style="${w[5]}"><h3>${w[0]}</h3><p>${lines(w[1])}</p><b>${w[2]}</b><div class="art">${Lin.ball(w[4])}</div></${w[3] ? 'a' : 'div'}>`).join('');
