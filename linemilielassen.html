@@ -6,107 +6,110 @@
 <meta name="claude:search" content="A personal website homepage for a product leader who cares about human agency. Visitors push a giant orange-red ball and each push shows one career chapter. The page also has a circle that visitors pull past its limit, four product demos, working principles, a puppet podcast with a vote, a bio, and contact. Sky blue, oxblood, tomato, and pink. Also known as a portfolio or personal site.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400..900&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400..900&amp;family=Outfit:wght@400;500;600&amp;family=Barlow+Condensed:wght@700&amp;family=Rethink+Sans:wght@400..800&amp;display=swap">
 <style>
 :root{color-scheme:light;--sky:#A9D6F5;--deep:#3B0B1B;--hot:#FF4A22;--pink:#FFB9D2;--white:#FFFFFF;--font-sans:"Schibsted Grotesk","Helvetica Neue",Arial,sans-serif}
 body{margin:0;background:var(--deep);overflow-x:clip}html{scroll-behavior:smooth}
-.pad{padding-inline:clamp(18px,3.4vw,52px)}
-h1,.shout{margin:0;font-weight:900;letter-spacing:-.045em;line-height:.88}
-.shout{font-size:clamp(50px,9vw,136px);text-wrap:balance}
+#site .pad{padding-inline:clamp(18px,3.4vw,52px)}
+#site h1,#site .shout{margin:0;font-weight:900;letter-spacing:-.045em;line-height:.88}
+#site .shout{font-size:clamp(50px,9vw,136px);text-wrap:balance}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
-.s{display:block;text-wrap:pretty}.l{display:block;white-space:nowrap}
+#site .s{display:block;text-wrap:pretty}#site .l{display:block;white-space:nowrap}
 /* Lin Emilie Lassen. Two shapes: a ball and a bar. The ball moves, the words do not. */
-.lin{font-family:var(--font-sans);color:var(--deep);-webkit-font-smoothing:antialiased}
-.lin *{box-sizing:border-box}
-.ball{display:block;overflow:visible}
-.ball .hot{fill:var(--ball,var(--hot))}.ball .ink{fill:var(--ball-ink,var(--deep))}.ball .alt{fill:var(--ball-alt,var(--pink))}
-.ball .eye{fill:var(--white)}.ball .bar{fill:var(--ball-bar,var(--deep))}.ball .hole{fill:var(--w-bg,var(--sky))}
-.ball .rule{fill:none;stroke:var(--ball-ink,var(--deep))}
+#site .lin{font-family:var(--font-sans);color:var(--deep);-webkit-font-smoothing:antialiased}
+#site .lin *{box-sizing:border-box}
+#site .ball{display:block;overflow:visible}
+#site .ball .hot{fill:var(--ball,var(--hot))}#site .ball .ink{fill:var(--ball-ink,var(--deep))}#site .ball .alt{fill:var(--ball-alt,var(--pink))}
+#site .ball .eye{fill:var(--white)}#site .ball .bar{fill:var(--ball-bar,var(--deep))}#site .ball .hole{fill:var(--w-bg,var(--sky))}
+#site .ball .rule{fill:none;stroke:var(--ball-ink,var(--deep))}
 
 /* Ball button: the ball rolls to the far end when you reach for it */
-.push{--d:36px;position:relative;display:inline-flex;align-items:center;min-height:52px;padding:0 26px 0 56px;border:0;border-radius:999px;background:var(--deep);color:var(--white);font:700 17px/1 var(--font-sans);text-decoration:none;cursor:pointer;overflow:hidden}
-.push::before{content:"";position:absolute;left:8px;top:8px;width:var(--d);height:var(--d);border-radius:50%;background:radial-gradient(ellipse 5.5px 9.5px at center,var(--deep) 96%,#0000 100%),var(--hot);transition:left .45s cubic-bezier(.3,1.3,.5,1),transform .45s cubic-bezier(.3,1.3,.5,1)}
-.push span{transition:transform .45s cubic-bezier(.3,1.3,.5,1)}
-.push:active::before{left:calc(100% - var(--d) - 8px);transform:rotate(360deg)}.push:active span{transform:translateX(-30px)}
-@media(hover:hover){.push:hover::before{left:calc(100% - var(--d) - 8px);transform:rotate(360deg)}.push:hover span{transform:translateX(-30px)}}
-.quiet{display:inline-flex;align-items:center;min-height:52px;padding:0 24px;border:2px solid currentColor;border-radius:999px;background:none;color:inherit;font:700 17px/1 var(--font-sans);text-decoration:none;cursor:pointer}
-@media(hover:hover){.quiet:hover{background:var(--deep);border-color:var(--deep);color:var(--white)}}
-.lin [hidden]{display:none!important}
-@media(hover:hover){.floor .quiet:hover{background:var(--white);border-color:var(--white);color:var(--deep)}}
-.lin :focus-visible{outline:3px solid var(--deep);outline-offset:3px}
-.floor :focus-visible,.dark :focus-visible{outline-color:var(--white)}
+#site .push{--d:36px;position:relative;display:inline-flex;align-items:center;min-height:52px;padding:0 26px 0 56px;border:0;border-radius:999px;background:var(--deep);color:var(--white);font:700 17px/1 var(--font-sans);text-decoration:none;cursor:pointer;overflow:hidden}
+#site .push::before{content:"";position:absolute;left:8px;top:8px;width:var(--d);height:var(--d);border-radius:50%;background:radial-gradient(ellipse 5.5px 9.5px at center,var(--deep) 96%,#0000 100%),var(--hot);transition:left .45s cubic-bezier(.3,1.3,.5,1),transform .45s cubic-bezier(.3,1.3,.5,1)}
+#site .push span{transition:transform .45s cubic-bezier(.3,1.3,.5,1)}
+#site .push:active::before{left:calc(100% - var(--d) - 8px);transform:rotate(360deg)}#site .push:active span{transform:translateX(-30px)}
+@media(hover:hover){#site .push:hover::before{left:calc(100% - var(--d) - 8px);transform:rotate(360deg)}#site .push:hover span{transform:translateX(-30px)}}
+#site .quiet{display:inline-flex;align-items:center;min-height:52px;padding:0 24px;border:2px solid currentColor;border-radius:999px;background:none;color:inherit;font:700 17px/1 var(--font-sans);text-decoration:none;cursor:pointer}
+@media(hover:hover){#site .quiet:hover{background:var(--deep);border-color:var(--deep);color:var(--white)}}
+#site .lin [hidden]{display:none!important}
+@media(hover:hover){#site .floor .quiet:hover{background:var(--white);border-color:var(--white);color:var(--deep)}}
+#site .lin :focus-visible{outline:3px solid var(--deep);outline-offset:3px}
+#site .floor :focus-visible,#site .dark :focus-visible{outline-color:var(--white)}
 
 /* Stage: one big ball on one floor */
-.stage{position:relative;overflow:hidden;background:var(--sky)}
-.stage>.roller{position:absolute;left:0;bottom:0;width:calc(var(--r)*2);height:calc(var(--r)*2);cursor:grab;touch-action:pan-y;will-change:transform}
-.stage>.roller:active{cursor:grabbing}
-.floor{background:var(--deep);color:var(--white)}
-.floor .cap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:18px 40px}
-.floor .cap h2{margin:0 0 4px;font-size:22px;line-height:1.2;font-weight:800;text-wrap:balance}
-.floor .cap p{margin:0;font-size:18px;line-height:1.45;max-width:46ch;color:var(--pink)}
-.floor .keys{display:flex;gap:10px}
-.floor .push{background:var(--pink);color:var(--deep)}.floor .push::before{background:radial-gradient(ellipse 5.5px 9.5px at center,var(--pink) 96%,#0000 100%),var(--hot)}
+#site .stage{position:relative;overflow:hidden;background:var(--sky)}
+#site .stage>.roller{position:absolute;left:0;bottom:0;width:calc(var(--r)*2);height:calc(var(--r)*2);cursor:grab;touch-action:pan-y;will-change:transform}
+#site .stage>.roller:active{cursor:grabbing}
+#site .floor{background:var(--deep);color:var(--white)}
+#site .floor .cap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:18px 40px}
+#site .floor .cap h2{margin:0 0 4px;font-size:22px;line-height:1.2;font-weight:800;text-wrap:balance}
+#site .floor .cap p{margin:0;font-size:18px;line-height:1.45;max-width:46ch;color:var(--pink)}
+#site .floor .keys{display:flex;gap:10px}
+#site .floor .push{background:var(--pink);color:var(--deep)}#site .floor .push::before{background:radial-gradient(ellipse 5.5px 9.5px at center,var(--pink) 96%,#0000 100%),var(--hot)}
 
 /* World: a product keeps its own colours, the site keeps the shape */
-.world{position:relative;display:flex;flex-direction:column;min-height:560px;padding:28px 26px 26px;overflow:hidden;background:var(--w-bg);color:var(--w-ink);text-decoration:none}
-.world h3{margin:0;font-size:34px;line-height:1.02;font-weight:900;letter-spacing:-.025em;max-width:12ch;text-wrap:balance;position:relative;z-index:1}
-.world p{margin:14px 0 0;font-size:17px;line-height:1.45;max-width:34ch;position:relative;z-index:1}
-.world b{position:relative;z-index:1;margin-top:auto;align-self:flex-start;padding:14px 20px;border-radius:999px;background:var(--w-btn);color:var(--w-btn-ink);font-size:17px;line-height:1.1;font-weight:700}
-.world .art{position:absolute;right:-19%;bottom:-6%;width:86%;transition:transform .9s cubic-bezier(.3,1.1,.5,1)}
-div.world b{box-shadow:inset 0 0 0 2px currentColor}
-@media(hover:hover){a.world:hover .art{transform:translateX(-22%) rotate(-62deg)}}
-.world:focus-visible{outline-offset:-6px;outline-color:currentColor}
+#site .world{position:relative;display:flex;flex-direction:column;min-height:560px;padding:28px 26px 26px;overflow:hidden;background:var(--w-bg);color:var(--w-ink);text-decoration:none}
+#site .world h3{margin:0;font-size:34px;line-height:1.02;font-weight:900;letter-spacing:-.025em;max-width:12ch;text-wrap:balance;position:relative;z-index:1}
+#site .world p{margin:14px 0 0;font-size:17px;line-height:1.45;max-width:34ch;position:relative;z-index:1}
+#site .world b{position:relative;z-index:1;margin-top:auto;align-self:flex-start;padding:14px 20px;border-radius:999px;background:var(--w-btn);color:var(--w-btn-ink);font-size:17px;line-height:1.1;font-weight:700}
+#site .world .art{position:absolute;right:-19%;bottom:-6%;width:86%;transition:transform .9s cubic-bezier(.3,1.1,.5,1)}
+#site div.world b{box-shadow:inset 0 0 0 2px currentColor}
+@media(hover:hover){#site a.world:hover .art{transform:translateX(-22%) rotate(-62deg)}}
+#site .world:focus-visible{outline-offset:-6px;outline-color:currentColor}
 
 /* Belief: a statement, its proof, and one small drawing standing on the rule */
-.belief{display:grid;grid-template-columns:minmax(0,1fr);gap:8px 48px;align-items:end;border-bottom:4px solid var(--deep);padding-top:44px}
-.belief h3{margin:0;font-size:clamp(38px,5.6vw,80px);line-height:.95;font-weight:900;letter-spacing:-.035em;text-wrap:balance}
-.belief p{margin:0;font-size:18px;line-height:1.5;max-width:44ch}
-.belief>div{padding-bottom:28px;display:grid;gap:14px}
-.belief svg{display:block;width:min(66%,300px);height:auto;margin-left:auto}
-@media(min-width:760px){.belief{grid-template-columns:minmax(0,1fr) 300px}.belief svg{width:100%}}
+#site .belief{display:grid;grid-template-columns:minmax(0,1fr);gap:8px 48px;align-items:end;border-bottom:4px solid var(--deep);padding-top:44px}
+#site .belief h3{margin:0;font-size:clamp(38px,5.6vw,80px);line-height:.95;font-weight:900;letter-spacing:-.035em;text-wrap:balance}
+#site .belief p{margin:0;font-size:18px;line-height:1.5;max-width:44ch}
+#site .belief>div{padding-bottom:28px;display:grid;gap:14px}
+#site .belief svg{display:block;width:min(66%,300px);height:auto;margin-left:auto}
+@media(min-width:760px){#site .belief{grid-template-columns:minmax(0,1fr) 300px}#site .belief svg{width:100%}}
 
 /* Reach: one circle that outgrows its old limit when someone pulls its edge */
-.reach{display:flex;flex-direction:column}
-.reach .field{position:relative;flex:1;min-height:360px;background:var(--sky);overflow:hidden;container-type:size}
-.reach .field>*{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);border-radius:50%}
-.reach .you{width:var(--w);height:var(--w);background:var(--deep);transition:width .8s cubic-bezier(.3,1.35,.5,1),height .8s cubic-bezier(.3,1.35,.5,1)}
-.reach .old{width:34cqmin;height:34cqmin;border:5px dotted var(--hot)}
-.reach.held .you,.reach.held .grip{transition:none}
-.reach .grip{width:52px;height:52px;padding:0;border:0;background:var(--hot);cursor:grab;touch-action:none;transform:translate(-50%,-50%) translate(var(--x),var(--y));transition:transform .8s cubic-bezier(.3,1.35,.5,1)}
-.reach .grip::before{content:"";position:absolute;inset:-10px;border-radius:50%}
-.reach .grip svg{display:block;width:52px;height:52px;transform:rotate(var(--a))}
-.reach.held .grip{cursor:grabbing}.reach .grip:focus-visible{outline-color:var(--white);box-shadow:0 0 0 3px var(--deep)}
-.reach b{pointer-events:none;color:var(--white);font-size:24px;line-height:1}
+#site .reach{display:flex;flex-direction:column}
+#site .reach .field{position:relative;flex:1;min-height:360px;background:var(--sky);overflow:hidden;container-type:size}
+#site .reach .field>*{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);border-radius:50%}
+#site .reach .you{width:var(--w);height:var(--w);background:var(--deep);transition:width .8s cubic-bezier(.3,1.35,.5,1),height .8s cubic-bezier(.3,1.35,.5,1)}
+#site .reach .old{width:34cqmin;height:34cqmin;border:5px dotted var(--hot)}
+#site .reach.held .you,#site .reach.held .grip{transition:none}
+#site .reach .grip{width:52px;height:52px;padding:0;border:0;background:var(--hot);cursor:grab;touch-action:none;transform:translate(-50%,-50%) translate(var(--x),var(--y));transition:transform .8s cubic-bezier(.3,1.35,.5,1)}
+#site .reach .grip::before{content:"";position:absolute;inset:-10px;border-radius:50%}
+#site .reach .grip svg{display:block;width:52px;height:52px;transform:rotate(var(--a))}
+#site .reach.held .grip{cursor:grabbing}#site .reach .grip:focus-visible{outline-color:var(--white);box-shadow:0 0 0 3px var(--deep)}
+#site .reach b{pointer-events:none;color:var(--white);font-size:24px;line-height:1}
 
-.nav{position:fixed;z-index:20;inset:0 0 auto;transition:background-color .25s,padding .25s;display:flex;align-items:center;justify-content:space-between;gap:20px;padding:18px clamp(18px,3.4vw,52px);font-weight:700;font-size:17px}
-.nav a{color:inherit;text-decoration:none;display:inline-flex;align-items:center;gap:10px;min-height:44px}
-.nav ul{display:flex;gap:28px;margin:0;padding:0;list-style:none}
-.nav li a{text-decoration:underline;text-decoration-color:#0000;text-decoration-thickness:3px;text-underline-offset:6px}.nav li a:hover{text-decoration-color:var(--hot)}
+#site .nav{position:fixed;z-index:20;inset:0 0 auto;transition:background-color .25s,padding .25s;display:flex;align-items:center;justify-content:space-between;gap:20px;padding:18px clamp(18px,3.4vw,52px);font-weight:700;font-size:17px}
+#site .nav a{color:inherit;text-decoration:none;display:inline-flex;align-items:center;gap:10px;min-height:44px}
+#site .nav ul{display:flex;gap:28px;margin:0;padding:0;list-style:none}
+#site .nav li a{text-decoration:underline;text-decoration-color:#0000;text-decoration-thickness:3px;text-underline-offset:6px}#site .nav li a:hover{text-decoration-color:var(--hot)}
 /* The bar stays put, takes the colour of the section under it, and marks where you are */
-html{scroll-padding-top:56px}.nav.moved{padding-block:8px;background-color:var(--bar,var(--sky))}
-.nav li a[aria-current]{text-decoration-color:var(--line,var(--hot))}
-#mark{display:block}#where{display:none}
+html{scroll-padding-top:56px}#site .nav.moved{padding-block:8px;background-color:var(--bar,var(--sky))}
+#site .nav li a[aria-current]{text-decoration-color:var(--line,var(--hot))}
+#site #mark{display:block}#site #where{display:none}
 @media(max-width:640px){
-#where{display:inline-flex;align-items:center;gap:10px;min-height:44px;padding:0;border:0;background:none;color:inherit;font:inherit;cursor:pointer}
-#where::after{content:"";width:9px;height:9px;border:solid currentColor;border-width:0 3px 3px 0;transform:translateY(-3px) rotate(45deg)}#where[aria-expanded=true]::after{transform:translateY(3px) rotate(225deg)}
-.nav ul{display:none;position:absolute;inset:100% 0 auto;padding:4px clamp(18px,3.4vw,52px) 20px;background-color:var(--bar,var(--sky));border-bottom:4px solid var(--deep)}#where[aria-expanded=true]+ul{display:grid;gap:0}
-.nav li a{display:flex;min-height:52px;font-size:30px;font-weight:900;letter-spacing:-.03em}}
-@media(prefers-reduced-motion:reduce){.push::before,.push span,.world .art,.reach .you,.reach .grip{transition:none!important}}
+#site #where{display:inline-flex;align-items:center;gap:10px;min-height:44px;padding:0;border:0;background:none;color:inherit;font:inherit;cursor:pointer}
+#site #where::after{content:"";width:9px;height:9px;border:solid currentColor;border-width:0 3px 3px 0;transform:translateY(-3px) rotate(45deg)}#site #where[aria-expanded=true]::after{transform:translateY(3px) rotate(225deg)}
+#site .nav ul{display:none;position:absolute;inset:100% 0 auto;padding:4px clamp(18px,3.4vw,52px) 20px;background-color:var(--bar,var(--sky));border-bottom:4px solid var(--deep)}#site #where[aria-expanded=true]+ul{display:grid;gap:0}
+#site .nav li a{display:flex;min-height:52px;font-size:30px;font-weight:900;letter-spacing:-.03em}}
+@media(prefers-reduced-motion:reduce){#site .push::before,#site .push span,#site .world .art,#site .reach .you,#site .reach .grip{transition:none!important}}
 
 </style>
 </head>
-<body class="lin">
+<body>
+
+<!-- ========== HOMEPAGE ========== -->
+<div id="site"><div class="lin">
 
 <style>
-#top{min-height:max(100svh,660px);display:flex;flex-direction:column}
-#top .stage{--home:.735;--r:min(37svh,24vw);flex:1;display:flex;flex-direction:column}
-#top .words{position:relative;z-index:1;pointer-events:none;padding-top:clamp(2px,1vh,12px)}
-#top .stage{padding-top:80px}
-h1{font-size:clamp(40px,11.4vw,186px)}h1 span{display:block}
-#top .words p{margin:clamp(16px,2.6vw,34px) 0 0;font-size:clamp(18px,1.6vw,23px);line-height:1.42;max-width:31ch;font-weight:500}
-#top .floor{padding-block:22px 24px}
-#top .cap>div:first-child{min-height:110px}
-@media(max-width:760px){#top .stage{--home:.6;--r:42vw;min-height:calc(84vw + 330px)}h1{font-size:14.2vw}#top .words p{max-width:34ch}#top .cap>div:first-child{min-height:136px}}
+#site #top{min-height:max(100svh,660px);display:flex;flex-direction:column}
+#site #top .stage{--home:.735;--r:min(37svh,24vw);flex:1;display:flex;flex-direction:column}
+#site #top .words{position:relative;z-index:1;pointer-events:none;padding-top:clamp(2px,1vh,12px)}
+#site #top .stage{padding-top:80px}
+#site h1{font-size:clamp(40px,11.4vw,186px)}#site h1 span{display:block}
+#site #top .words p{margin:clamp(16px,2.6vw,34px) 0 0;font-size:clamp(18px,1.6vw,23px);line-height:1.42;max-width:31ch;font-weight:500}
+#site #top .floor{padding-block:22px 24px}
+#site #top .cap>div:first-child{min-height:110px}
+@media(max-width:760px){#site #top .stage{--home:.6;--r:42vw;min-height:calc(84vw + 330px)}#site h1{font-size:14.2vw}#site #top .words p{max-width:34ch}#site #top .cap>div:first-child{min-height:136px}}
 </style>
 <nav class="nav" aria-label="Main"><a href="#top"><span id="mark"></span>Lin Emilie Lassen</a><button id="where" type="button" aria-expanded="false" aria-controls="menu"><span>Menu</span></button><ul id="menu"><li><a href="#why">Why</a></li><li><a href="#what">What</a></li><li><a href="#how">How</a></li><li><a href="#who">Who</a></li><li><a href="#hello">Say hello</a></li></ul></nav>
 <header id="top">
@@ -118,22 +121,22 @@ h1{font-size:clamp(40px,11.4vw,186px)}h1 span{display:block}
 </header>
 
 <style>
-#what{background:var(--pink)}
-#what .head{padding-block:clamp(56px,8vw,120px) clamp(28px,4vw,56px);display:grid;gap:clamp(22px,2.6vw,38px)}
-#what .shout{font-size:min(9.1vw,136px)}
-#what .head p{margin:0;font-size:clamp(18px,1.75vw,24px);line-height:1.45}.c{display:inline-block;white-space:nowrap}
-.worlds{display:grid}
-@media(min-width:860px){.worlds{grid-template-columns:repeat(2,minmax(0,1fr))}.world{min-height:min(76vh,640px);padding:40px}.world h3{font-size:clamp(38px,4.6vw,70px)}.world p{font-size:20px}.world .art{width:min(60%,480px);right:-7%;bottom:-16%}}
+#site #what{background:var(--pink)}
+#site #what .head{padding-block:clamp(56px,8vw,120px) clamp(28px,4vw,56px);display:grid;gap:clamp(22px,2.6vw,38px)}
+#site #what .shout{font-size:min(9.1vw,136px)}
+#site #what .head p{margin:0;font-size:clamp(18px,1.75vw,24px);line-height:1.45}#site .c{display:inline-block;white-space:nowrap}
+#site .worlds{display:grid}
+@media(min-width:860px){#site .worlds{grid-template-columns:repeat(2,minmax(0,1fr))}#site .world{min-height:min(76vh,640px);padding:40px}#site .world h3{font-size:clamp(38px,4.6vw,70px)}#site .world p{font-size:20px}#site .world .art{width:min(60%,480px);right:-7%;bottom:-16%}}
 </style>
 <main>
 <style>
-#why{background:var(--white);display:grid;grid-template-columns:minmax(0,1fr)}
-#why .words{padding-block:clamp(56px,8vw,120px)}
-#why .shout{font-size:min(11.5vw,88px)}
-#why .copy{display:grid;gap:.8em;margin-top:clamp(26px,3vw,42px);font-size:clamp(20px,1.8vw,26px);line-height:1.38;font-weight:500;max-width:27em}#why .copy p{margin:0}
-#why .cap{padding-block:22px 24px}#why .cap>div{min-height:86px;flex:1 1 230px}
-@media(min-width:980px){#why .shout{font-size:min(5.6vw,120px)}#why{grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);min-height:min(100svh,820px)}#why .words{align-self:center}}
-@media(max-width:979px){#why .field{flex:none;height:390px}}
+#site #why{background:var(--white);display:grid;grid-template-columns:minmax(0,1fr)}
+#site #why .words{padding-block:clamp(56px,8vw,120px)}
+#site #why .shout{font-size:min(11.5vw,88px)}
+#site #why .copy{display:grid;gap:.8em;margin-top:clamp(26px,3vw,42px);font-size:clamp(20px,1.8vw,26px);line-height:1.38;font-weight:500;max-width:27em}#site #why .copy p{margin:0}
+#site #why .cap{padding-block:22px 24px}#site #why .cap>div{min-height:86px;flex:1 1 230px}
+@media(min-width:980px){#site #why .shout{font-size:min(5.6vw,120px)}#site #why{grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);min-height:min(100svh,820px)}#site #why .words{align-self:center}}
+@media(max-width:979px){#site #why .field{flex:none;height:390px}}
 </style>
 <section id="why">
   <div class="words pad"><h2 class="shout"><span class="l">AI should</span> <span class="l">make you bigger</span></h2>
@@ -145,18 +148,18 @@ h1{font-size:clamp(40px,11.4vw,186px)}h1 span{display:block}
 </section>
 
 <section id="what">
-  <div class="head pad"><h2 class="shout"><span class="l">Don’t read about it.</span> <span class="l">Play with it.</span></h2><p><span class="c">Here are a few small versions</span> <span class="c">of products I have built.</span> <span class="c">Try to price a car,</span> <span class="c">make your first investment,</span> <span class="c">and find your next job.</span></p></div>
+  <div class="head pad"><h2 class="shout"><span class="l">Don’t read about it.</span> <span class="l">Play with it.</span></h2><p><span class="c">Here are a few small versions</span> <span class="c">of products I have built.</span> <span class="c">Try to price a car</span> <span class="c">or make your first investment.</span></p></div>
   <div class="worlds" id="worlds"></div>
 </section>
 
 <style>
-#how{background:var(--sky);padding-block:clamp(56px,8vw,120px)}
-#beliefs{margin:0;padding:0;list-style:none}
-#beliefs li{display:grid;grid-template-columns:minmax(0,1fr);gap:30px 5vw;padding-top:clamp(44px,5.2vw,84px);border-bottom:4px solid var(--deep)}
-#beliefs h3{margin:0 0 clamp(14px,1.4vw,22px);font-size:clamp(42px,6vw,96px);line-height:.96;font-weight:900;letter-spacing:-.04em}
-#beliefs p{margin:0;font-size:clamp(19px,1.6vw,23px);line-height:1.42;max-width:44ch}
-#beliefs svg{display:block;width:min(66%,240px);height:auto;margin-left:auto}
-@media(min-width:760px){#beliefs li{grid-template-columns:minmax(0,1fr) clamp(200px,24vw,360px);align-items:end}#beliefs li>div{padding-bottom:clamp(36px,4vw,64px)}#beliefs svg{width:100%}}
+#site #how{background:var(--sky);padding-block:clamp(56px,8vw,120px)}
+#site #beliefs{margin:0;padding:0;list-style:none}
+#site #beliefs li{display:grid;grid-template-columns:minmax(0,1fr);gap:30px 5vw;padding-top:clamp(44px,5.2vw,84px);border-bottom:4px solid var(--deep)}
+#site #beliefs h3{margin:0 0 clamp(14px,1.4vw,22px);font-size:clamp(42px,6vw,96px);line-height:.96;font-weight:900;letter-spacing:-.04em}
+#site #beliefs p{margin:0;font-size:clamp(19px,1.6vw,23px);line-height:1.42;max-width:44ch}
+#site #beliefs svg{display:block;width:min(66%,240px);height:auto;margin-left:auto}
+@media(min-width:760px){#site #beliefs li{grid-template-columns:minmax(0,1fr) clamp(200px,24vw,360px);align-items:end}#site #beliefs li>div{padding-bottom:clamp(36px,4vw,64px)}#site #beliefs svg{width:100%}}
 </style>
 <section id="how" class="pad">
   <h2 class="shout">How I work</h2>
@@ -164,43 +167,43 @@ h1{font-size:clamp(40px,11.4vw,186px)}h1 span{display:block}
 </section>
 
 <style>
-#show{background:var(--pink);padding-top:clamp(56px,8vw,120px);display:grid;gap:36px 60px}
-#show .shout{font-size:min(12.2vw,84px)}
-#show .copy{font-size:clamp(18px,1.6vw,22px);line-height:1.48;max-width:36em}#show p{margin:0}#show .copy p{margin-top:clamp(20px,2.4vw,34px)}
-.booth{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:0 6%;align-items:end;padding-inline:4%;overflow:hidden;height:clamp(250px,30vw,420px)}
-.booth>div{align-self:start}.booth>div:last-child{--ball:var(--sky);margin-top:34px}
-#pitch{background:var(--deep);color:var(--white);margin-inline:calc(-1*clamp(18px,3.4vw,52px));padding-block:30px 36px}
-#pitch .top{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:22px 48px}
-#idea{font-size:clamp(26px,3.2vw,46px);line-height:1.04;font-weight:900;letter-spacing:-.03em;max-width:20em;min-height:2.1em;text-wrap:balance}
-#pitch .keys{display:flex;flex-wrap:wrap;gap:10px}#pitch .keys button:first-child{min-width:170px;justify-content:center}
-@media(min-width:980px){#pitch .top{flex-wrap:nowrap}#idea{flex:1 1 0;min-width:0}#pitch .keys{flex:none;flex-wrap:nowrap}}
-@media(max-width:979px){#idea{width:100%}}
-#verdict{font-size:18px;line-height:1.45;color:var(--pink);min-height:3em;padding-top:12px}
-@media(max-width:560px){#idea{min-height:3.15em}#verdict{min-height:calc(2.9em + 12px)}}
-@media(min-width:980px){#show .shout{font-size:min(7vw,120px)}#show{grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);align-items:end}#show .copy{padding-bottom:64px}#pitch{grid-column:1/-1;margin-top:-36px}}
-@media(max-width:979px){#pitch{margin-top:-36px}}
+/* Sunny Valley: the puppets never change their mood, only the background gets worse */
+#site #show{background:var(--pink);padding-top:clamp(56px,8vw,120px)}#site #show p{margin:0}
+#site #show .copy{display:grid;gap:24px 60px;font-size:clamp(18px,1.6vw,22px);line-height:1.48}
+#site #show .shout{font-size:min(21vw,160px)}#site #show .gag{font-size:clamp(27px,2.9vw,42px);line-height:1.08;font-weight:900;letter-spacing:-.03em;margin-bottom:14px;text-wrap:balance}#site #show .copy p{text-wrap:pretty;max-width:32em}#site #show .when{margin-top:14px;font-weight:700}
+#site #valley{display:block;width:calc(100% + 2*clamp(18px,3.4vw,52px));margin:clamp(6px,2vw,24px) calc(-1*clamp(18px,3.4vw,52px)) 0;height:clamp(340px,40vw,580px)}
+#site #valley .doom{opacity:0;transform:translateY(18px);transition:opacity .4s,transform .6s cubic-bezier(.3,1.5,.5,1)}#site #valley .doom.on{opacity:1;transform:none}
+#site #valley .pup{transition:transform .35s cubic-bezier(.3,1.8,.5,1)}#site #valley.hop .pup{transform:translateY(-22px)}
+#site #pitch{background:var(--deep);color:var(--white);margin-inline:calc(-1*clamp(18px,3.4vw,52px));padding-block:30px 34px}
+#site #pitch .top{display:grid;gap:20px 48px;align-items:center}
+#site #idea{font-size:clamp(26px,3.2vw,46px);line-height:1.04;font-weight:900;letter-spacing:-.03em;max-width:20em;min-height:2.1em;text-wrap:balance}
+#site #pitch .keys{display:flex;flex-wrap:wrap;gap:10px}
+#site #verdict{font-size:18px;line-height:1.45;color:var(--pink);min-height:3em;padding-top:12px;text-wrap:pretty}
+@media(max-width:560px){#site #idea{min-height:3.15em}}
+@media(min-width:980px){#site #show .shout{font-size:min(12.4vw,200px)}#site #show .copy{grid-template-columns:auto minmax(0,1fr);align-items:end}#site #pitch .top{grid-template-columns:minmax(0,1fr) auto}#site #pitch .keys{min-width:310px}}
+@media(prefers-reduced-motion:reduce){#site #valley .doom,#site #valley .pup{transition:none}#site #valley.hop .pup{transform:none}}
 </style>
 <section id="show" class="pad">
-  <div class="copy"><h2 class="shout"><span class="l">I’m making</span> <span class="l">a puppet show</span> <span class="l">about the end</span> <span class="l">of the world</span></h2><p>I’m starting a podcast for adults with a friend. We take ideas from Silicon Valley and dissect them as products. Then we decide whether humanity should want them.</p></div>
-  <div class="booth"><div id="p1"></div><div id="p2"></div></div>
-  <div id="pitch" class="floor pad"><div class="top"><p id="idea"></p><div class="keys"><button class="quiet" type="button" data-v="yes">We want this</button><button class="quiet" type="button" data-v="no">We don’t want this</button></div></div><p id="verdict" aria-live="polite"></p></div>
+  <div class="copy"><h2 class="shout"><span class="l">Sunny</span> <span class="l">Valley</span></h2><div><p class="gag">The future is going to be amazing.</p><p>Two AI product managers roast the strange, the terrible, and the wonderful AI ideas that are about to change your life. With puppets.</p><p class="when">Coming in 2027. Pending human approval.</p></div></div>
+  <svg id="valley" viewBox="0 0 1440 580" preserveAspectRatio="xMidYMax slice" role="img" aria-label="Two smiling puppets in front of a smiling sun"></svg>
+  <div id="pitch" class="floor pad"><div class="top"><p id="idea"></p><div class="keys"><button class="quiet" type="button" data-v="1">Ship it</button><button class="quiet" type="button" data-v="2">Kill it</button></div></div><p id="verdict" aria-live="polite"></p></div>
 </section>
 
 <style>
-#who{background:var(--white);padding-block:clamp(44px,5vw,76px) clamp(40px,4.5vw,64px);overflow:clip}
-#who .top{display:grid;gap:36px 60px}
-#who .shout{font-size:min(10.3vw,96px)}
-#who .copy{font-size:clamp(19px,1.7vw,24px);line-height:1.48;max-width:30em;margin-top:clamp(24px,3vw,40px);display:grid;gap:.9em}#who p{margin:0}
-#record{display:block;width:min(78vw,340px);margin:0 -12vw 0 auto;padding:0;border:0;border-radius:50%;background:none;cursor:grab;touch-action:pan-y}#record:active{cursor:grabbing}
-#record svg{height:auto}
-#off{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:26px 14px;margin:clamp(40px,5vw,72px) 0 0;padding:0;list-style:none}
-#off li{font-weight:700;font-size:15px;text-align:center;display:grid;gap:8px;justify-items:center}
-#off svg{width:72px;height:auto;transition:transform .8s cubic-bezier(.3,1.2,.5,1)}
-@media(hover:hover){#off li:hover svg{transform:rotate(360deg)}}
-#who h3{margin:clamp(34px,3.6vw,52px) 0 0;font-size:clamp(22px,1.9vw,28px);line-height:1.1;font-weight:900;letter-spacing:-.025em}
-@media(min-width:760px){#off{grid-template-columns:repeat(6,max-content);column-gap:clamp(22px,2.6vw,40px)}}
-#off{margin-top:20px}#who .aside{margin-top:8px;font-size:clamp(17px,1.4vw,20px);line-height:1.45;text-wrap:balance}
-@media(min-width:980px){#who .shout{font-size:min(5.2vw,108px)}#who .top{grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);align-items:center}#record{width:min(40vw,560px);margin-block:-4vw;margin-right:-13vw}}
+#site #who{background:var(--white);padding-block:clamp(44px,5vw,76px) clamp(40px,4.5vw,64px);overflow:clip}
+#site #who .top{display:grid;gap:36px 60px}
+#site #who .shout{font-size:min(10.3vw,96px)}
+#site #who .copy{font-size:clamp(19px,1.7vw,24px);line-height:1.48;max-width:30em;margin-top:clamp(24px,3vw,40px);display:grid;gap:.9em}#site #who p{margin:0}
+#site #record{display:block;width:min(78vw,340px);margin:0 -12vw 0 auto;padding:0;border:0;border-radius:50%;background:none;cursor:grab;touch-action:pan-y}#site #record:active{cursor:grabbing}
+#site #record svg{height:auto}
+#site #off{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:26px 14px;margin:clamp(40px,5vw,72px) 0 0;padding:0;list-style:none}
+#site #off li{font-weight:700;font-size:15px;text-align:center;display:grid;gap:8px;justify-items:center}
+#site #off svg{width:72px;height:auto;transition:transform .8s cubic-bezier(.3,1.2,.5,1)}
+@media(hover:hover){#site #off li:hover svg{transform:rotate(360deg)}}
+#site #who h3{margin:clamp(34px,3.6vw,52px) 0 0;font-size:clamp(22px,1.9vw,28px);line-height:1.1;font-weight:900;letter-spacing:-.025em}
+@media(min-width:760px){#site #off{grid-template-columns:repeat(6,max-content);column-gap:clamp(22px,2.6vw,40px)}}
+#site #off{margin-top:20px}#site #who .aside{margin-top:8px;font-size:clamp(17px,1.4vw,20px);line-height:1.45;text-wrap:balance}
+@media(min-width:980px){#site #who .shout{font-size:min(5.2vw,108px)}#site #who .top{grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);align-items:center}#site #record{width:min(40vw,560px);margin-block:-4vw;margin-right:-13vw}}
 </style>
 <section id="who" class="pad">
   <div class="top">
@@ -215,23 +218,23 @@ h1{font-size:clamp(40px,11.4vw,186px)}h1 span{display:block}
 </main>
 
 <style>
-#hello{position:relative;background:var(--hot);overflow:hidden;padding-block:clamp(64px,9vw,130px) 0}
-#hello .shout{font-size:min(12.2vw,136px)}
-#hello .last{margin:clamp(18px,2vw,28px) 0 0;font-size:clamp(20px,1.9vw,27px);font-weight:500}
-#hello .row{display:flex;flex-wrap:wrap;gap:12px;padding-top:32px}
-#hello .push::before{background:radial-gradient(ellipse 5.5px 9.5px at center,var(--deep) 96%,#0000 100%),var(--pink)}
-#hello small{display:block;font-size:15px;padding-block:20px}
-.fine{display:flex;flex-wrap:wrap;gap:2px 20px;padding-block:28px 20px}#hello .fine small{padding:0;font-size:13px;line-height:1.45;color:var(--pink);opacity:.7}
-#hello .links{display:grid;gap:30px 40px;padding-block:40px 10px}#hello .links h3{margin:0 0 6px;font-size:15px;line-height:1.3;font-weight:600}#hello .links ul{margin:0;padding:0;list-style:none}#hello .links li,#hello .links p{margin:0;font-size:15px;line-height:1.45;color:var(--pink);padding:5px 0}#hello .links a{color:inherit;text-underline-offset:4px}#hello .links a:hover{color:var(--white)}
-#hello .links li{min-height:32px;box-sizing:border-box}
-#hello .links>div{position:relative}#hello .icons{display:grid;justify-items:start;margin-left:-11px}#hello .icons li{padding:0}
-#hello .icons a,#hello .icons button{display:grid;place-items:center;width:44px;height:32px;padding:0;border:0;border-radius:999px;background:none;color:var(--pink);cursor:pointer}#hello .icons a:hover,#hello .icons button:hover{color:var(--white)}
-.icons svg{display:block;width:22px;height:22px;fill:currentColor}
-#hello #copied{position:absolute;left:0;top:100%;padding:2px 0 0;white-space:nowrap;color:var(--white)}
-#hello #clocks li{display:grid;grid-template-columns:5em 3em 18px;gap:6px;align-items:center;justify-content:start}
-#clocks svg{width:18px;height:18px}#clocks time{color:var(--white)}#clocks li:last-child{--ball:var(--sky)}
-@media(min-width:760px){#hello .base{display:flex;align-items:flex-end;justify-content:space-between;gap:40px;padding-block:40px 28px}#hello .links{flex:none;grid-template-columns:repeat(2,max-content);column-gap:clamp(40px,5vw,72px);padding:0}#hello .fine{flex-direction:column;padding:0 0 6px;text-align:right}}
-#end{display:block;width:100%;height:auto;margin-top:clamp(36px,5vw,70px)}
+#site #hello{position:relative;background:var(--hot);overflow:hidden;padding-block:clamp(64px,9vw,130px) 0}
+#site #hello .shout{font-size:min(12.2vw,136px)}
+#site #hello .last{margin:clamp(18px,2vw,28px) 0 0;font-size:clamp(20px,1.9vw,27px);font-weight:500}
+#site #hello .row{display:flex;flex-wrap:wrap;gap:12px;padding-top:32px}
+#site #hello .push::before{background:radial-gradient(ellipse 5.5px 9.5px at center,var(--deep) 96%,#0000 100%),var(--pink)}
+#site #hello small{display:block;font-size:15px;padding-block:20px}
+#site .fine{display:flex;flex-wrap:wrap;gap:2px 20px;padding-block:28px 20px}#site #hello .fine small{padding:0;font-size:13px;line-height:1.45;color:var(--pink);opacity:.7}
+#site #hello .links{display:grid;gap:30px 40px;padding-block:40px 10px}#site #hello .links h3{margin:0 0 6px;font-size:15px;line-height:1.3;font-weight:600}#site #hello .links ul{margin:0;padding:0;list-style:none}#site #hello .links li,#site #hello .links p{margin:0;font-size:15px;line-height:1.45;color:var(--pink);padding:5px 0}#site #hello .links a{color:inherit;text-underline-offset:4px}#site #hello .links a:hover{color:var(--white)}
+#site #hello .links li{min-height:32px;box-sizing:border-box}
+#site #hello .links>div{position:relative}#site #hello .icons{display:grid;justify-items:start;margin-left:-11px}#site #hello .icons li{padding:0}
+#site #hello .icons a,#site #hello .icons button{display:grid;place-items:center;width:44px;height:32px;padding:0;border:0;border-radius:999px;background:none;color:var(--pink);cursor:pointer}#site #hello .icons a:hover,#site #hello .icons button:hover{color:var(--white)}
+#site .icons svg{display:block;width:22px;height:22px;fill:currentColor}
+#site #hello #copied{position:absolute;left:0;top:100%;padding:2px 0 0;white-space:nowrap;color:var(--white)}
+#site #hello #clocks li{display:grid;grid-template-columns:5em 3em 18px;gap:6px;align-items:center;justify-content:start}
+#site #clocks svg{width:18px;height:18px}#site #clocks time{color:var(--white)}#site #clocks li:last-child{--ball:var(--sky)}
+@media(min-width:760px){#site #hello .base{display:flex;align-items:flex-end;justify-content:space-between;gap:40px;padding-block:40px 28px}#site #hello .links{flex:none;grid-template-columns:repeat(2,max-content);column-gap:clamp(40px,5vw,72px);padding:0}#site #hello .fine{flex-direction:column;padding:0 0 6px;text-align:right}}
+#site #end{display:block;width:100%;height:auto;margin-top:clamp(36px,5vw,70px)}
 </style>
 <footer id="hello">
   <div class="pad"><h2 class="shout"><span class="l">Got something</span> <span class="l">impossible?</span></h2><p class="last">I thrive at the start of something new.</p><div class="row"><a class="push" href="mailto:hello@linemilielassen.com"><span>Get in touch</span></a></div></div>
@@ -241,6 +244,374 @@ h1{font-size:clamp(40px,11.4vw,186px)}h1 span{display:block}
     <div><h3>Right now</h3><ul id="clocks"></ul></div>
   </div><div class="fine"><small>The demos use invented data and are not Bloomberg or Cazoo pages.</small><small>© <span id="year">2026</span> Lin Emilie Lassen</small></div></div>
 </footer>
+</div></div>
+
+<!-- ========== CAZOO ========== -->
+<style>
+/* Sage, white, and red from the 2023 era Cazoo palette. One light look in every theme. Outfit throughout, Barlow Condensed only on the plate. */
+#cazoo{color-scheme:light;--sage:#bfd2c4;--pale:#e3ece7;--panel:#fff;--deep:#536257;--night:#3b473f;--dark:#222624;--dim:#4b594f;--edge:#cbd9cf;--hot:#cf4230}
+#cazoo *{box-sizing:border-box;min-width:0}
+#cazoo{margin:0;background:var(--sage);color:var(--dark);font:17px/1.5 Outfit,"Century Gothic",Arial,sans-serif;overflow-x:clip}
+#cazoo h1,#cazoo h2,#cazoo h3,#cazoo p,#cazoo ol,#cazoo ul{margin:0;font-weight:400}#cazoo ol,#cazoo ul{padding:0;list-style:none}
+#cazoo h1,#cazoo h2.big{font-weight:600;line-height:1.05;letter-spacing:-.01em;text-wrap:balance}
+#cazoo h1{font-size:clamp(34px,5.2vw,66px)}#cazoo h1 span{display:block}#cazoo h2.big{font-size:clamp(28px,3.8vw,42px)}
+#cazoo button,#cazoo input{font:inherit;color:inherit}#cazoo button{cursor:pointer}
+#cazoo :focus-visible{outline:3px solid currentColor;outline-offset:2px}
+#cazoo .in,#cazoo .wide{width:min(1180px,100% - 2*max(2.4vw,18px));margin-inline:auto}
+#cazoo .note{font-size:14px;line-height:1.45;color:var(--dim)}
+@media (prefers-reduced-motion:reduce){#cazoo *,#cazoo *::before,#cazoo *::after{animation:none!important;transition:none!important}}
+#cazoo .way{display:flex;justify-content:space-between;gap:20px;font-weight:600;margin-bottom:clamp(10px,2vw,26px)}#cazoo .way a{display:inline-flex;align-items:center;min-height:44px;color:inherit;text-decoration:none}#cazoo .way a:hover{text-decoration:underline;text-underline-offset:5px;text-decoration-thickness:2px}
+</style>
+<style>
+/* Phones: the colours keep their full width, and get a row of their own when there is no room */
+#cazoo #paints,#cazoo #p-spec .key{flex:none}
+/* Safari measures the dots instead of their buttons, so the width is set by hand */
+#cazoo #pans #paints{width:156px}#cazoo #pans .sw{width:26px}
+@container (min-width:960px){#cazoo #pans #paints{width:192px}#cazoo #pans .sw{width:32px}}
+@media(max-width:389px){#cazoo #pans #p-spec .keys{flex-wrap:wrap}#cazoo #paints{flex:0 0 100%}#cazoo .calc .go{padding-inline:13px}}
+</style>
+<div id="cazoo" hidden>
+<style>
+#cazoo #cazoo-story{padding-block:38px 40px}
+#cazoo .lead{display:grid;gap:12px}#cazoo .lead h1{padding-bottom:6px}#cazoo .lead .one{max-width:none}#cazoo .lead p{max-width:74ch;font-size:clamp(18px,1.6vw,21px);line-height:1.45}
+#cazoo #cazoo-wins{display:grid;gap:26px 40px;padding-top:34px}
+#cazoo #cazoo-wins li{border-top:2px solid var(--dark);padding-top:12px}
+#cazoo #cazoo-wins strong{display:block;font-size:clamp(44px,5vw,64px);line-height:1;font-weight:600;color:var(--hot);filter:brightness(.86);letter-spacing:-.02em}
+#cazoo #cazoo-wins p{padding:6px 0 12px;max-width:34ch;text-wrap:balance}
+#cazoo .bars{display:grid;gap:4px;font-size:14px;font-weight:500}#cazoo .bars i{font-style:normal;padding:3px 9px;background:var(--pale);border-radius:3px;white-space:nowrap}#cazoo .bars i.now{background:var(--deep);color:#fff}
+#cazoo .bars.land{display:flex;flex-wrap:wrap}
+@media(min-width:640px){#cazoo #cazoo-wins{grid-template-columns:repeat(3,minmax(0,1fr));gap:26px}}
+@media(min-width:1000px){#cazoo #cazoo-wins{gap:48px}}
+</style>
+<section id="cazoo-story">
+  <div class="in">
+    <nav class="way" aria-label="Main"><a href="#top">Lin Emilie Lassen</a><a href="#what">All products</a></nav><div class="lead">
+      <h1><span>Buying the right car. At the right price.</span> 100,000 times</h1>
+      <p class="one">Every used car is different and the market moves every day. A high bid loses money and a low bid loses the car.</p>
+      <p>I led Cazoo’s proprietary purchasing system from vision to launch and beyond. It combined independent prediction and optimisation models into one bid that balanced profit against volume. The modular architecture let us add new models, channels, and markets without rebuilding the core.</p>
+    </div>
+    <ul id="cazoo-wins">
+      <li><strong>100,000+</strong><p>cars bought in year one</p><div class="bars"><i style="width:42%">42,000 before</i><i class="now">100,000+</i></div></li>
+      <li><strong>105%</strong><p>increase in average gross profit per car</p><div class="bars"><i style="width:48.8%">Before</i><i class="now">With the MVP</i></div></li>
+      <li><strong>5 markets</strong><p>on one system with four added in six months</p><div class="bars land"><i>UK</i><i class="now">Germany</i><i class="now">France</i><i class="now">Spain</i><i class="now">Italy</i></div></li>
+    </ul>
+  </div>
+</section>
+
+<style>
+#cazoo #cazoo-try{padding-block:14px 56px}
+#cazoo #cazoo-try .in{padding-bottom:16px}
+#cazoo .wide{container-type:inline-size}
+#cazoo .calc{background:var(--panel);border:1px solid var(--edge);border-radius:8px;overflow:clip}
+#cazoo .show{position:relative;background:var(--pale);display:grid;gap:4px 32px;padding:20px 20px 8px;overflow:hidden}
+#cazoo .show>*{position:relative}#cazoo .beams{position:absolute!important;inset:0;width:100%;height:100%;fill:#ffffff80}
+#cazoo form label{display:block;font-weight:500;padding-bottom:6px}
+#cazoo .enter{display:flex;gap:10px}
+#cazoo .reg{display:flex;flex:1 1 180px;max-width:300px;height:56px;border:1px solid #8b988f;border-radius:4px;background:#fff;overflow:hidden}
+#cazoo .reg b{flex:none;width:36px;background:#000;color:#fff;display:grid;place-items:center;font:700 16px "Barlow Condensed",sans-serif}
+#cazoo .reg input{flex:1;width:100%;border:0;background:none;text-align:center;text-transform:uppercase;font:700 clamp(27px,4.1cqw,34px)/1 "Barlow Condensed","Arial Narrow",sans-serif;letter-spacing:.05em;padding:0 4px}
+#cazoo .reg input:focus{outline:0}#cazoo .reg:focus-within{outline:3px solid var(--dark);outline-offset:2px}
+#cazoo .go{flex:none;min-height:56px;padding-inline:22px;border:0;border-radius:4px;background:var(--hot);color:#fff;font-weight:600}
+#cazoo .your{padding-top:16px;color:var(--dim)}#cazoo .your strong{display:block;font-size:clamp(23px,2.9vw,31px);line-height:1.15;font-weight:600;color:var(--dark)}
+#cazoo #car{display:block;width:100%;max-width:470px;height:auto;margin:auto;overflow:visible;cursor:crosshair;touch-action:manipulation}
+#cazoo #car.leave #ride{animation:leave .45s cubic-bezier(.6,0,.9,.5) forwards}#cazoo #car.drive #ride{animation:drive .8s cubic-bezier(.2,.8,.3,1)}
+#cazoo #car.leave .hub{animation:spin .45s linear reverse}#cazoo #car.drive .hub{animation:spin .8s cubic-bezier(.2,.8,.3,1)}
+#cazoo .hub{transform-box:fill-box;transform-origin:center}@keyframes leave{to{transform:translateX(-1100px)}}@keyframes drive{from{transform:translateX(700px)}}@keyframes spin{from{transform:rotate(720deg)}}
+#cazoo .dent.new{animation:hit .25s ease-out}@keyframes hit{from{opacity:0;stroke-width:9}}
+#cazoo .tune{animation:tune .4s ease-out}@keyframes tune{from{opacity:0;transform:translateY(12px)}}
+#cazoo #car.scrap #ride{transform:rotate(-3deg) translateY(3px);transform-origin:96px 158px}#cazoo .smoke{display:none}#cazoo #car.scrap .smoke{display:block}#cazoo #car.scrap .notes{display:none}
+#cazoo .v{font-weight:600;font-variant-numeric:tabular-nums}#cazoo .end h3{font-size:17px;line-height:23px;font-weight:600}#cazoo .end p{font-size:14px;line-height:20px}
+#cazoo .pan{display:grid;gap:8px;align-content:center;min-height:128px;padding:14px 16px;border-top:1px solid var(--edge)}#cazoo .pan[hidden]{display:none}
+#cazoo .pan h3{font-size:16px;line-height:1.25;font-weight:600;white-space:nowrap}#cazoo #p-spec .keys{flex-wrap:nowrap;gap:5px}#cazoo #p-spec .key{font-size:14px;padding:0 8px}#cazoo .pan p{color:var(--dim);white-space:nowrap}
+#cazoo .keys{display:flex;flex-wrap:wrap;gap:6px 8px;align-items:center}
+#cazoo .keys input{width:100%;height:44px;margin:0;accent-color:var(--hot);cursor:pointer}
+#cazoo .key{height:44px;padding:0 16px;border:1px solid var(--deep);border-radius:4px;background:none;font-size:16px;font-weight:500}
+#cazoo .key:hover{background:var(--pale)}#cazoo .key[aria-pressed=true]{background:var(--deep);color:#fff}
+#cazoo #paints{display:flex}#cazoo .sw{flex:0 0 26px;height:44px;padding:0;border:0;background:none;display:grid;place-items:center}#cazoo .sw i{width:20px;height:20px;border-radius:50%;border:1px solid #00000059}
+#cazoo .sw[aria-pressed=true] i{outline:2px solid var(--dark);outline-offset:1px}
+#cazoo #strip{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:1px solid var(--edge)}
+#cazoo #strip button{position:relative;border:0;border-left:1px solid var(--edge);background:var(--panel);padding:10px 2px;text-align:center;box-shadow:inset 0 0 0 var(--hot);transition:background .25s}
+#cazoo #strip button:nth-child(4n+1){border-left:0}#cazoo #strip button:nth-child(n+5){border-top:1px solid var(--edge)}
+#cazoo #strip button:hover,#cazoo #strip button.hot{background:var(--pale)}#cazoo #strip button:focus-visible{outline-offset:-3px}
+#cazoo #strip button[aria-selected=true]{background:var(--pale);box-shadow:inset 0 4px 0 var(--hot)}
+#cazoo #strip button.wait>*{opacity:.22}
+#cazoo .nm{display:grid;place-items:center;min-height:34px;font-size:13px;line-height:16px;font-weight:500}
+#cazoo #strip .v{display:block;font-size:16px;line-height:26px}
+#cazoo .op{display:grid;place-items:center;border-radius:50%;background:var(--deep);color:#fff;font-weight:600;line-height:1;width:20px;height:20px;font-size:16px}
+#cazoo #strip .op{position:absolute;left:-10.5px;top:47px;z-index:2}#cazoo #strip button:nth-child(5) .op{left:1px}
+#cazoo .lane{display:none;position:relative;height:52px;margin:4px -2px 0;pointer-events:none}#cazoo .lane i{position:absolute;transition:top .25s,height .25s}
+#cazoo .bar{left:calc(50% - 13px);width:26px;border-radius:3px;background:var(--hot)}#cazoo .bar.up{background:var(--deep)}
+#cazoo .pre,#cazoo .ln{width:50%;height:2px;background:var(--dark);opacity:.35}#cazoo .pre{left:0}#cazoo .ln{left:50%}
+#cazoo .dot{left:calc(50% - 6px);width:12px;height:12px;margin-top:-5px;border-radius:50%;background:var(--deep)}
+#cazoo .end{display:grid;color:#fff}#cazoo .bid,#cazoo .list{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:4px 16px;padding:14px 16px}
+#cazoo .bid{background:var(--hot)}#cazoo .list{background:var(--night)}#cazoo .sum{display:flex;align-items:center;justify-content:flex-end;gap:10px}#cazoo .sum .op{width:28px;height:28px;font-size:21px;background:#fff;color:var(--hot)}
+#cazoo .bid .v{font-size:40px;line-height:46px}#cazoo .list .v{font-size:32px;line-height:40px}#cazoo .out{text-align:right;margin-left:auto}
+#cazoo .route{flex:1 0 100%;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4px;padding-bottom:4px;font-size:14px;font-weight:500;text-align:center}
+#cazoo .route li{padding:4px 2px;border-radius:4px;background:#ffffff1c;color:#dce8df}#cazoo .route li.on{background:#fff;color:var(--dark)}
+@container (min-width:620px){
+ #cazoo .pan{display:flex;justify-content:space-between;gap:28px;align-items:center;min-height:92px;padding:14px 28px}#cazoo .pan h3{font-size:18px}#cazoo .pan .keys{flex:0 1 auto}#cazoo .pan .keys:has(input){flex:0 1 480px}
+ #cazoo #strip{grid-template-columns:repeat(8,minmax(0,1fr))}#cazoo #strip button:nth-child(4n+1){border-left:1px solid var(--edge)}#cazoo #strip button:first-child{border-left:0}#cazoo #strip button:nth-child(n+5){border-top:0}
+ #cazoo #strip button{padding-top:14px}#cazoo #strip .op{top:51px}#cazoo #strip button:nth-child(5) .op{left:-10.5px}#cazoo .lane{display:block}
+ #cazoo #strip button[aria-selected=true]::before{content:"";position:absolute;left:calc(50% - 9px);top:-9px;width:18px;height:10px;background:var(--hot);clip-path:polygon(50% 0,100% 100%,0 100%);z-index:3}
+ #cazoo .end{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}#cazoo .bid,#cazoo .list{padding:14px 24px}
+}
+@container (min-width:960px){
+ #cazoo .pan h3{font-size:20px}#cazoo .sw{flex-basis:32px}#cazoo .sw i{width:23px;height:23px}#cazoo #p-spec .keys{gap:8px}#cazoo #p-spec .key{font-size:16px;padding:0 16px}
+ #cazoo .nm{font-size:16px;line-height:20px;min-height:24px}#cazoo #strip .v{font-size:25px;line-height:36px}#cazoo #strip .op{width:26px;height:26px;font-size:20px;left:-13.5px;top:43px}#cazoo #strip button:nth-child(5) .op{left:-13.5px}
+ #cazoo .bid,#cazoo .list{padding:16px 28px}#cazoo .bid .v{font-size:46px;line-height:50px}#cazoo .list .v{font-size:36px}
+}
+#cazoo #cazoo-try .note{padding-top:12px}
+@media(min-width:640px){#cazoo .show{grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);align-items:center;padding:22px 28px 8px}}
+@media(max-width:639px){#cazoo #car{max-width:330px}#cazoo .your{padding-top:10px}}
+</style>
+<section id="cazoo-try">
+  <div class="in">
+    <h2 class="big">Price a car yourself</h2>
+    <p>Enter a plate and tap the car to dent it. Tap any step in the calculation to change it.</p>
+  </div>
+  <div class="wide">
+    <div class="calc">
+      <div class="show">
+        <svg class="beams" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><path d="M58 0H67L78 100H47ZM88 0H97L112 100H86Z"/></svg>
+        <div>
+          <form id="look">
+            <label for="vrm">Enter a registration number</label>
+            <div class="enter"><span class="reg"><b aria-hidden="true">GB</b><input id="vrm" maxlength="8" autocomplete="off" autocapitalize="characters" spellcheck="false" value="LN21 CAR"></span><button class="go">Price it</button></div>
+          </form>
+          <p class="your">Your car<strong id="name"></strong><span id="facts"></span></p>
+        </div>
+        <svg id="car" viewBox="0 16 400 158" role="img" aria-label="The car. Tap it to add a dent."></svg>
+      </div>
+      <div id="pans"></div>
+      <div id="strip" role="tablist" aria-label="The calculation, left to right"></div>
+      <div class="end">
+        <div class="bid"><div><h3>Bid price</h3><p>How much are we willing to pay?</p></div><div class="out"><div class="sum"><span class="op" aria-hidden="true">=</span><b class="v" id="total"></b></div><p id="say"></p></div></div>
+        <div class="list"><ol class="route" id="route" aria-label="How we would sell it"><li>Retail</li><li>Wholesale</li><li>Scrap</li></ol><div><h3 id="lh"></h3><p id="lp" role="status"></p></div><b class="v out" id="list"></b></div>
+      </div>
+    </div>
+    <p class="note">More searches means fewer days to sell. All cars, prices, and cut-offs are made up.</p>
+  </div>
+</section>
+
+<style>
+#cazoo #scale{background:var(--pale);padding-block:clamp(36px,4.5vw,60px)}
+#cazoo #cazoo-ways{display:grid;gap:26px 34px;padding-top:24px}
+#cazoo #cazoo-ways li{display:grid;grid-template-columns:76px minmax(0,1fr);gap:18px;align-items:start}
+#cazoo #cazoo-ways svg{display:block;width:76px;height:44px;fill:var(--deep)}#cazoo #cazoo-ways .new{fill:var(--hot)}#cazoo #cazoo-ways .wire{fill:none;stroke:var(--deep);stroke-width:2}
+#cazoo #cazoo-ways h3{font-size:19px;line-height:1.25;font-weight:600;padding-bottom:4px}#cazoo #cazoo-ways p{font-size:16px;line-height:1.45;color:var(--dim)}
+@media(min-width:640px){#cazoo #cazoo-ways{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(min-width:960px){#cazoo #cazoo-ways{grid-template-columns:repeat(4,minmax(0,1fr))}#cazoo #cazoo-ways li{grid-template-columns:none;gap:14px}}
+</style>
+<section id="scale">
+  <div class="in">
+    <h2 class="big">Built to scale</h2>
+    <ul id="cazoo-ways">
+      <li><svg viewBox="0 0 76 44" aria-hidden="true"><rect x="0" y="14" width="16" height="16" rx="2"/><rect x="20" y="14" width="16" height="16" rx="2"/><rect x="40" y="14" width="16" height="16" rx="2"/><rect class="new" x="60" y="14" width="16" height="16" rx="2"/></svg><div><h3>Add a module</h3><p>A new signal becomes a new block in the chain.</p></div></li>
+      <li><svg viewBox="0 0 76 44" aria-hidden="true"><rect x="0" y="30" width="16" height="14" rx="2"/><rect x="20" y="20" width="16" height="24" rx="2"/><rect x="40" y="10" width="16" height="34" rx="2"/><rect class="new" x="60" y="0" width="16" height="44" rx="2"/></svg><div><h3>Make a module smarter</h3><p>A block can start as a simple rule and grow into a model.</p></div></li>
+      <li><svg viewBox="0 0 76 44" aria-hidden="true"><rect x="0" y="0" width="16" height="10" rx="2"/><rect x="0" y="17" width="16" height="10" rx="2"/><rect class="new" x="0" y="34" width="16" height="10" rx="2"/><path class="wire" d="M16 5C36 5 32 22 52 22M16 22H52M16 39C36 39 32 22 52 22"/><rect x="52" y="10" width="24" height="24" rx="2"/></svg><div><h3>Open a new channel</h3><p>Fleets, auctions, and consumers all feed the same calculation.</p></div></li>
+      <li><svg viewBox="0 0 76 44" aria-hidden="true"><rect x="0" y="0" width="16" height="10" rx="2"/><rect x="20" y="0" width="16" height="10" rx="2"/><rect x="40" y="0" width="16" height="10" rx="2"/><rect x="60" y="0" width="16" height="10" rx="2"/><rect x="0" y="17" width="16" height="10" rx="2"/><rect x="20" y="17" width="16" height="10" rx="2"/><rect x="40" y="17" width="16" height="10" rx="2"/><rect x="60" y="17" width="16" height="10" rx="2"/><rect class="new" x="0" y="34" width="16" height="10" rx="2"/><rect class="new" x="20" y="34" width="16" height="10" rx="2"/><rect class="new" x="40" y="34" width="16" height="10" rx="2"/><rect class="new" x="60" y="34" width="16" height="10" rx="2"/></svg><div><h3>Copy it to a new market</h3><p>The chain stays the same and only the inputs change.</p></div></li>
+    </ul>
+  </div>
+</section>
+
+<style>
+#cazoo #cazoo-how{background:var(--night);color:#fff;padding-block:clamp(44px,6vw,80px) 30px}
+#cazoo #cazoo-steps{display:grid;gap:26px 34px;padding-top:28px}#cazoo #cazoo-steps li{border-top:2px solid var(--sage);padding-top:12px}
+#cazoo #cazoo-steps h3{font-size:20px;line-height:1.25;font-weight:600;padding-bottom:6px}#cazoo #cazoo-steps p{color:#dce8df}
+#cazoo #cazoo-how .note{color:#bfd2c4;padding-top:48px}
+@media(min-width:640px){#cazoo #cazoo-steps{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(min-width:1000px){#cazoo #cazoo-steps{grid-template-columns:repeat(4,minmax(0,1fr))}}
+</style>
+<section id="cazoo-how">
+  <div class="in">
+    <h2 class="big">How we got there</h2>
+    <ol id="cazoo-steps">
+      <li><h3>Learned from the buyers</h3><p>We ran 20+ interviews and shadow sessions with our purchasers.</p></li>
+      <li><h3>Shipped a simple formula</h3><p>The MVP used market value, price position, depreciation, refurb costs, and margin.</p></li>
+      <li><h3>Tested in shadow mode</h3><p>New prices ran in the background before we used them to bid.</p></li>
+      <li><h3>Opened new channels</h3><p>We added corporate fleets, auction houses, and consumers. Buying from consumers doubled our volume.</p></li>
+    </ol>
+    <p class="note">This page is about my work at Cazoo. It is not a Cazoo page.</p>
+  </div>
+</section>
+
+</div>
+
+<!-- ========== BACON ========== -->
+<style>
+/* Deep green, mint, and light pink on white. In the app a colour always means a kind of investment */
+#bacon{color-scheme:light;--deep:#1f423c;--ink:#17302c;--mint:#6bd7c9;--pale:#d9f5f1;--pink:#f2bcc3;--teal:#127265;--soft:#f3f7f6;--line:#e3ebe9;--grey:#5b706c;--white:#fff;--mist:#f3f7f6}
+#bacon *{box-sizing:border-box;min-width:0}#bacon [hidden]{display:none!important}
+#bacon{margin:0;background:var(--white);color:var(--ink);font:18px/1.45 "Rethink Sans","Helvetica Neue",Arial,sans-serif;overflow-x:clip}
+#bacon h1,#bacon h2,#bacon h3,#bacon p,#bacon ul,#bacon ol,#bacon fieldset{margin:0}#bacon ul,#bacon ol{padding:0;list-style:none}
+#bacon h1,#bacon .big{font-weight:800;line-height:.96;letter-spacing:-.026em;text-wrap:balance}
+#bacon .big{font-size:clamp(38px,5vw,68px)}#bacon h3{font-size:21px;line-height:1.2;font-weight:800;letter-spacing:-.015em}
+#bacon button{font:inherit;color:inherit;cursor:pointer}#bacon a{color:inherit;text-underline-offset:4px}
+#bacon .in{max-width:1280px;margin-inline:auto;padding-inline:clamp(18px,3.9vw,50px)}
+#bacon .s{display:block;text-wrap:pretty}
+#bacon .btn{min-height:44px;padding:0 18px;border:0;border-radius:999px;background:var(--mist);font-weight:700;font-size:16px;white-space:nowrap}
+#bacon .btn.go{background:var(--deep);color:var(--white)}#bacon .btn:disabled{opacity:.45;cursor:default}
+@media(hover:hover){#bacon .btn:not(:disabled):hover{background:var(--ink);color:var(--white)}}
+#bacon :focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+#bacon .note{font-size:15px;line-height:1.45}
+@media(prefers-reduced-motion:reduce){#bacon *,#bacon *::before,#bacon *::after{animation:none!important;transition:none!important}}
+
+/* Why */
+#bacon #bacon-story{background:var(--white);overflow:clip;padding-block:22px clamp(44px,5vw,72px)}
+#bacon #bacon-story .home{display:inline-flex;align-items:center;min-height:44px;font-weight:700}
+#bacon h1{font-size:12.4vw;margin:10px 0 clamp(18px,2.2vw,30px)}#bacon h1 span{display:block}
+#bacon .lead p{max-width:42em}#bacon .lead .one{font-size:clamp(21px,2vw,27px);line-height:1.3;font-weight:700;letter-spacing:-.015em;margin-bottom:22px;text-wrap:pretty}#bacon .one a{text-decoration-thickness:2px}#bacon #ring{display:block;width:58vw;margin:26px -14vw 0 auto}#bacon .bars .out{position:relative;padding-inline:0;min-height:35px}#bacon .bars .out span{position:absolute;left:calc(100% + 10px);top:10px;color:var(--ink)}
+#bacon #bacon-wins{display:grid;gap:30px 48px;margin-top:clamp(30px,4vw,52px)}
+#bacon #bacon-wins li{border-top:2px solid var(--ink);padding-top:14px}
+#bacon #bacon-wins strong{display:block;font-weight:800;font-size:clamp(54px,6vw,84px);line-height:.95;letter-spacing:-.03em}
+#bacon #bacon-wins p{margin:6px 0 14px;text-wrap:balance}#bacon .lead p+p{margin-top:14px}
+#bacon .src{display:inline-flex;align-items:center;min-height:32px;margin-top:6px;font-size:14px;color:#4c625e;text-decoration-color:#4c625e66}
+#bacon .bars{display:grid;gap:5px}#bacon .bars i{display:block;font-style:normal;font-weight:700;font-size:15px;line-height:1;padding:10px 14px;border-radius:999px;background:var(--deep);color:var(--white);white-space:nowrap}#bacon .bars .her{background:var(--mint);color:var(--ink)}
+@media(min-width:760px){#bacon h1{font-size:min(7.5vw,104px)}#bacon #bacon-story .in{position:relative}#bacon .lead{max-width:min(60vw,760px)}#bacon #ring{position:absolute;top:84px;right:-3vw;margin:0;width:min(34vw,450px)}#bacon #bacon-wins{grid-template-columns:repeat(3,minmax(0,1fr))}}
+
+/* What: three screens of one app */
+#bacon #bacon-try{background:var(--pale);padding-block:clamp(48px,6vw,84px) clamp(28px,2.8vw,38px)}#bacon #bacon-try .in>p{margin-top:12px}
+#bacon #app{margin:30px auto 0;max-width:400px}
+#bacon .shell{background:#0d1b19;border-radius:50px;padding:8px;box-shadow:0 24px 50px -20px #1f423c59}
+#bacon .phone{position:relative;height:720px;border-radius:42px;overflow:hidden;background:var(--white);display:flex;flex-direction:column;font-size:16px;line-height:1.35}
+#bacon .stat{flex:none;height:46px;display:grid;grid-template-columns:1fr auto 1fr;align-items:center;padding:6px 26px 0;font-weight:700;font-size:14px}#bacon .stat i{width:86px;height:25px;border-radius:13px;background:#0d1b19}#bacon .stat svg{width:46px;height:14px;justify-self:end}
+#bacon .scr{flex:1;min-height:0;overflow-y:auto;padding:12px 20px 28px;scrollbar-width:none}#bacon .scr::-webkit-scrollbar{display:none}
+#bacon .phone h3{font-size:19px}#bacon .phone .t{color:var(--grey);font-size:14px}#bacon .phone .btn{font-size:16px;min-height:52px}
+#bacon #nav{flex:none;display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--line);padding:5px 14px 9px}
+#bacon #nav button{min-height:48px;border:0;background:none;color:var(--grey);font-weight:600;font-size:15px;border-radius:24px}#bacon #nav [aria-selected=true]{background:var(--pale);color:var(--ink);font-weight:700}
+@media(max-width:999px){#bacon .cell:not(.now){display:none}#bacon .phone{height:690px}#bacon #nav{background:var(--white);margin:-71px 8px 8px;height:63px;position:relative;border-radius:0 0 42px 42px}#bacon .phone .scr{padding-bottom:84px}#bacon .phone #sheet{padding-bottom:78px}}
+@media(min-width:1000px){#bacon #app{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(18px,2.6vw,36px);max-width:none}#bacon #nav{display:none}}
+/* Risk */
+#bacon .risk .scr{display:flex;flex-direction:column}
+#bacon .prog{display:grid;grid-template-columns:44px minmax(0,1fr) 44px;align-items:center;gap:6px;margin:0 -8px}#bacon .prog span{height:4px;border-radius:2px;background:var(--line);overflow:hidden}#bacon .prog i{display:block;height:100%;border-radius:2px;background:var(--teal);transition:width .3s}#bacon .prog b{font-weight:600;font-size:14px;color:var(--grey);text-align:right;padding-right:8px;white-space:nowrap}
+#bacon .ico{width:44px;height:44px;border:0;border-radius:50%;background:none;display:grid;place-items:center;padding:0}#bacon .ico svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round}#bacon .ico:disabled{visibility:hidden}@media(hover:hover){#bacon .ico:hover{background:var(--soft)}}
+#bacon #q{font-size:28px;line-height:1.1;font-weight:700;letter-spacing:-.025em;text-wrap:balance;outline:0;margin:26px 0 22px}
+#bacon #opts{display:grid;gap:10px}#bacon #opts button{min-height:60px;padding:10px 20px;border:1.5px solid var(--line);border-radius:18px;background:var(--white);text-align:left;font-weight:600;font-size:17px;line-height:1.2}
+#bacon #opts [aria-pressed=true]{background:var(--pale);border-color:var(--teal)}@media(hover:hover){#bacon #opts button:hover{border-color:var(--teal)}}
+#bacon .foot{margin-top:auto;padding-top:20px;display:grid;gap:4px}#bacon .txt{border:0;background:none;min-height:44px;font-weight:600;font-size:16px;color:var(--teal)}@media(hover:hover){#bacon .txt:hover{text-decoration:underline;text-underline-offset:4px}}
+#bacon #money{display:grid;gap:12px}#bacon .field{background:var(--soft);border-radius:20px;padding:15px 18px 12px}#bacon .field label{font-weight:600;font-size:15px;color:var(--grey);display:block}#bacon .field div{display:flex;align-items:center;font-weight:700;font-size:36px;letter-spacing:-.03em;line-height:1.2}
+#bacon .field input{width:100%;border:0;background:none;font:inherit;letter-spacing:inherit;color:inherit;padding:0 0 0 2px;outline:0;-moz-appearance:textfield}#bacon .field input::-webkit-inner-spin-button{display:none}#bacon .field:focus-within{box-shadow:inset 0 0 0 2px var(--teal)}
+#bacon .seg{display:grid;grid-auto-flow:column;grid-auto-columns:1fr;background:var(--soft);border-radius:999px;padding:4px}#bacon .seg button{min-height:44px;border:0;border-radius:999px;background:none;font-weight:600;font-size:15px;color:var(--grey)}#bacon .seg [aria-pressed=true]{background:var(--white);color:var(--ink);box-shadow:0 1px 5px #1f423c26}
+#bacon .field .seg{background:var(--line);margin-top:8px}
+#bacon .res{margin:26px 0 20px}#bacon .res p{color:var(--grey)}#bacon .res h3{font-size:44px;line-height:1;letter-spacing:-.04em;margin:4px 0 14px}
+#bacon .lim{display:grid;gap:14px;background:var(--soft);border-radius:20px;padding:18px}#bacon .lim div{font-weight:600;font-size:15px;display:grid;gap:8px}#bacon .lim span{height:8px;border-radius:4px;background:var(--line);overflow:hidden}#bacon .lim i{display:block;height:100%;border-radius:4px;background:var(--teal)}
+/* You */
+#bacon .face{display:grid;place-items:center;flex:none;width:44px;height:44px;border-radius:50%;background:var(--f);color:var(--ink);font-weight:700;font-size:18px}
+#bacon .top{display:flex;align-items:center;gap:12px}#bacon .top>div{flex:1}#bacon .pill{font-weight:600;font-size:14px;padding:6px 12px;border-radius:999px;background:var(--pale);white-space:nowrap}
+#bacon #could{font-size:48px;line-height:1.05;font-weight:700;letter-spacing:-.045em;font-variant-numeric:tabular-nums}#bacon .lbl{color:var(--grey);font-size:15px;margin-top:20px}#bacon #gain{color:var(--teal);font-weight:600;font-size:15px;margin-top:4px}
+#bacon #fan{display:block;width:100%;height:132px;margin-top:14px;overflow:visible}#bacon .ax{display:flex;justify-content:space-between;color:var(--grey);font-size:14px;margin-top:6px}
+#bacon #ends{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:14px;font-size:14px;color:var(--grey)}#bacon #ends li{background:var(--soft);border-radius:14px;padding:10px 12px}#bacon #ends b{display:block;font-size:16px;font-weight:700;color:var(--ink);font-variant-numeric:tabular-nums}
+#bacon .sw{width:100%;display:flex;justify-content:space-between;align-items:center;gap:14px;min-height:52px;border:0;background:none;padding:6px 0;font-weight:600;font-size:16px;text-align:left}#bacon .sw small{display:block;font-weight:400;font-size:14px;color:var(--grey);line-height:1.3}#bacon .sw i{flex:none;position:relative;width:48px;height:28px;border-radius:14px;background:#c4d1ce;transition:background .2s}#bacon .sw i::after{content:"";position:absolute;left:3px;top:3px;width:22px;height:22px;border-radius:50%;background:var(--white);transition:left .2s}#bacon .sw[aria-checked=true] i{background:var(--teal)}#bacon .sw[aria-checked=true] i::after{left:23px}
+#bacon .sec{border-top:1px solid var(--line);margin-top:12px;padding-top:20px}#bacon .sec>p{color:var(--grey);font-size:15px;margin-top:3px}
+#bacon .mix{display:flex;height:14px;gap:3px;margin:16px 0 6px}#bacon .mix i{border-radius:4px;transition:flex-grow .4s;min-width:3px}#bacon .mix i:first-child{border-radius:7px 4px 4px 7px}#bacon .mix i:last-child{border-radius:4px 7px 7px 4px}
+#bacon .kind{width:100%;min-height:56px;display:grid;grid-template-columns:14px minmax(0,1fr) auto auto 18px;gap:12px;align-items:center;border:0;border-bottom:1px solid var(--line);background:none;padding:0;font-size:16px;font-weight:600;text-align:left}#bacon .kind>i{width:14px;height:14px;border-radius:5px}#bacon .kind>b{font-weight:700;font-variant-numeric:tabular-nums}#bacon .kind svg{width:16px;height:16px;fill:none;stroke:var(--grey);stroke-width:2.6;transition:transform .2s}#bacon .kind[aria-expanded=true] svg{transform:rotate(180deg)}#bacon div.kind svg{display:none}
+#bacon .stack{display:flex}#bacon .stack .face{width:26px;height:26px;font-size:12px;margin-left:-7px;border:2px solid var(--white);box-sizing:content-box}
+#bacon .own{display:grid;gap:2px;padding:6px 0 10px}#bacon .own li{display:flex;gap:10px;align-items:center;min-height:44px;font-size:15px}#bacon .own .face{width:30px;height:30px;font-size:13px}
+/* Friends */
+#bacon .tw{display:grid;grid-template-columns:40px minmax(0,1fr);gap:12px;padding:13px 0 15px;border-top:1px solid var(--line)}#bacon .tw.solo{grid-template-columns:minmax(0,1fr)}#bacon .tw .f{border:0;background:none;padding:0;border-radius:50%;align-self:start}#bacon .tw>.face,#bacon .tw .f .face{width:40px;height:40px;font-size:16px}
+#bacon .by{display:flex;justify-content:space-between;align-items:center;gap:10px;height:24px}#bacon .by b{font-weight:700}
+#bacon .like{display:inline-flex;align-items:center;gap:6px;min-width:44px;min-height:44px;justify-content:flex-end;border:0;background:none;padding:0;color:var(--grey);font-weight:600;font-size:14px;font-variant-numeric:tabular-nums}#bacon .like svg{width:19px;height:19px;fill:none;stroke:currentColor;stroke-width:2}#bacon .like[aria-pressed=true]{color:#c2566a}#bacon .like[aria-pressed=true] svg{fill:currentColor}
+#bacon .say{font-size:15px;line-height:1.35;text-wrap:pretty}
+#bacon .trade{display:flex;align-items:center;gap:11px;margin-top:9px;padding:8px 8px 8px 8px;border-radius:16px;background:var(--soft)}#bacon .trade p{flex:1;line-height:1.25;font-size:15px}#bacon .trade p b{display:block;font-weight:700}#bacon .trade .buy{background:var(--white);min-width:56px}#bacon .trade>.t{padding-right:8px}
+#bacon #row{display:flex;gap:18px;padding:18px 0 20px}#bacon #row button{border:0;background:none;padding:0;display:grid;gap:7px;justify-items:center;font-size:14px;line-height:1;color:var(--grey)}#bacon #row .face{width:56px;height:56px;font-size:22px;box-shadow:0 0 0 2.5px var(--white),0 0 0 4.5px var(--r)}
+#bacon .post{display:grid;grid-template-columns:44px minmax(0,1fr) auto;gap:2px 12px;align-items:center;padding:16px 0;border-top:1px solid var(--line)}#bacon .post .face{grid-row:span 2}#bacon .post>button.f{border:0;background:none;padding:0;border-radius:50%;grid-row:span 2;align-self:start}
+#bacon .post p{font-size:16px;line-height:1.3}#bacon .post .q{grid-column:2/-1;color:var(--ink);margin-top:7px;font-size:15px;line-height:1.4}#bacon .post .t{display:flex;align-items:center;gap:6px}#bacon .post .t i{width:10px;height:10px;border-radius:3px;flex:none}
+#bacon .buy{grid-row:span 2;min-height:44px;min-width:60px;padding:0 16px;border:0;border-radius:999px;background:var(--soft);font-weight:700;font-size:15px;color:var(--teal)}@media(hover:hover){#bacon .buy:hover,#bacon .fol:hover{background:var(--deep);color:var(--white)}}
+#bacon .post p b{white-space:nowrap}#bacon .post .q{text-wrap:pretty}#bacon #mix>:last-child{border-bottom:0}#bacon #prof .kind{grid-template-columns:14px minmax(0,1fr) 0 auto}
+#bacon .new{animation:pop .4s ease-out}@keyframes pop{from{transform:translateY(-14px)}}
+#bacon .fol{min-height:44px;padding:0 18px;border:0;border-radius:999px;background:var(--deep);color:var(--white);font-weight:700;font-size:15px}#bacon .fol[aria-pressed=true]{background:var(--soft);color:var(--ink)}
+#bacon #prof .top{margin:4px 0 20px}#bacon #prof .top .face{width:60px;height:60px;font-size:24px}#bacon #prof .ico{margin:-6px 0 0 -12px}#bacon #prof h3{font-size:22px}
+#bacon #warn{margin-top:10px;padding:12px 16px;border-radius:14px;background:#fbe6e8;font-size:15px;line-height:1.35}
+#bacon .tile svg{width:58%;height:58%;fill:currentColor;stroke-linecap:round;stroke-linejoin:round;stroke-width:2.2}#bacon .tile .cut{fill:none;stroke:var(--on)}#bacon .tile .ln{fill:none;stroke:currentColor}#bacon .tile{display:grid;place-items:center;flex:none;width:48px;height:48px;border-radius:15px;font-weight:700;font-size:20px}
+/* Buying */
+#bacon #shade{position:absolute;inset:0;background:#17302c73}
+#bacon #sheet{position:absolute;inset:auto 0 0;background:var(--white);border-radius:30px 30px 0 0;padding:20px 20px 26px;display:grid;gap:16px;animation:up .3s cubic-bezier(.2,.9,.3,1);outline:0}@keyframes up{from{transform:translateY(60%)}}
+#bacon #sheet h3{font-size:22px}#bacon #sheet .line{display:block;width:100%;height:84px;overflow:visible}
+#bacon #amt{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}#bacon #amt button{min-height:50px;border:1.5px solid var(--line);border-radius:16px;background:none;font-weight:700;font-size:18px}#bacon #amt [aria-pressed=true]{background:var(--pale);border-color:var(--teal)}
+#bacon .swipe{--x:0;position:relative;height:64px;border-radius:32px;overflow:hidden;background:linear-gradient(90deg,var(--mint) calc(32px + (100% - 64px)*var(--x)),var(--pale) 0);--arrow:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M9 5l7 7-7 7'/%3E%3C/svg%3E")}
+#bacon .swipe span{position:absolute;inset:0;display:grid;place-items:center;font-weight:700;font-size:17px;opacity:calc(1 - var(--x)*1.6);pointer-events:none}
+#bacon #swipe{position:absolute;inset:0;width:100%;height:100%;margin:0;-webkit-appearance:none;appearance:none;background:none;cursor:grab;touch-action:pan-y}#bacon #swipe:active{cursor:grabbing}
+#bacon #swipe::-webkit-slider-runnable-track{height:64px;background:none}#bacon #swipe::-moz-range-track{height:64px;background:none}
+#bacon #swipe::-webkit-slider-thumb{-webkit-appearance:none;width:64px;height:64px;border:6px solid transparent;border-radius:50%;background:var(--arrow) center/24px no-repeat content-box,var(--deep) padding-box}
+#bacon #swipe::-moz-range-thumb{box-sizing:border-box;width:64px;height:64px;border:6px solid transparent;border-radius:50%;background:var(--arrow) center/24px no-repeat content-box,var(--deep) padding-box}
+#bacon .swipe:has(:focus-visible){outline:3px solid var(--teal);outline-offset:3px}#bacon #swipe:focus-visible{outline:0}
+#bacon #sheet fieldset{border:0;padding:0;display:grid}#bacon #sheet legend{padding:0;margin-bottom:4px;color:var(--grey);font-size:15px}
+#bacon #sheet label{display:flex;justify-content:space-between;align-items:center;min-height:52px;border-bottom:1px solid var(--line);font-weight:600;cursor:pointer}#bacon #sheet input[type=radio]{width:22px;height:22px;margin:0;accent-color:var(--teal)}
+#bacon #bacon-try .in>.note{margin-top:clamp(36px,3.6vw,48px)}
+
+#bacon #design{background:var(--white);padding-block:clamp(44px,4.4vw,62px)}
+#bacon #bacon-ways,#bacon #bacon-steps{display:grid;gap:34px 40px;margin-top:clamp(26px,2.4vw,34px)}
+#bacon #bacon-ways svg{display:block;width:120px;height:72px;margin-bottom:16px;overflow:visible}#bacon #bacon-ways p,#bacon #bacon-steps p{margin-top:6px}
+#bacon #bacon-how{background:var(--soft);padding-block:clamp(44px,4.4vw,62px)}
+#bacon #bacon-steps li{border-top:2px solid var(--ink);padding-top:14px}#bacon #bacon-steps h3{font-size:clamp(23px,2vw,27px);line-height:1.12;letter-spacing:-.02em;text-wrap:balance}#bacon #bacon-steps p{margin-top:10px}
+@media(min-width:620px){#bacon #bacon-ways,#bacon #bacon-steps{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(min-width:1000px){#bacon #bacon-ways{grid-template-columns:repeat(4,minmax(0,1fr))}#bacon #bacon-steps{grid-template-columns:repeat(4,minmax(0,1fr))}#bacon #bacon-steps li{display:grid;grid-template-rows:subgrid;grid-row:span 2;gap:0}#bacon #bacon-steps h3{padding-right:12px}}
+#bacon .way{display:flex;justify-content:space-between;gap:20px;font-weight:700;margin-bottom:0}#bacon .way a{display:inline-flex;align-items:center;min-height:44px;color:inherit;text-decoration:none}#bacon .way a:hover{text-decoration:underline;text-underline-offset:5px;text-decoration-thickness:2px}
+</style>
+<style>
+/* Phones: the ring sits in the free space beside the headline */
+@media(max-width:759px){#bacon #bacon-story .in{position:relative}#bacon #ring{position:absolute;top:58px;right:-8vw;width:35vw;margin:0}#bacon h1{position:relative;z-index:1}}
+</style>
+<div id="bacon" hidden>
+<header id="bacon-story"><div class="in">
+  <nav class="way" aria-label="Main"><a href="#top">Lin Emilie Lassen</a><a href="#what">All products</a></nav>
+  <div class="lead">
+    <h1><span>Closing the</span> <span>gender wealth gap</span></h1>
+    <p class="one">Women in the UK have <a href="https://www.rbs.co.uk/premier-banking/insights/money-matters/closing-the-gender-investment-gap1.html">£678 billion</a> less invested than men. |The demand is there. The products aren’t.</p>
+    <p>Men start before they feel ready. Women keep learning and wait. The market answers with more education and that keeps them waiting. It’s a product problem and a huge missed opportunity.</p>
+    <p>Women tend to do things together and trust what their friends recommend. I co-founded Bacon to help women aged 25 to 35 turn that into action. You see what your friends invest in, pick an amount that feels small, and buy your first slice in one move. I led it as CEO from idea to proof of concept between 2020 and 2021.</p>
+  </div>
+  <svg id="ring" viewBox="-100 -100 200 200" aria-hidden="true"><circle r="100" fill="#6bd7c9"/><path fill="#f2bcc3" d="M0 0V-100A100 100 0 0 1 95.1 30.9Z"/><path fill="#1f423c" d="M0 0L95.1 30.9A100 100 0 0 1 0 100Z"/><circle r="40" fill="#fff"/></svg>
+  <ul id="bacon-wins">
+    <li><strong>73%</strong><p>of women think they need to learn a lot before they can invest</p><div class="bars"><i class="her">Sounds hard before they start 73%</i><i style="width:86.3%">Easier than expected after 63%</i></div><a class="src" href="https://www.scottishfinancialnews.com/articles/women-put-off-investing-by-misconceptions-over-complexity-study-finds">eToro 2026</a></li>
+    <li><strong>42%</strong><p>of women talk to friends and family before they invest</p><div class="bars"><i class="her">Women 42%</i><i style="width:69%">Men 29%</i></div><a class="src" href="https://home.barclays/news/press-releases/2021/10/women-turn-to-family-and-friends-before-making-investment-decisions0">Barclays 2021</a></li>
+    <li><strong>1.8%</strong><p>higher returns a year for women than for men once they invest</p><div class="bars"><i class="her">Women beat the market by 1.94%</i><i style="width:7.2%" class="out"><span>Men by 0.14%</span></i></div><a class="src" href="https://www.wbs.ac.uk/news/are-women-better-investors-than-men/">Warwick Business School 2018</a></li>
+  </ul>
+</div></header>
+
+<main>
+<section id="bacon-try"><div class="in">
+  <h2 class="big">Make your first investment</h2>
+  <p>Find your risk profile, see what your friends own, and slide to buy.</p>
+  <div id="app">
+    <div class="cell now" id="p0"><div class="shell"><section class="phone risk" aria-label="Your risk"><div class="stat" aria-hidden="true"><span>9:41</span><i></i><svg viewBox="0 0 46 14"><path fill="currentColor" d="M0 9h3v4H0zM5 6h3v7H5zM10 3h3v10h-3zM15 0h3v13h-3z"/><rect x="24.7" y="1.7" width="17.6" height="10.6" rx="3" fill="none" stroke="currentColor" stroke-width="1.4"/><rect x="26.8" y="3.8" width="11" height="6.4" rx="1.5" fill="currentColor"/></svg></div><div class="scr" id="risk"></div></section></div></div>
+    <div class="cell" id="p1"><div class="shell"><section class="phone" aria-label="Your profile"><div class="stat" aria-hidden="true"><span>9:41</span><i></i><svg viewBox="0 0 46 14"><path fill="currentColor" d="M0 9h3v4H0zM5 6h3v7H5zM10 3h3v10h-3zM15 0h3v13h-3z"/><rect x="24.7" y="1.7" width="17.6" height="10.6" rx="3" fill="none" stroke="currentColor" stroke-width="1.4"/><rect x="26.8" y="3.8" width="11" height="6.4" rx="1.5" fill="currentColor"/></svg></div><div class="scr" id="you">
+      <div class="top"><span class="face" style="--f:var(--pink)" aria-hidden="true">Y</span><div><h3>You</h3></div><span class="pill" id="kind"></span></div>
+      <p class="lbl" id="when"></p><p id="could" aria-live="polite"></p><p id="gain"></p>
+      <svg id="fan" viewBox="0 0 320 132" preserveAspectRatio="none" role="img" aria-label="How your money might grow"></svg><div class="ax"><span>Now</span><span id="bacon-end"></span></div>
+      <ul id="ends"></ul>
+      <button class="sw" id="crash" type="button" role="switch"><span>Add a market crash</span><i></i></button>
+      <div class="sec"><h3>Your portfolio</h3><p id="fit"></p><div id="mix"></div></div>
+      <div class="sec" id="mh"><h3>Your slices</h3><ul id="mine"></ul></div>
+    </div></section></div></div>
+    <div class="cell" id="p2"><div class="shell"><section class="phone" aria-label="Your friends"><div class="stat" aria-hidden="true"><span>9:41</span><i></i><svg viewBox="0 0 46 14"><path fill="currentColor" d="M0 9h3v4H0zM5 6h3v7H5zM10 3h3v10h-3zM15 0h3v13h-3z"/><rect x="24.7" y="1.7" width="17.6" height="10.6" rx="3" fill="none" stroke="currentColor" stroke-width="1.4"/><rect x="26.8" y="3.8" width="11" height="6.4" rx="1.5" fill="currentColor"/></svg></div><div class="scr" id="fr"><div id="home"><h3 style="font-size:26px">Friends</h3><div id="row" role="group" aria-label="Open a profile"></div><ul id="feed"></ul></div><div id="prof" hidden></div></div><div id="shade" hidden></div><div id="sheet" role="dialog" aria-modal="true" aria-label="Buy a slice" tabindex="-1" hidden></div></section></div></div>
+    <div id="nav" role="tablist" aria-label="Screens"><button type="button" role="tab" aria-controls="p0">Risk</button><button type="button" role="tab" aria-controls="p1">You</button><button type="button" role="tab" aria-controls="p2">Friends</button></div>
+  </div>
+  <p class="note">The people, companies, returns, and growth rates are all made up. The questions were rewritten for this demo. This is not investment advice.</p>
+</div></section>
+
+<section id="design"><div class="in">
+  <h2 class="big">Built for action</h2>
+  <ul id="bacon-ways">
+    <li><svg viewBox="0 0 120 72" aria-hidden="true"><circle cx="36" cy="36" r="36" fill="#6bd7c9"/><path fill="none" stroke="#1f423c" stroke-width="9" d="M19 37L32 50L55 24"/><path fill="#f2bcc3" d="M84 6h36v9H84zM84 24h26v9H84zM84 42h36v9H84zM84 60h18v9H84z"/></svg><h3>Skip the homework</h3><p>Answer twelve questions about your life and get a portfolio that fits.</p></li>
+    <li><svg viewBox="0 0 120 72" aria-hidden="true"><circle fill="#6bd7c9" r="27" cx="27" cy="45"/><circle fill="#1f423c" r="27" cx="91" cy="45"/><circle fill="#f2bcc3" r="19" cx="59" cy="22"/></svg><h3>Go with your friends</h3><p>See what people you trust invest in, so you never have to go first alone.</p></li>
+    <li><svg viewBox="0 0 120 72" aria-hidden="true"><path fill="#6bd7c9" d="M36 0A36 36 0 1 0 72 36H36z"/><path fill="#1f423c" d="M46 26V-6A32 32 0 0 1 78 26z"/></svg><h3>Start small</h3><p>Buy a slice of a share and add more when it feels right.</p></li>
+    <li><svg viewBox="0 0 120 72" aria-hidden="true"><rect fill="#1f423c" y="14" width="112" height="44" rx="22"/><circle fill="#6bd7c9" r="16" cx="90" cy="36"/><path fill="#f2bcc3" d="M20 32h44v8H20z"/></svg><h3>Do it in one move</h3><p>One slide takes you from thinking about it to being an investor.</p></li>
+  </ul>
+</div></section>
+
+<section id="bacon-how"><div class="in">
+  <h2 class="big">How we got there</h2>
+  <ol id="bacon-steps">
+    <li><h3>5 focus groups at the pub</h3><p>We invited women to talk openly about money. They wanted to invest and hadn’t taken the first step.</p></li>
+    <li><h3>9+ platforms compared</h3><p>We put new tech platforms next to traditional ones. Both made investing sound harder than it has to be.</p></li>
+    <li><h3>A risk model tested by 25+ women</h3><p>We built it on real exchange data. Each woman got a portfolio she could buy the next day.</p></li>
+    <li><h3>Privacy built into sharing</h3><p>The majority felt uncomfortable sharing investments online, so everyone decides what their friends can see.</p></li>
+  </ol>
+</div></section>
+</main>
+
+</div>
+
 
 <script>
 /* @ds-bundle: {"format":4,"namespace":"Lin","components":[{"name":"Stage"},{"name":"BallFaces"},{"name":"PushButton"},{"name":"World"},{"name":"Belief"},{"name":"Agency"},{"name":"Puppets"},{"name":"Nav"}]} */
@@ -355,10 +726,11 @@ $('go').onclick = () => st.push(1); $('back').onclick = () => st.push(-1);
 $('mark').innerHTML = Lin.ball('zero', 30);
 // The bar follows the page. The puppet show has no link of its own so it counts as Who
 {
-  const bar = document.querySelector('.nav'), where = $('where'), links = [...bar.querySelectorAll('li a')], parts = [...document.querySelectorAll('#top,main>section,#hello')], calm = matchMedia('(prefers-reduced-motion:reduce)');
+  const bar = document.querySelector('.nav'), where = $('where'), links = [...bar.querySelectorAll('li a')], parts = [...$('site').querySelectorAll('#top,main>section,#hello')], calm = matchMedia('(prefers-reduced-motion:reduce)');
   const open = on => where.setAttribute('aria-expanded', on);
   const at = y => parts.filter(p => p.getBoundingClientRect().top <= y).pop() || parts[0];
   const follow = () => {
+    if ($('site').hidden) return;
     const end = innerHeight + scrollY >= document.documentElement.scrollHeight - 4, under = at(60).id, here = end ? 'hello' : at(innerHeight * .4).id, id = here === 'show' ? 'who' : here;
     bar.classList.toggle('moved', scrollY > 8);
     const tone = getComputedStyle(under === 'top' ? $('stage') : $(under)).backgroundColor;
@@ -375,10 +747,10 @@ $('mark').innerHTML = Lin.ball('zero', 30);
 }
 
 const WORLDS = [
-  ['Buying the right car', 'A high bid loses money and a low bid loses the car. Cazoo’s purchasing system found the right price 100,000 times in its first year.', 'Price a car', 'https://claude.ai/artifact/GT2r5TstMarhGXUHH1Grba', 'wheel', '--w-bg:#bfd2c4;--w-ink:#222624;--w-btn:#222624;--w-btn-ink:#fff;--ball:#cf4230;--ball-ink:#222624;--ball-alt:#fff'],
-  ['Closing the gender wealth gap', 'Women in the UK have £678 billion less invested than men. I co-founded an app to make the first step easy.', 'Take the first step', 'https://claude.ai/artifact/Gsn463hotV6Ku3EwmPXxh6', 'folio', '--w-bg:#fff;--w-ink:#1f423c;--w-btn:#1f423c;--w-btn-ink:#fff;--ball:#6bd7c9;--ball-ink:#1f423c;--ball-alt:#f2bcc3'],
-  ['Let the job find you', 'Job hunting eats the hours you should spend on better things. This agent does the searching and brings you only the roles worth your attention.', 'See the agent', 'https://claude.ai/artifact/Hv2azV6T9TW6BCBzRiPuAG', 'radar', '--w-bg:#2340e8;--w-ink:#fff;--w-btn:#0b1450;--w-btn-ink:#fff;--ball:#fff;--ball-ink:#2340e8;--ball-alt:#2340e8'],
-  ['The cost of bad behaviour', 'New product for institutional investors.|In beta and launching in H1 2027.', 'Coming soon', '', 'sev', '--w-bg:#000;--w-ink:#fff;--w-btn:#000;--w-btn-ink:#fff;--ball:#fb8b1e;--ball-ink:#000;--ball-alt:#ff433d']];
+  ['Buying the right car', 'A high bid loses money and a low bid loses the car. Cazoo’s purchasing system found the right price 100,000 times in its first year.', 'Price a car', '#cazoo', 'wheel', '--w-bg:#bfd2c4;--w-ink:#222624;--w-btn:#222624;--w-btn-ink:#fff;--ball:#cf4230;--ball-ink:#222624;--ball-alt:#fff'],
+  ['Closing the gender wealth gap', 'Women in the UK have £678 billion less invested than men. I co-founded an app to make the first step easy.', 'Take the first step', '#bacon', 'folio', '--w-bg:#fff;--w-ink:#1f423c;--w-btn:#1f423c;--w-btn-ink:#fff;--ball:#6bd7c9;--ball-ink:#1f423c;--ball-alt:#f2bcc3'],
+  ['Let the job find you', 'Job hunting eats the hours you should spend on better things. This agent does the searching and brings you only the roles worth your attention.', 'Coming in January 2027', '', 'radar', '--w-bg:#2340e8;--w-ink:#fff;--w-btn:#0b1450;--w-btn-ink:#fff;--ball:#fff;--ball-ink:#2340e8;--ball-alt:#2340e8'],
+  ['The cost of bad behaviour', 'New product for institutional investors.|Now in beta.', 'Coming in 2027', '', 'sev', '--w-bg:#000;--w-ink:#fff;--w-btn:#000;--w-btn-ink:#fff;--ball:#fb8b1e;--ball-ink:#000;--ball-alt:#ff433d']];
 Lin.faces.sev = '<circle class="hot" r="100"/><path class="ink" d="M-34-58H34V-38H-12L-14-14C-8-18 0-20 8-20C28-20 42-6 42 16C42 40 25 56 0 56C-22 56-38 45-42 26L-20 20C-18 30-10 36 0 36C12 36 20 28 20 16C20 5 12-2 1-2C-7-2-13 1-17 6L-36 3Z"/>';
 Lin.faces.radar = '<circle class="hot" r="100"/><circle class="rule" r="74" stroke-width="5"/><circle class="rule" r="48" stroke-width="5"/><path class="ink" opacity=".22" d="M0 0L0-74A74 74 0 0 1 64-37Z"/><circle class="ink" r="16"/><circle class="ink" r="9" cx="38" cy="-46"/><circle class="ink" r="7" cx="-52" cy="20"/>';
 $('worlds').innerHTML = WORLDS.map(w => `<${w[3] ? `a href="${w[3]}"` : 'div'} class="world" style="${w[5]}"><h3>${w[0]}</h3><p>${lines(w[1])}</p><b>${w[2]}</b><div class="art">${Lin.ball(w[4])}</div></${w[3] ? 'a' : 'div'}>`).join('');
@@ -400,18 +772,40 @@ const REACH = [
   ['You outgrow the picture', 'Nobody has found the edge yet.']];
 Lin.reach($('reach'), n => { $('rh').textContent = REACH[n][0]; $('rp').innerHTML = lines(REACH[n][1]); $('reach').querySelector('.grip').setAttribute('aria-valuetext', REACH[n][0]); });
 
+// Startup ideas: the idea, if you ship it, if you kill it. Either way the background gets worse
 const IDEAS = [
-  ['An AI that calls your mum so you don’t have to', 'Your mum will know within four seconds.', 'Your mum is waiting for your call.'],
-  ['A fridge that negotiates with your insurance company', 'Your insurer now knows about the cheese.', 'Your cheese stays private.'],
-  ['Software that tells you what you just agreed to', 'Everyone should know what they signed.', 'A lawyer somewhere is very happy with you.'],
-  ['A digital you that goes on the first three dates', 'Your digital self is getting married in June.', 'You can be awkward in person like everyone else.']];
+  ['A pendant that listens all day and calls itself your best friend', 'It has already told your boss what you said at lunch. So supportive!', 'It heard that. No hard feelings!'],
+  ['Billboards in space', 'You can see the mattress sale from every country on Earth. Stunning!', 'It launched this morning. Twenty per cent off mattresses!'],
+  ['A satellite that sells you sunlight at night', 'Nobody has slept since Tuesday and everyone looks so tanned!', 'The investors loved it. Sleep is now a legacy feature!'],
+  ['A supplement that lets tech founders live forever', 'Great news! Your CEO is never going to retire.', 'He took it anyway. See you in 400 years!']];
+const END = ['Everything is fine here', 'Thank you for your feedback.'];
+{
+  const D = 'fill="var(--deep)"', H = 'fill="var(--hot)"', W = 'fill="var(--white)"', Y = 'fill="#FFD23F"', LN = 'fill="none" stroke="var(--deep)" stroke-linecap="round" stroke-linejoin="round"';
+  const flame = (x, y, k) => `<path ${H} transform="translate(${x} ${y}) scale(${k})" d="M0 0C-34 0-44-28-28-52C-24-40-16-38-14-46C-12-66-2-82 12-92C8-70 38-56 36-26C35-8 20 0 0 0Z"/><path ${Y} transform="translate(${x} ${y}) scale(${k * .5})" d="M0 0C-34 0-44-28-28-52C-24-40-16-38-14-46C-12-66-2-82 12-92C8-70 38-56 36-26C35-8 20 0 0 0Z"/>`;
+  const pup = (id, x, c) => `<g class="pup"><path ${D} d="M${x - 13} 330H${x + 13}V600H${x - 13}Z"/><circle fill="${c}" r="96" cx="${x}" cy="300"/>${[-35, 35].map(d => `<circle ${W} r="24" cx="${x + d}" cy="280"/>`).join('')}<g id="${id}">${[-35, 35].map(d => `<circle ${D} r="11.5" cx="${x + d}" cy="280"/>`).join('')}</g><path ${D} d="M${x - 44} 316H${x + 44}A44 44 0 0 1 ${x - 44} 316Z"/></g>`;
+  $('valley').innerHTML = `
+    <circle ${Y} r="168" cx="720" cy="262"/><path ${LN} stroke-width="9" d="M660 236Q674 218 688 236M752 236Q766 218 780 236M656 276Q720 344 784 276"/>
+    <g class="doom"><circle ${Y} r="66" cx="478" cy="92"/><path ${LN} stroke-width="6" d="M456 84Q462 76 468 84M488 84Q494 76 500 84M454 100Q478 126 502 100"/></g>
+    <g class="doom"><g transform="translate(-52 6)"><path ${LN} stroke-width="7" d="M930 58L948 82M1046 38L1032 62"/><path ${D} d="M900 72L1068 48L1080 130L912 154Z"/><text transform="translate(992 116) rotate(-8)" text-anchor="middle" fill="#FFD23F" font-family="var(--font-sans)" font-weight="900" font-size="46">SALE</text></g></g>
+    <path fill="var(--sky)" d="M0 470C180 380 330 390 480 440S820 380 1010 420S1290 370 1440 430V580H0Z"/>
+    <g class="doom"><path ${LN} stroke-width="12" d="M438 440V372"/><ellipse ${W} stroke="var(--deep)" stroke-width="9" cx="438" cy="346" rx="54" ry="32"/><circle ${D} r="17" cx="446" cy="346"/></g>
+    <g class="doom"><rect x="662" y="372" width="116" height="136" rx="26" fill="var(--white)" stroke="var(--deep)" stroke-width="8"/><path fill="#D8EDFB" d="M667 412H773V482A21 21 0 0 1 752 503H688A21 21 0 0 1 667 482Z"/><rect ${D} x="652" y="354" width="136" height="26" rx="9"/><circle fill="var(--pink)" stroke="var(--deep)" stroke-width="5" r="38" cx="720" cy="450"/><circle ${D} r="5.5" cx="707" cy="442"/><circle ${D} r="5.5" cx="733" cy="442"/><path ${W} stroke="var(--deep)" stroke-width="4" d="M700 456H740A20 18 0 0 1 700 456Z"/></g>
+    <g class="doom">${flame(684, 356, .55)}${flame(720, 356, .85)}${flame(756, 356, .5)}${flame(1010, 432, 1.1)}${flame(300, 420, 1.3)}${flame(1230, 410, 1.4)}<path ${H} d="M1420 0L1120 170L1108 130L1360 0Z"/><circle ${D} r="46" cx="1106" cy="164"/></g>
+    ${pup('l1', 556, 'var(--hot)')}${pup('l2', 884, 'var(--sky)')}
+    <path fill="#8CC5EC" d="M0 540C240 492 470 524 720 520S1200 486 1440 532V580H0Z"/>`;
+}
+// The order it falls apart in: eye, billboard, second sun, founder in a jar, and then all of it
+const doom = [2, 1, 0, 3, 4].map(k => $('valley').querySelectorAll('.doom')[k]), votes = [...document.querySelectorAll('#pitch button')];
 let n = 0, done = false;
-const cast = (m, l) => { $('p1').innerHTML = Lin.puppet(m, l ?? 1); $('p2').innerHTML = Lin.puppet(m === 'yes' ? 'no' : m === 'no' ? 'yes' : 'flat', l == null ? -1 : -l); };
-const votes = [...document.querySelectorAll('#pitch button')];
-function pitch() { done = false; $('idea').textContent = IDEAS[n][0]; $('idea').style.color = `var(--${['sky', 'hot', 'white', 'pink'][n % 4]})`; $('verdict').textContent = ''; votes[0].textContent = 'We want this'; votes[1].style.visibility = ''; cast('flat'); }
+const look = (x, y) => ['l1', 'l2'].forEach((id, k) => $(id).setAttribute('transform', `translate(${k ? -x : x} ${y})`));
+const say = (idea, verdict, a, b) => { $('idea').textContent = idea; $('verdict').textContent = verdict; votes[0].textContent = a; votes[1].hidden = !b; };
+function pitch() { done = false; $('idea').style.color = `var(--${['sky', 'pink', 'white', 'sky'][n]})`; say(IDEAS[n][0], '', 'Ship it', true); look(9, 0); if (!n) doom.forEach(d => d.classList.remove('on')); }
 votes.forEach(b => b.onclick = () => {
-  if (done) { n = (n + 1) % IDEAS.length; return pitch(); }
-  const v = b.dataset.v; $('verdict').textContent = IDEAS[n][v === 'yes' ? 1 : 2]; cast(v); done = true; votes[0].textContent = 'Next idea'; votes[1].style.visibility = 'hidden'; votes[0].focus({ preventScroll: true });
+  if (done) {
+    n++; if (n > 4) n = 0;
+    if (n < 4) pitch(); else { doom[4].classList.add('on'); look(0, -10); $('idea').style.color = '#FFD23F'; say(...END, 'Do it all again', false); }
+  } else { done = true; doom[n].classList.add('on'); look(0, 9); say(IDEAS[n][0], IDEAS[n][b.dataset.v], n < 3 ? 'Next idea' : 'What could go wrong?', false); $('valley').classList.add('hop'); setTimeout(() => $('valley').classList.remove('hop'), 260); }
+  votes[0].focus({ preventScroll: true });
 });
 pitch();
 // A record that spins when someone drags or taps it, then slows down
@@ -455,7 +849,338 @@ $('copy').onclick = async () => {
   try { await navigator.clipboard.writeText(mail); $('copied').textContent = 'Email copied'; copyTimer = setTimeout(() => $('copied').textContent = '', 2500); }
   catch { $('copied').textContent = mail; }
 };
-document.querySelectorAll('.words p,.copy p,.last,footer small').forEach(p => p.innerHTML = lines(p.innerHTML));
+$('site').querySelectorAll('.words p,.copy p,.last,footer small').forEach(p => p.innerHTML = lines(p.innerHTML));
+}
+</script>
+<script>
+{
+const $=i=>document.getElementById(i),gbp=n=>'£'+Math.round(n).toLocaleString('en-GB'),calm=matchMedia('(prefers-reduced-motion:reduce)');
+let S={vrm:'LN21 CAR',dents:[{x:240,y:102,r:20,c:180}],col:3,sun:true,rad:true,riv:null,pos:97,day:null,mar:null,own:null,sea:null,at:'spec'};
+/* ---------- Pricing engine ---------- */
+const COL=[['Grey','#7d858c',.015],['Black','#24262b',.01],['White','#f7f8f6',0],['Blue','#2b62c4',.005],['Red','#cf2027',-.015],['Pink','#f58bb5',-.08]]; // name, paint, what it adds to the price
+const BODY={
+ hatchback:{b:'M20 120C18 102 25 90 44 86L100 76C122 52 144 38 172 36L288 36C314 37 336 52 350 80L364 87C376 92 383 102 381 120L372 126L30 126Z',w:'M122 76C136 59 152 48 176 47L206 47L206 76Z M215 47L282 47C302 48 318 58 328 76L215 76Z'},
+ estate:{b:'M16 120C14 102 21 90 40 86L96 76C118 52 138 38 166 36L316 36C338 37 350 54 358 82L374 88C383 92 387 102 385 120L376 126L26 126Z',w:'M118 76C132 59 146 48 170 47L200 47L200 76Z M209 47L264 47L264 76L209 76Z M273 47L312 47C326 49 334 60 340 76L273 76Z'},
+ SUV:{b:'M18 118C16 94 22 78 40 73L98 64C114 40 130 25 160 23L300 23C326 24 342 42 350 70L370 77C382 82 386 94 384 118L374 124L28 124Z',w:'M118 64C130 46 142 35 164 34L200 34L200 64Z M209 34L264 34L264 64L209 64Z M273 34L298 34C314 36 324 48 330 64L273 64Z'}};
+const rnd=s=>{let h=2166136261;for(const c of s)h=Math.imul(h^c.charCodeAt(0),16777619);return()=>{h=Math.imul(h^h>>>15,2246822507);h=Math.imul(h^h>>>13,3266489909);return((h^=h>>>16)>>>0)/4294967296}};
+const CARS={ // make, model, trim, price when new, fuels, first and last year
+ hatchback:[['Volkswagen','Golf','Match',26500,['petrol','diesel'],2009,2026],['Ford','Fiesta','Titanium',21000,['petrol','diesel'],2008,2023],['Toyota','Yaris','Icon',22500,['petrol','hybrid'],2013,2026],['BMW','1 Series','Sport',29500,['petrol','diesel'],2011,2026]],
+ estate:[['Skoda','Octavia Estate','SE',27500,['petrol','diesel'],2008,2026],['Ford','Focus Estate','Titanium',27000,['petrol','diesel'],2008,2025],['Audi','A4 Avant','S line',39000,['petrol','diesel'],2008,2024],['Volvo','V60','R-Design',37500,['petrol','diesel'],2012,2021]],
+ SUV:[['Nissan','Qashqai','Acenta',28500,['petrol','diesel'],2008,2023],['Ford','Kuga','Titanium',32500,['petrol','diesel'],2008,2026],['Kia','Sportage','GT-Line',34000,['petrol','diesel'],2016,2026],['Hyundai','Tucson','SE Connect',32000,['petrol','hybrid'],2019,2026]]};
+function carOf(v){ // the same plate always gives the same invented car
+  const r=rnd(v.replace(/\s/g,'')),m=v.replace(/\s/g,'').match(/^[A-Z]{2}(\d\d)[A-Z]{3}$/);let y=m?2000+(+m[1]>50?+m[1]-50:+m[1]):0;
+  if(y<2008||y>2026)y=2014+Math.floor(r()*11);
+  const type=Object.keys(BODY)[Math.floor(r()*3)],age=2026-y,miles=Math.round((900+age*(5200+r()*6500))/100)*100;
+  const fits=CARS[type].filter(m=>y>=m[5]&&y<=m[6]),m2=fits[Math.floor(r()*fits.length)];
+  const c={type,y,miles,name:m2.slice(0,3).join(' '),fuel:m2[4][Math.floor(r()*m2[4].length)],col:Math.floor(r()*r()*5),base:Math.round(m2[3]*Math.pow(.885,age)*(1.06-miles/900000)/10)*10,day:26+Math.floor(r()*24),riv:20+Math.floor(r()*150),pos:94+Math.floor(r()*7),mar:600+Math.floor(r()*8)*100,sea:60+Math.floor(r()*400),own:Math.floor(r()*22)};
+  c.sun=r()>.6;c.rad=y>2015||r()>.5;return c;
+}
+let car=carOf(S.vrm);
+const val=k=>S[k]??car[k];
+const slide=(id,min,max,step,say)=>`<input type="range" id="${id}" min="${min}" max="${max}" step="${step}" aria-label="${say}">`;
+// id, name, the question it answers, its control
+const MODS=[
+ ['riv','Market price','What does it sell for today?',slide('riv',0,200,1,'Similar cars for sale')],
+ ['spec','Spec','What does it come with?','<span id="paints">'+COL.map((c,i)=>`<button class="sw" type="button" data-c="${i}" aria-label="${c[0]}"><i style="background:${c[1]}"></i></button>`).join('')+'</span><button class="key" id="sun" type="button">Sunroof</button><button class="key" id="rad" type="button">Bluetooth</button>'],
+ ['own','Inventory','How many do we already have?',slide('own',0,30,1,'Similar cars in stock')],
+ ['pos','Price position','Where in the market do we want to sit?',slide('pos',88,106,1,'Price against the market, in percent')],
+ ['fix','Refurb','What does it cost to fix up?','<button class="key" id="hit" type="button">Dent</button><button class="key" id="mend" type="button">Fix</button>'],
+ ['sea','Demand','Do customers want it?',slide('sea',0,500,5,'Website searches a week')],
+ ['day','Depreciation','How much value will it lose before it sells?',slide('day',1,120,1,'Days it takes to sell')],
+ ['mar','Margin','How much profit do we want to make?',slide('mar',0,3000,50,'Margin in pounds')]];
+const N=MODS.length,POS=3,EITHER=['spec','own','sea']; // these three can push the price up or down
+$('pans').innerHTML=MODS.map(m=>`<div class="pan" id="p-${m[0]}" role="tabpanel" aria-labelledby="m-${m[0]}" hidden><div><h3>${m[2]}</h3><p class="st"></p></div><div class="keys">${m[3]}</div></div>`).join('');
+$('strip').innerHTML=MODS.map((m,i)=>`<button type="button" role="tab" id="m-${m[0]}" aria-controls="p-${m[0]}">${i?'<span class="op"></span>':''}<span class="nm">${m[1]}</span><b class="v"></b><span class="lane">${i?'<i class="pre"></i>':''}<i class="ln"></i><i class="${i?'bar':'dot'}"></i></span></button>`).join('');
+const LI=[...$('strip').children],PAN=[...$('pans').children];
+const show=k=>MODS.forEach((m,i)=>{const on=m[0]===k;LI[i].setAttribute('aria-selected',on);LI[i].tabIndex=on?0:-1;PAN[i].hidden=!on});
+// how we would sell it: heading and line under it. All cut-offs are invented
+const ROUTE=[['List price','What we would sell it for'],['Trade price','What a dealer would pay as it is'],['Scrap value','What it is worth in parts']];
+
+function sums(){
+  const b=car.base,n=S.dents.length,c=COL[val('col')],x=(val('sun')?1:0)+(val('rad')?1:0),market=Math.round(b*(1.05-val('riv')/2000));
+  const spec=Math.round(b*(c[2]+(val('sun')?.022:0)+(val('rad')?.008:0))),own=Math.round(b*(.5-val('own')/30)*.06),before=market+spec+own,off=before-Math.round(before*val('pos')/100);
+  const cost=Math.round(S.dents.reduce((a,d,i)=>a+d.c*1.45**i,0)/10)*10; // each dent costs more than the last
+  const add=[market,spec,own,-off,-cost,Math.round(b*(val('sea')/500-.5)*.08),-Math.round(val('day')*b*.001),-val('mar')];
+  let p=0;const run=add.map(a=>p+=a);
+  const full=before-off+add[5],worth=Math.round((280+b*.008)/10)*10,route=p<worth?2:2026-car.y>8||car.miles>90000||cost>full*.12?1:0;
+  return{add,run,market,route,end:route>1?Math.round(worth*.06)*10:p,list:[full,full-cost,worth][route],say:[`${val('riv')} similar for sale`,`${c[0]} and ${x||'no'} ${x===1?'extra':'extras'}`,`${val('own')} in stock`,off?`${gbp(Math.abs(off))} ${off>0?'under':'over'} market`:'Same as the market',n?`${n} ${n===1?'dent':'dents'}`:'No dents',`${val('sea')} website searches a week`,`${val('day')} ${val('day')===1?'day':'days'} to sell`,`${Math.round(val('mar')/market*100)}% of its price`]};
+}
+const cash=n=>gbp(Math.max(0,n));
+let shown=0,tok=0,tw=0;
+function total(to){cancelAnimationFrame(tw);const from=shown||to,t0=performance.now();if(calm.matches||from===to){shown=to;$('total').textContent=cash(to);return}
+  const f=t=>{const q=Math.min(1,Math.max(0,(t-t0)/260));shown=Math.round(from+(to-from)*q);$('total').textContent=cash(shown);if(q<1)tw=requestAnimationFrame(f)};tw=requestAnimationFrame(f)}
+function pricing(...hot){
+  const r=sums(),lo=Math.min(...r.run),hi=Math.max(...r.run),span=Math.max(hi-lo,r.market*.05),y=v=>7+(hi-v)/span*38;
+  MODS.forEach((m,i)=>{const li=LI[i],a=r.add[i],at=r.run[i],from=i?r.run[i-1]:at,mark=li.querySelector('.lane').lastChild;
+    li.querySelector('.v').textContent=i===POS?val('pos')+'%':gbp(Math.abs(a));if(i)li.querySelector('.op').textContent=i===POS?'×':a>0||(!a&&EITHER.includes(m[0]))?'+':'−';
+    PAN[i].querySelector('.st').textContent=r.say[i];li.querySelector('.ln').style.top=y(at)-1+'px';if(i)li.querySelector('.pre').style.top=y(from)-1+'px';
+    if(i){mark.style.top=y(Math.max(at,from))-1+'px';mark.style.height=Math.max(3,Math.abs(y(at)-y(from))+2)+'px';mark.classList.toggle('up',at>from)}else mark.style.top=y(at)-1+'px'});
+  for(const k of['riv','pos','mar','sea','own','day'])$(k).value=val(k);for(const k of['sun','rad'])$(k).setAttribute('aria-pressed',!!val(k));
+  document.getElementById('cazoo').querySelectorAll('.sw').forEach((b,i)=>b.setAttribute('aria-pressed',i===val('col')));
+  const gap=r.end-r.market;$('say').textContent=r.route>1?'It costs more than it would earn':`${gbp(Math.abs(gap))} ${gap<0?'below':'above'} market`;
+  [...$('route').children].forEach((e,i)=>{e.className=i===r.route?'on':'';e.setAttribute('aria-current',i===r.route)});$('lh').textContent=ROUTE[r.route][0];$('lp').textContent=ROUTE[r.route][1];$('car').classList.toggle('scrap',r.route>1);
+  $('list').textContent=gbp(r.list);total(r.end);
+  for(const h of hot){const l=$('m-'+h);l.classList.add('hot');clearTimeout(l.cool);l.cool=setTimeout(()=>l.classList.remove('hot'),400)}
+}
+function draw(fresh){
+  const roof=car.type==='SUV'?23:36,tune=(x,y,k)=>`<g transform="translate(${x} ${y}) scale(${k})" fill="#222624"><ellipse cx="0" cy="20" rx="6" ry="4.5" transform="rotate(-18 0 20)"/><path d="M4 20V-3C6 3 14 3 14 11C12 7 8 7 6.500 7V20Z"/></g>`,b=BODY[car.type],c=COL[val('col')][1],suv=car.type==='SUV',R=suv?30:27,cy=suv?134:132;
+  const wheel=x=>`<circle cx="${x}" cy="${cy}" r="${R}" fill="#1c1b1f"/><g class="hub"><circle cx="${x}" cy="${cy}" r="${R*.6}" fill="#d5d8db"/>${[0,72,144,216,288].map(a=>`<path d="M${x} ${cy}v${-R*.56}" stroke="#7c8288" stroke-width="5" transform="rotate(${a} ${x} ${cy})"/>`).join('')}<circle cx="${x}" cy="${cy}" r="4" fill="#3b3e43"/></g>`;
+  $('car').innerHTML=`<defs><clipPath id="cb"><path d="${b.b}"/></clipPath></defs><ellipse cx="202" cy="163" rx="188" ry="7" fill="#1b241f" opacity=".2"/>
+  <g class="smoke" fill="#7f8a83" opacity=".55"><circle cx="72" cy="62" r="10"/><circle cx="56" cy="44" r="13"/><circle cx="78" cy="26" r="16"/></g>
+  <g id="ride"><path d="${b.b}" fill="${c}" stroke="#1b1f1d" stroke-width="3" stroke-linejoin="round"/>
+  <g clip-path="url(#cb)"><rect x="0" y="104" width="400" height="40" fill="#000" opacity=".2"/><rect x="0" y="${suv?72:84}" width="400" height="5" fill="#fff" opacity=".45"/><circle cx="96" cy="${cy}" r="${R+7}" fill="#1b1f1d"/><circle cx="310" cy="${cy}" r="${R+7}" fill="#1b1f1d"/></g>
+  <path d="${b.w}" fill="#26323d" stroke="#1b1f1d" stroke-width="2"/><path d="${b.w}" fill="#a9d4ea" opacity=".55" transform="translate(-3 -2)" clip-path="url(#cb)"/>
+  ${val('sun')?`<path d="M194 ${roof}L250 ${roof-11}L252 ${roof-7}L200 ${roof+1}Z" fill="#a9d4ea" stroke="#1b1f1d" stroke-width="2.5" stroke-linejoin="round"/>`:''}${val('rad')?`<g class="notes ${fresh==='rad'?'tune':''}">${tune(92,30,1)}${tune(62,42,.8)}</g>`:''}
+  <path d="M208 ${suv?66:78}V122M${suv?148:140} 118C${suv?136:134} 104 ${suv?124:126} 90 ${suv?120:124} ${suv?66:78}M278 ${suv?66:78}C284 88 276 98 268 108" fill="none" stroke="#1b1f1d" stroke-width="2" opacity=".55"/>
+  <path d="M184 ${suv?84:94}h16M254 ${suv?84:94}h16" stroke="#1b1f1d" stroke-width="4" stroke-linecap="round"/>
+  <path d="M24 ${suv?86:98}q14-6 22 0q-4 10-24 10Z" fill="#fff6cf" stroke="#1b1f1d" stroke-width="2"/><path d="M379 ${suv?84:94}q-12 0-14 8q4 8 17 6Z" fill="#d3202c" stroke="#1b1f1d" stroke-width="2"/>
+  ${wheel(96)}${wheel(310)}
+  ${S.dents.map((d,i)=>`<g class="dent ${fresh==='dent'&&i===S.dents.length-1?'new':''}" transform="translate(${d.x} ${d.y}) rotate(${d.r})" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M-13 -5L-3 1L-8 6L5 3L12 9M-2 -11L2 -3L11 -6" stroke="#fff" stroke-width="5.5"/><path d="M-13 -5L-3 1L-8 6L5 3L12 9M-2 -11L2 -3L11 -6" stroke="#1b1f1d" stroke-width="2.5"/></g>`).join('')}</g>`;
+}
+function facts(on=true){$('name').textContent=on?car.name:'Looking it up';$('facts').textContent=on?`${car.miles.toLocaleString('en-GB')} miles, ${car.fuel}, registered ${car.y}`:'Asking the data provider'}
+const wait=t=>new Promise(r=>setTimeout(r,t)),still=()=>$('car').classList.remove('leave','drive');
+async function look(v){
+  const me=++tok,same=v.replace(/\s/g,'')===S.vrm.replace(/\s/g,''); // a car only drives in when the plate is new
+  still();if(!same){S={...S,vrm:v,dents:[],col:null,sun:null,rad:null,riv:null,pos:null,day:null,mar:null,own:null,sea:null};car=carOf(v)}
+  if(calm.matches){draw();pricing();facts();return}
+  LI.forEach(l=>l.classList.add('wait'));
+  if(!same){facts(false);$('car').classList.add('leave');await wait(450);if(me!==tok)return;still();draw();$('car').classList.add('drive')}
+  pricing();cancelAnimationFrame(tw);const r=sums();$('total').textContent='£ …';$('say').textContent='Working it out';$('list').textContent='£ …';shown=r.market;
+  await wait(same?200:820);if(me!==tok)return;still();facts();
+  for(let n=0;n<N;n++){const l=LI[n];l.classList.remove('wait');l.classList.add('hot');total(r.run[n]);show(MODS[n][0]);await wait(620);l.classList.remove('hot');if(me!==tok)return}
+  show(S.at);pricing()
+}
+const settle=()=>{tok++;still();document.getElementById('cazoo').querySelectorAll('#strip .wait').forEach(l=>l.classList.remove('wait'));facts()};
+const touch=k=>{settle();S.at=k;show(k)};
+function dent(x,y){
+  touch('fix');if(S.dents.length>13)return;const suv=car.type==='SUV',wh=Math.min(Math.hypot(x-96,y-133),Math.hypot(x-310,y-133))<30;
+  const c=wh?95:x>118&&x<338&&y<(suv?64:76)?(y<(suv?34:46)?310:220):x<60?260:x<125?290:x>345?240:180; // wheel, roof, glass, bumper, bonnet, rear, door
+  S.dents.push({x:Math.round(x),y:Math.round(y),r:Math.round(x*7%90),c});draw('dent');pricing('fix');
+}
+$('car').addEventListener('click',e=>{const p=new DOMPoint(e.clientX,e.clientY).matrixTransform($('car').getScreenCTM().inverse());if(p.x>14&&p.x<388&&p.y>20&&p.y<164)dent(p.x,p.y)});
+$('hit').onclick=()=>{const n=S.dents.length;dent([170,240,70,150,362,250,40,200,225,130,296,186,110,268][n%14],[100,104,92,60,100,58,108,112,88,92,72,84,80,112][n%14])};
+$('mend').onclick=()=>{touch('fix');S.dents=[];draw();pricing('fix')};
+document.getElementById('cazoo').querySelectorAll('.sw').forEach(b=>b.onclick=()=>{touch('spec');S.col=+b.dataset.c;draw();pricing('spec')});
+for(const k of['sun','rad'])$(k).onclick=()=>{touch('spec');S[k]=!val(k);draw(k);pricing('spec')};
+for(const k of['riv','pos','mar','own'])$(k).oninput=e=>{touch(k);S[k]=+e.target.value;pricing(k)};
+// demand and days to sell share one curve through this car's starting point: more searches, fewer days
+const PULL=250,keep=(v,lo,hi)=>Math.min(hi,Math.max(lo,v));
+$('sea').oninput=e=>{touch('sea');S.sea=+e.target.value;S.day=keep(Math.round(car.day*Math.exp((car.sea-S.sea)/PULL)),1,120);pricing('sea','day')};
+$('day').oninput=e=>{touch('day');S.day=+e.target.value;S.sea=keep(Math.round((car.sea-PULL*Math.log(S.day/car.day))/5)*5,0,500);pricing('day','sea')};
+LI.forEach((l,i)=>{l.onclick=()=>touch(MODS[i][0]);l.onkeydown=e=>{const d={ArrowRight:1,ArrowLeft:-1}[e.key];if(d){e.preventDefault();const j=(i+d+N)%N;touch(MODS[j][0]);LI[j].focus()}}});
+$('look').onsubmit=e=>{e.preventDefault();const v=$('vrm').value.toUpperCase().replace(/[^A-Z0-9 ]/g,'').trim()||'LN21 CAR';$('vrm').value=v;$('vrm').blur();look(v)};
+
+
+/* ---------- Boot ---------- */
+const boot=d=>{if(d&&d.vrm)S={...S,...d};car=carOf(S.vrm);$('vrm').value=S.vrm;draw();facts();pricing();show(S.at)};
+boot({});
+}
+</script>
+<script>
+{
+const lines = t => t.split('|').map(x => `<span class="s">${x.trim().replace(/ (\S{1,12})$/, '\u00a0$1')}</span>`).join(' ');
+document.getElementById('bacon').querySelectorAll('#bacon-story .lead p,#bacon-wins p,#bacon-try .in>p,#bacon-ways p,#bacon-steps p,.note').forEach(p => p.innerHTML = lines(p.innerHTML));
+const $ = i => document.getElementById(i), gbp = n => '£' + Math.round(n).toLocaleString('en-GB'), calm = matchMedia('(prefers-reduced-motion:reduce)');
+const FRESH = () => ({ v: 5, a: Array(11).fill(null), i: 0, lump: 500, reg: 50, per: 'month', crash: false, open: -1, follow: ['Astrid', 'Theo'], mimic: '', auto: [], buys: [], liked: [], pal: -1, tab: 'mix', co: '', amt: 5, own: false, vis: 1 });
+let S = FRESH();
+const icon = d => `<svg viewBox="0 0 24 24" aria-hidden="true"><path d="${d}"/></svg>`, BACK = icon('M15 5l-7 7 7 7'), DOWN = icon('M5 9l7 7 7-7'), CLOSE = icon('M5 5l14 14M19 5L5 19');
+
+/* ---------- Eleven questions and one step about money. cap = can afford, att = can stomach. Scores run from 0 to 3 ---------- */
+const Q = [
+  ['What is the money for?', 'cap', [['A deposit on a home', 0], ['A year off work', 1], ['A business of my own', 2], ['Life when I am older', 3]]],
+  ['When will you need it?', 'cap', [['Within 3 years', 0, 3], ['In about 5 years', 1, 5], ['In about 10 years', 2, 10], ['In 20 years or more', 3, 20]]],
+  ['How long could you live on your savings?', 'cap', [['Less than a month', 0], ['About 3 months', 1], ['About 6 months', 2], ['Longer than that', 3]]],
+  ['How steady is your income?', 'cap', [['It changes every month', 0], ['It is mostly steady', 2], ['It is very steady', 3]]],
+  ['Do you have expensive debt?', 'cap', [['Yes and it worries me', 0], ['A little on a card', 1], ['No', 3]]],
+  ['Your portfolio falls 20% in a month. What do you do?', 'att', [['Sell all of it', 0], ['Sell some of it', 1], ['Leave it alone', 2], ['Buy more', 3]]],
+  ['Which one would you take?', 'att', [['£100 for certain', 0], ['A 50% chance of £250', 2], ['A 10% chance of £1,500', 3]]],
+  ['How often would you check it?', 'att', [['Every hour', 0], ['Every day', 1], ['Every month', 2], ['I would forget I had it', 3]]],
+  ['How much do you know about investing?', 'att', [['I am new to it', 1], ['I know the basics', 2], ['I could teach a friend', 3]]],
+  ['A friend doubles their money on one company. What do you do?', 'att', [['Buy it too', 3], ['Ask why before I buy', 2], ['Stick to my plan', 1]]],
+  ['What should your money stay away from?', '', [['Nothing in particular', 0, ''], ['Oil', 0, 'oil'], ['Weapons', 0, 'arms'], ['Oil and weapons', 0, 'oil arms']]]];
+const KIND = [['Cash', '#c9d6d3'], ['Bonds', '#f2bcc3'], ['Big firms', '#5ccfc0'], ['Small firms', '#1f423c']]; // one colour for each kind, everywhere in the app
+const YEARLY = [2, 3.5, 6.5, 8], SWING = [.5, 5, 15, 22]; // invented growth and ups and downs, in percent a year
+const TYPE = ['Careful', 'Steady', 'Balanced', 'Bold', 'Fearless'];
+const PALS = [ // name, age, bio, return, mix, buys [company, words, amount or 0 for hidden, when, order], risk, colour, next buy
+  ['Astrid', 29, 'Opening a bakery', 12, [5, 13, 52, 30], [['Loaf Local', 'Every café near me switched to their flour.', 10, '2 hours ago', 1], ['Halden Rail', 'Boring and always busy. I like that.', 25, 'Last week', 6]], .8, '#a9e8df', ['Northline Foods', 'My suppliers all swear by them.', 10]],
+  ['Priya', 33, 'Taking a year off', 4, [24, 50, 22, 4], [['Steady Eddie Bonds', 'I need this money in two years so I am playing it safe.', 5, 'Yesterday', 4], ['Tidewater Utilities', 'People pay the water bill in every kind of year.', 5, 'Last week', 8]], .08, '#f2bcc3', ['Halden Rail', 'Astrid convinced me.', 5]],
+  ['Zoe', 26, 'Learning by doing', -9, [2, 4, 38, 56], [['Moonpool Energy', 'It is down a lot and I still believe in it.', 0, '4 hours ago', 2], ['Pixel Pony Games', 'My little sister will not stop playing it.', 0, 'Last week', 7]], .97, '#bcd6f5', ['Quiet Machines', 'Priya explained it to me over dinner.', 0]],
+  ['Theo', 31, 'Buying a flat', 7, [12, 30, 44, 14], [['Quiet Machines', 'I read the annual report twice first.', 25, '9 hours ago', 3], ['Northline Foods', 'They raised prices and nobody left.', 10, '3 days ago', 5]], .45, '#dfe6a8', ['Tidewater Utilities', 'Something calm to balance the rest.', 10]]];
+const CO = { 'Loaf Local': [42, 6, 3], 'Halden Rail': [118, 2, 2], 'Tidewater Utilities': [29, 1, 2], 'Steady Eddie Bonds': [64, 1, 1], 'Moonpool Energy': [31, -8, 3], 'Pixel Pony Games': [87, 11, 3], 'Quiet Machines': [540, 4, 2], 'Northline Foods': [73, 3, 2] }; // price in pounds, change this month, kind
+
+/* ---------- The risk model ---------- */
+const pick = i => S.a[i] == null ? null : Q[i][2][S.a[i]], done = () => S.i > 11;
+function side(k) { const g = Q.map((q, i) => i).filter(i => Q[i][1] === k && pick(i)); return g.length ? g.reduce((t, i) => t + pick(i)[1], 0) / (3 * g.length) : .5; }
+function model() {
+  const cap = side('cap'), att = side('att'), soon = S.a[1] === 0, low = Math.min(cap, att), own = soon ? Math.min(low, .25) : low; // the lower side wins, and money needed soon has a ceiling
+  const twin = PALS.find(p => p[0] === S.mimic), cash = Math.round(28 - 25 * own), big = Math.round(18 + 34 * own), small = Math.round(3 + 27 * own);
+  return { cap, att, soon, own, mix: twin ? twin[4] : [cash, 100 - cash - big - small, big, small], years: pick(1) ? pick(1)[2] : 10, avoid: pick(10) ? pick(10)[2] : '' };
+}
+const typeOf = r => TYPE[Math.min(4, Math.floor(r * 5))];
+const bar = m => `<div class="mix" aria-hidden="true">${KIND.map((k, i) => `<i style="background:${k[1]};flex:${m[i]} 0 0"></i>`).join('')}</div>`;
+
+/* ---------- Growth: 300 possible futures, always the same dice ---------- */
+let seed = 7; const dice = () => { seed = (seed * 16807) % 2147483647; return seed / 2147483647; };
+const Z = Array.from({ length: 300 }, () => Float32Array.from({ length: 240 }, () => Math.sqrt(-2 * Math.log(dice())) * Math.cos(6.28319 * dice())));
+function futures(m) {
+  const n = m.years * 12, mu = m.mix.reduce((t, w, i) => t + w / 100 * YEARLY[i], 0) / 100, parts = m.mix.map((w, i) => w / 100 * SWING[i] / 100), sum = parts.reduce((a, b) => a + b), sq = parts.reduce((a, b) => a + b * b, 0);
+  const vol = Math.sqrt(.6 * sum * sum + .4 * sq) / Math.sqrt(12), hit = 1 - .4 * (m.mix[2] + m.mix[3]) / 100, at = Math.round(n * .45), step = n > 60 ? 6 : 3, V = new Float64Array(300).fill(S.lump), out = [[0, S.lump, S.lump, S.lump, S.lump]];
+  let put = S.lump;
+  for (let t = 1; t <= n; t++) {
+    const add = S.per === 'month' ? S.reg : t % 12 === 1 ? S.reg : 0; put += add;
+    for (let k = 0; k < 300; k++) { V[k] = (V[k] + add) * Math.max(.3, 1 + mu / 12 + vol * Z[k][t - 1]); if (S.crash && t === at) V[k] *= hit; }
+    if (t % step === 0 || t === n) { const s = Float64Array.from(V).sort(); out.push([t, s[30], s[150], s[270], put]); }
+  }
+  return { out, n, at };
+}
+const face = (p, tag = 'span') => `<${tag} class="face" style="--f:${p[7]}" aria-hidden="true">${p[0][0]}</${tag}>`;
+const buysOf = p => [...(S.auto.includes(p[0]) ? [[p, p[8], true]] : []), ...p[5].map(t => [p, t, false])];
+function you() {
+  const m = model(), { out, n, at } = futures(m), e = out.at(-1), top = Math.max(e[3], e[4], 1) * 1.04, x = t => 320 * t / n, y = v => 130 - 126 * v / top, more = e[2] - e[4];
+  const line = i => 'M' + out.map(o => `${x(o[0]).toFixed(1)} ${y(o[i]).toFixed(1)}`).join('L'), st = 'fill="none" vector-effect="non-scaling-stroke" stroke-linejoin="round" stroke-linecap="round"';
+  $('fan').innerHTML = `<path d="${line(3)}L${out.slice().reverse().map(o => `${x(o[0]).toFixed(1)} ${y(o[1]).toFixed(1)}`).join('L')}Z" fill="#d9f5f1"/><path ${st} d="${line(4)}" stroke="#8aa09b" stroke-width="2" stroke-dasharray="1 6"/><path ${st} d="${line(2)}" stroke="#127265" stroke-width="3.5"/>${S.crash ? `<path ${st} d="M${x(at)} 0V130" stroke="#e59aa4" stroke-width="2"/>` : ''}`;
+  $('kind').textContent = S.mimic ? `Using ${S.mimic}’s mix` : done() ? `${typeOf(m.own)} investor` : 'Preview';
+  $('when').textContent = `In ${m.years} years you could have`; $('could').textContent = gbp(e[2]); $('gain').textContent = `${gbp(Math.abs(more))} ${more < 0 ? 'less' : 'more'} than you put in`; $('bacon-end').textContent = `Year ${m.years}`;
+  $('ends').innerHTML = [['You put in', e[4]], ['Bad run', e[1]], ['Good run', e[3]]].map(r => `<li>${r[0]}<b>${gbp(r[1])}</b></li>`).join(''); $('crash').setAttribute('aria-checked', S.crash);
+  const no = { oil: 'oil', arms: 'weapons', 'oil arms': 'oil or weapons' }[m.avoid];
+  $('fit').innerHTML = lines((S.mimic ? `This is ${S.mimic}’s split.` : done() ? `This split fits a ${typeOf(m.own).toLowerCase()} investor.` : 'Answer the questions to make this yours.') + (no && done() && !S.mimic ? ` It leaves out ${no}.` : ' Tap a colour to see which friends own it.'));
+  $('mix').innerHTML = bar(m.mix) + KIND.map((k, i) => {
+    const own = PALS.flatMap(buysOf).filter(b => CO[b[1][0]][2] === i), who = [...new Set(own.map(b => b[0]))], open = S.open === i && own.length, inner = `<i style="background:${k[1]}"></i><span>${k[0]}</span><span class="stack">${who.map(p => face(p)).join('')}</span><b>${m.mix[i]}%</b>${DOWN}`;
+    return (own.length ? `<button class="kind" type="button" data-o="${i}" aria-expanded="${!!open}" aria-label="${k[0]} ${m.mix[i]}%, owned by ${who.map(p => p[0]).join(', ')}">${inner}</button>` : `<div class="kind">${inner}</div>`) + (open ? `<ul class="own">${own.map(b => `<li>${face(b[0])}<span>${b[0][0]} owns ${b[1][0]}</span></li>`).join('')}</ul>` : '');
+  }).join('');
+  $('mine').innerHTML = S.buys.map(b => `<li class="post ${b.hot ? 'new' : ''}">${tile(b.co, 44)}<p><b>${b.co}</b></p><b style="grid-row:span 2">£${b.amt}</b><p class="t">${b.by ? `Copied from ${b.by}` : ['Friends see the amount', 'Friends see the company', 'Only you can see this'][b.vis]}</p></li>`).join('') || '<li class="t" style="padding-top:6px">Nothing yet. Your first slice will show up here.</li>';
+}
+const LOGO = {
+  'Loaf Local': '<path d="M5 20V12.5C2.5 11.5 2.5 6 8 6H16C21.5 6 21.5 11.5 19 12.5V20Z"/><path class="cut" d="M9.5 10L8 14M13.5 10L12 14"/>',
+  'Halden Rail': '<path class="ln" d="M9 3L5 21M15 3L19 21M8 8H16M7 13H17M6 18H18"/>',
+  'Tidewater Utilities': '<path d="M12 2.5C16 8 19 11 19 15A7 7 0 0 1 5 15C5 11 8 8 12 2.5Z"/><path class="cut" d="M8.5 15.5C10 14 11 17 12.5 15.5S15 14.5 15.5 15"/>',
+  'Steady Eddie Bonds': '<path d="M3 14A8 7.5 0 0 1 17 14Z"/><circle cx="19" cy="12.5" r="2.6"/><path d="M5 15H8V19H5zM12 15H15V19H12z"/>',
+  'Moonpool Energy': '<path d="M14 3A9 9 0 1 0 21 14.5A7.5 7.5 0 0 1 14 3Z"/>',
+  'Pixel Pony Games': '<path d="M5 3H9V6H14V9H17V13H11V21H5zM17 13H20V9H17z"/><path class="cut" d="M10 9.5H12"/>',
+  'Quiet Machines': '<circle cx="12" cy="12" r="9"/><path class="cut" d="M8 12H16"/>',
+  'Northline Foods': '<path d="M12 22C7 17 7 12 12 9C17 12 17 17 12 22Z"/><path class="ln" d="M12 8V2.5M12 7L7.5 3.5M12 7L16.5 3.5"/>' };
+const tile = (co, s = 48) => { const k = CO[co][2]; return `<span class="tile face" style="background:${KIND[k][1]};width:${s}px;height:${s}px;border-radius:${Math.round(s * .3)}px;color:${k === 3 ? '#fff' : 'inherit'};--on:${KIND[k][1]}" aria-hidden="true"><svg viewBox="0 0 24 24">${LOGO[co]}</svg></span>`; };
+$('mix').onclick = e => { const b = e.target.closest('button'); if (!b) return; S.open = S.open === +b.dataset.o ? -1 : +b.dataset.o; you(); $('mix').querySelector(`[data-o="${b.dataset.o}"]`).focus({ preventScroll: true }); };
+$('crash').onclick = () => { S.crash = !S.crash; you(); };
+
+/* ---------- Risk ---------- */
+function ask(focus) {
+  const m = model(), end = done(), step = Math.min(S.i, 11);
+  const bar = `<div class="prog"><button class="ico" type="button" data-k="back" aria-label="Back" ${S.i ? '' : 'disabled'}>${BACK}</button><span><i style="width:${(step + (end ? 1 : 0)) / 12 * 100 + 4}%"></i></span><b>${end ? '' : `${step + 1}/12`}</b></div>`;
+  let h;
+  if (S.i < 11) h = `<h3 id="q" tabindex="-1">${Q[S.i][0]}</h3><div id="opts">${Q[S.i][2].map((o, i) => `<button type="button" data-a="${i}" aria-pressed="${S.a[S.i] === i}">${o[0]}</button>`).join('')}</div><div class="foot"><button class="txt" type="button" data-k="fill">Answer for me</button></div>`;
+  else if (!end) h = `<h3 id="q" tabindex="-1">How much do you want to invest?</h3><div id="money"><div class="field"><label for="lump">To start with</label><div>£<input id="lump" type="number" inputmode="numeric" min="0" max="1000000" value="${S.lump}"></div></div><div class="field"><label for="reg">And then</label><div>£<input id="reg" type="number" inputmode="numeric" min="0" max="100000" value="${S.reg}"></div><div class="seg" style="display:grid;letter-spacing:0" role="group" aria-label="How often"><button type="button" data-p="month" aria-pressed="${S.per === 'month'}">Every month</button><button type="button" data-p="year" aria-pressed="${S.per === 'year'}">Every year</button></div></div></div><div class="foot"><button class="btn go" type="button" data-k="end">Show me my portfolio</button></div>`;
+  else h = `<div class="res"><p>You are a</p><h3 id="q" tabindex="-1" style="margin:4px 0 14px">${typeOf(m.own)} investor</h3><p>${lines(S.a[4] === 0 ? 'Your debt probably costs more than you would earn here. Paying it off comes first.' : m.soon ? 'You need the money soon so we keep the risk low.' : m.own > .8 ? 'You can afford a lot of risk and you can stomach it.' : `What you can ${m.cap <= m.att ? 'afford' : 'stomach'} sets the limit. We always go with the lower of the two.`)}</p></div><div class="lim"><div>What you can afford to risk<span><i style="width:${6 + 94 * m.cap}%"></i></span></div><div>What you can stomach<span><i style="width:${6 + 94 * m.att}%"></i></span></div></div><div class="foot"><button class="btn go" type="button" data-k="go">See my portfolio</button><button class="txt" type="button" data-k="over">Start over</button></div>`;
+  $('risk').innerHTML = bar + h; $('risk').scrollTop = 0; if (focus) $('q').focus({ preventScroll: true });
+}
+let hop = 0;
+$('risk').onclick = e => {
+  const b = e.target.closest('button'); if (!b) return; const d = b.dataset; clearTimeout(hop);
+  if (d.a) { S.a[S.i] = +d.a; for (const k of $('opts').children) k.setAttribute('aria-pressed', k === b); you(); hop = setTimeout(() => { S.i++; ask(true); }, 260); }
+  if (d.p) { S.per = d.p; b.parentNode.querySelectorAll('button').forEach(k => k.setAttribute('aria-pressed', k === b)); you(); }
+  if (d.k === 'back') { S.i = S.i > 11 ? 11 : S.i - 1; ask(true); you(); }
+  if (d.k === 'fill') { S.a = [2, 2, 2, 1, 2, 2, 1, 2, 1, 1, 1].map((x, i) => S.a[i] ?? x); S.i = 11; ask(true); you(); }
+  if (d.k === 'end') { const n = S.a.indexOf(null); S.i = n < 0 ? 12 : n; S.mimic = ''; ask(true); you(); social(); if (n < 0) land(); }
+  if (d.k === 'go') land();
+  if (d.k === 'over') { S = FRESH(); shut(); ask(true); you(); social(); }
+};
+const land = () => { show(1); $('you').scrollTo({ top: 0, behavior: calm.matches ? 'auto' : 'smooth' }); };
+$('risk').oninput = e => { const max = +e.target.max; let n = Math.max(0, Math.floor(+e.target.value || 0)); if (n > max) e.target.value = n = max; S[e.target.id] = n; you(); };
+
+/* ---------- Friends ---------- */
+let hot = '';
+const LIKES = { 'Loaf Local': 14, 'Halden Rail': 31, 'Steady Eddie Bonds': 9, 'Tidewater Utilities': 12, 'Moonpool Energy': 22, 'Pixel Pony Games': 47, 'Quiet Machines': 18, 'Northline Foods': 26 };
+const SHORT = { '2 hours ago': '2h', '4 hours ago': '4h', '9 hours ago': '9h', Yesterday: '1d', '3 days ago': '3d', 'Last week': '1w' };
+const HEART = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.5C5 15.5 2.8 12.3 2.8 8.7A4.9 4.9 0 0 1 12 6.4A4.9 4.9 0 0 1 21.2 8.7C21.2 12.3 19 15.5 12 20.5Z"/></svg>';
+const trade = (co, amt, end) => `<div class="trade">${tile(co, 40)}<p><b>${co}</b><span class="t">${amt ? `Bought £${amt}` : 'Bought a slice'}</span></p>${end}</div>`;
+const post = ([p, t, copied], solo) => { const id = p[0] + t[0], on = S.liked.includes(id);
+  return `<li class="tw ${solo ? 'solo' : ''} ${hot === id ? 'new' : ''}">${solo ? '' : `<button class="f" type="button" data-f="${p[0]}" aria-label="Open ${p[0]}’s profile">${face(p)}</button>`}<div><div class="by"><p>${solo ? '' : `<b>${p[0]}</b> `}<span class="t">${copied ? 'Just now' : SHORT[t[3]] + (solo ? ' ago' : '')}</span></p><button class="like" type="button" data-l="${id}" aria-pressed="${on}" aria-label="Like">${HEART}<span>${(copied ? 0 : LIKES[t[0]]) + on}</span></button></div><p class="say">${t[1]}</p>${trade(t[0], t[2], copied ? '<span class="t">You got £5</span>' : `<button class="buy" type="button" data-c="${t[0]}" aria-label="Buy ${t[0]}">Buy</button>`)}</div></li>`; };
+function social() {
+  $('row').innerHTML = PALS.map(p => `<button type="button" data-f="${p[0]}"><span style="--r:${S.follow.includes(p[0]) ? 'var(--teal)' : 'var(--line)'}">${face(p)}</span>${p[0]}</button>`).join('');
+  const rows = PALS.filter(p => S.follow.includes(p[0])).flatMap(buysOf).sort((a, b) => (a[2] ? 0 : a[1][4]) - (b[2] ? 0 : b[1][4]));
+  $('feed').innerHTML = S.buys.filter(b => !b.by && b.vis < 2).map(b => `<li class="tw ${b.hot ? 'new' : ''}"><span class="face" style="--f:var(--pink)" aria-hidden="true">Y</span><div><div class="by"><p><b>You</b> <span class="t">Just now</span></p></div>${trade(b.co, b.vis ? 0 : b.amt, '')}</div></li>`).join('') + (rows.map(r => post(r)).join('') || '<li class="t">Follow a friend to see what they buy.</li>');
+  const p = PALS[S.pal]; $('home').hidden = !!p; $('prof').hidden = !p; if (!p) return;
+  const [n] = p, on = S.follow.includes(n), m = model(), mix = S.tab === 'mix', twin = S.mimic === n;
+  $('prof').innerHTML = `<button class="ico" type="button" data-k="home" aria-label="Back to friends">${BACK}</button><div class="top">${face(p)}<div><h3>${n}</h3><p class="t">${p[2]}</p></div><button class="fol" type="button" data-k="follow" aria-pressed="${on}">${on ? 'Following' : 'Follow'}</button></div>
+    <div class="seg" role="group" aria-label="Show"><button type="button" data-t="mix" aria-pressed="${mix}">Portfolio</button><button type="button" data-t="buys" aria-pressed="${!mix}">Buys</button></div>`
+    + (mix ? `<p class="lbl">This year</p><p style="font-size:36px;font-weight:700;letter-spacing:-.04em;line-height:1.1">${p[3] < 0 ? 'Down' : 'Up'} ${Math.abs(p[3])}%</p>${bar(p[4])}${KIND.map((k, i) => `<div class="kind"><i style="background:${k[1]}"></i><span>${k[0]}</span><span></span><b>${p[4][i]}%</b></div>`).join('')}<button class="sw" style="margin-top:12px" type="button" role="switch" data-k="mimic" aria-checked="${twin}"><span>Use this mix<small>Your portfolio copies this split</small></span><i></i></button>${twin && p[6] > m.own + .12 ? `<p id="warn" role="status">${lines(done() ? `${n} takes more risk than your answers say you are comfortable with.` : `${n} takes a lot of risk. Answer the questions first to see if it suits you.`)}</p>` : ''}`
+    : `<button class="sw" style="margin:14px 0 8px" type="button" role="switch" data-k="auto" aria-checked="${S.auto.includes(n)}"><span>Copy the next buys<small>You buy £5 each time ${n} buys</small></span><i></i></button><ul>${buysOf(p).map(r => post(r, true)).join('')}</ul>`);
+}
+const wait = n => new Promise(ok => setTimeout(ok, n));
+$('fr').onclick = async e => {
+  const b = e.target.closest('button'); if (!b) return; const d = b.dataset, p = PALS[S.pal]; hot = '';
+  if (d.f) { S.pal = PALS.findIndex(q => q[0] === d.f); S.tab = 'mix'; social(); $('fr').scrollTop = 0; return $('prof').firstElementChild.focus({ preventScroll: true }); }
+  if (d.l) { S.liked = S.liked.includes(d.l) ? S.liked.filter(x => x !== d.l) : [...S.liked, d.l]; social(); return $(S.pal < 0 ? 'feed' : 'prof').querySelector(`[data-l="${d.l}"]`).focus({ preventScroll: true }); }
+  if (d.c) { S.co = d.c; S.own = false; return sheet(true); }
+  if (d.k === 'home') { S.pal = -1; social(); $('fr').scrollTop = 0; return $('row').querySelector(`[data-f=${p[0]}]`).focus({ preventScroll: true }); }
+  if (d.t) { S.tab = d.t; social(); return $('prof').querySelector(`[data-t=${d.t}]`).focus({ preventScroll: true }); }
+  const n = p[0], flip = l => l.includes(n) ? l.filter(x => x !== n) : [...l, n];
+  if (d.k === 'follow') S.follow = flip(S.follow);
+  if (d.k === 'mimic') S.mimic = S.mimic === n ? '' : n;
+  if (d.k === 'auto') {
+    if (S.auto.includes(n)) { S.buys = S.buys.filter(x => x.by !== n); S.auto = flip(S.auto); }
+    else { b.setAttribute('aria-checked', true); b.disabled = true; await wait(800); if (S.auto.includes(n)) return; S.auto = flip(S.auto); S.buys = [{ co: p[8][0], amt: 5, vis: 2, by: n, hot: 1 }, ...S.buys.map(x => ({ ...x, hot: 0 }))]; hot = n + p[8][0]; }
+  }
+  social(); you(); if (PALS[S.pal]?.[0] === n) $('prof').querySelector(`[data-k=${d.k}]`)?.focus({ preventScroll: true });
+};
+
+/* ---------- Buying: pick an amount, slide, and choose who sees it ---------- */
+let from = null;
+const says = () => { const s = S.amt / CO[S.co][0] * 100; return lines(`One share costs £${CO[S.co][0]}. £${S.amt} gets you ${s.toFixed(s < 10 ? 1 : 0)}% of it.`); };
+function chart(co) { let h = 7; for (const c of co) h = (h * 31 + c.charCodeAt(0)) % 9973; const up = CO[co][1], p = []; for (let i = 0; i < 26; i++) { h = (h * 137 + 71) % 9973; p.push(`${(i * 12.8).toFixed(1)} ${(42 - up * 2.6 * (i / 25 - .5) * 2 + (h / 9973 - .5) * 20 * (i < 25)).toFixed(1)}`); } const c = up < 0 ? '#b8505f' : '#127265'; return `<svg class="line" viewBox="0 0 320 84" preserveAspectRatio="none" aria-hidden="true"><path d="M${p.join('L')}V84H0Z" fill="${up < 0 ? '#fbe6e8' : '#d9f5f1'}"/><path fill="none" vector-effect="non-scaling-stroke" stroke="${c}" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" d="M${p.join('L')}"/></svg>`; }
+function sheet(open) {
+  if (open) { from = S.co; $('sheet').hidden = $('shade').hidden = false; $('fr').inert = true; }
+  const [price, up, k] = CO[S.co];
+  $('sheet').innerHTML = S.own
+    ? `<div><h3>${S.buys.some(b => !b.by) ? 'You did it again' : 'You’re an investor'}</h3><p class="t" style="font-size:16px">You own £${S.amt} of ${S.co}.</p></div><fieldset><legend>What can your friends see?</legend>${['The company and the amount', 'Only the company', 'Nothing at all'].map((t, i) => `<label>${t}<input type="radio" name="vis" value="${i}" ${i === S.vis ? 'checked' : ''}></label>`).join('')}</fieldset><button class="btn go" type="button" id="post">${S.vis === 2 ? 'Keep it private' : 'Post it'}</button>`
+    : `<div class="top">${tile(S.co)}<div><h3>${S.co}</h3><p class="t">${KIND[k][0]}, ${up < 0 ? 'down' : 'up'} ${Math.abs(up)}% this month</p></div><button class="ico" type="button" data-x aria-label="Close">${CLOSE}</button></div>${chart(S.co)}<div id="amt" role="group" aria-label="How much?">${[1, 5, 10, 25].map(a => `<button type="button" data-a="${a}" aria-pressed="${a === S.amt}">£${a}</button>`).join('')}</div><p class="t" id="get" aria-live="polite">${says()}</p><div class="swipe" id="track"><span aria-hidden="true">Slide to buy</span><input id="swipe" type="range" min="0" max="100" value="0" aria-label="Slide to buy"></div>`;
+  if (!S.own) swipe(); if (open || S.own) $('sheet').focus({ preventScroll: true });
+}
+function shut() { $('sheet').hidden = $('shade').hidden = true; $('fr').inert = false; S.own = false; }
+const leave = () => { shut(); $('fr').querySelector(`${S.pal < 0 ? '#feed' : '#prof'} [data-c="${from}"]`)?.focus({ preventScroll: true }); };
+const save = () => { hot = ''; S.buys = [{ co: S.co, amt: S.amt, vis: S.vis, hot: 1 }, ...S.buys.map(x => ({ ...x, hot: 0 }))]; social(); leave(); you(); show(1); $('you').scrollTo({ top: $('mh').offsetTop - 260, behavior: calm.matches ? 'auto' : 'smooth' }); };
+$('shade').onclick = () => { if (!S.own) leave(); };
+$('sheet').onkeydown = e => { if (e.key === 'Escape' && !S.own) leave(); };
+$('sheet').onclick = e => { const b = e.target.closest('button'); if (!b) return; if ('x' in b.dataset) return leave(); if (b.id === 'post') return save(); if (b.dataset.a) { S.amt = +b.dataset.a; for (const k of $('amt').children) k.setAttribute('aria-pressed', k === b); $('get').innerHTML = says(); } };
+$('sheet').onchange = e => { if (e.target.name === 'vis') { S.vis = +e.target.value; $('post').textContent = S.vis === 2 ? 'Keep it private' : 'Post it'; } };
+function swipe() { // drag it all the way or it rolls back
+  const sw = $('swipe'), track = v => $('track').style.setProperty('--x', v / 100); let raf = 0;
+  const home = () => { sw.value = sw.value * .78 - .5; track(+sw.value); if (+sw.value > 0) raf = requestAnimationFrame(home); }, buy = () => { S.own = true; sheet(); };
+  sw.onpointerdown = e => { cancelAnimationFrame(raf); const b = sw.getBoundingClientRect(); if (e.clientX - b.left > 74 + (b.width - 64) * sw.value / 100) e.preventDefault(); };
+  sw.oninput = () => track(+sw.value); sw.onchange = () => +sw.value < 92 ? home() : buy();
+  sw.onkeydown = e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); buy(); } };
+}
+
+/* ---------- On a phone one screen shows at a time ---------- */
+const NAV = [...$('nav').children];
+function show(i, focus) { NAV.forEach((t, k) => { t.setAttribute('aria-selected', k === i); t.tabIndex = k === i ? 0 : -1; $('p' + k).classList.toggle('now', k === i); }); if (focus) NAV[i].focus({ preventScroll: true }); }
+NAV.forEach((t, i) => { t.onclick = () => show(i); t.onkeydown = e => { const d = { ArrowRight: 1, ArrowLeft: 2 }[e.key]; if (d) { e.preventDefault(); show((i + d) % 3, true); } }; });
+show(0);
+const boot = d => { if (d && d.v === 5) S = { ...S, ...d, own: false }; ask(); you(); social(); };
+boot({});
+}
+</script>
+<!-- ========== MOVING BETWEEN THE PAGES ========== -->
+<script>
+{
+// #cazoo and #bacon are pages of their own. Every other # belongs to the homepage
+const $ = i => document.getElementById(i), VIEWS = { site: ['linemilielassen', ''], cazoo: ['Cazoo purchasing system', '#bfd2c4'], bacon: ['Bacon', '#fff'] };
+let now = 'site', kept = 0, clicked = false;
+const jump = y => scrollTo({ top: y, behavior: 'instant' });
+function go() {
+  const id = location.hash.slice(1), to = id === 'cazoo' || id === 'bacon' ? id : 'site', was = now;
+  if (to === was) { clicked = false; return; }
+  if (was === 'site') kept = y0;
+  now = to; for (const v in VIEWS) $(v).hidden = v !== to;
+  document.title = VIEWS[to][0]; document.body.style.background = VIEWS[to][1];
+  // The back button returns to where you were. A link goes where it says
+  if (to !== 'site') jump(0); else if (clicked && $(id)) jump(id === 'top' ? 0 : $(id).getBoundingClientRect().top + scrollY); else jump(kept);
+  clicked = false; dispatchEvent(new Event('resize'));
+}
+let y0 = 0; const note = () => { if (now === 'site') y0 = scrollY; };
+document.addEventListener('click', e => { const a = e.target.closest('a[href^="#"]'); if (a) { clicked = true; note(); setTimeout(() => clicked = false, 600); } }, true);
+addEventListener('scroll', note, { passive: true });
+addEventListener('hashchange', go); go();
 }
 </script>
 </body>
