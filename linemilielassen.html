@@ -122,11 +122,11 @@ html{scroll-padding-top:56px}#site .nav.moved{padding-block:8px;background-color
 
 <style>
 #site #what{background:var(--pink)}
-#site #what .head{padding-block:clamp(56px,8vw,120px) clamp(28px,4vw,56px);display:grid;gap:clamp(22px,2.6vw,38px)}
+#site #what .head{padding-block:clamp(26px,2.3vw,44px) clamp(24px,2.8vw,48px);display:grid;gap:clamp(16px,2vw,34px)}
 #site #what .shout{font-size:min(9.1vw,136px)}
 #site #what .head p{margin:0;font-size:clamp(18px,1.75vw,24px);line-height:1.45}#site .c{display:inline-block;white-space:nowrap}
 #site .worlds{display:grid}
-@media(min-width:860px){#site .worlds{grid-template-columns:repeat(2,minmax(0,1fr))}#site .world{min-height:min(76vh,640px);padding:40px}#site .world h3{font-size:clamp(38px,4.6vw,70px)}#site .world p{font-size:20px}#site .world .art{width:min(60%,480px);right:-7%;bottom:-16%}}
+@media(min-width:860px){#site .worlds{grid-template-columns:repeat(2,minmax(0,1fr))}#site .world{min-height:min(76vh,640px);padding:40px}#site .world h3{font-size:clamp(38px,4.6vw,70px)}#site .world p{font-size:20px}#site .world .art{width:min(60%,480px,60vh - 100px);right:-7%;bottom:-16%}}
 </style>
 <main>
 <style>
@@ -154,7 +154,7 @@ html{scroll-padding-top:56px}#site .nav.moved{padding-block:8px;background-color
 </section>
 
 <style>
-#site #how{background:var(--sky);padding-block:clamp(56px,8vw,120px)}
+#site #how{background:var(--sky);padding-block:clamp(26px,2.3vw,44px) clamp(48px,6vw,96px)}
 #site #beliefs{margin:0;padding:0;list-style:none}
 #site #beliefs li{display:grid;grid-template-columns:minmax(0,1fr);gap:30px 5vw;padding-top:clamp(44px,5.2vw,84px);border-bottom:4px solid var(--deep)}
 #site #beliefs h3{margin:0 0 clamp(14px,1.4vw,22px);font-size:clamp(42px,6vw,96px);line-height:.96;font-weight:900;letter-spacing:-.04em}
@@ -215,6 +215,10 @@ html{scroll-padding-top:56px}#site .nav.moved{padding-block:8px;background-color
 @media(min-width:760px){#site #off{grid-template-columns:repeat(6,max-content);column-gap:clamp(22px,2.6vw,40px)}}
 #site #off{margin-top:20px}#site #who .aside{margin-top:8px;font-size:clamp(17px,1.4vw,20px);line-height:1.45;text-wrap:balance}
 @media(min-width:980px){#site #who .shout{font-size:min(5.2vw,108px)}#site #who .top{grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);align-items:center}#site #record{width:min(40vw,560px);margin-block:-4vw;margin-right:-13vw}}
+/* Laptops: the whole section fits in the window, hobbies included */
+@media(min-width:980px){#site #who{position:relative;min-height:calc(100svh - 55px);box-sizing:border-box;display:flex;flex-direction:column;padding-block:clamp(24px,2.3vw,44px) clamp(20px,2vw,40px)}
+#site #who .copy{font-size:clamp(17px,min(1.95vw,3.1svh),29px);margin-top:clamp(16px,3svh,34px);line-height:1.42;gap:.6em}#site #who .shout{font-size:min(6.6vw,10.2svh,124px)}#site #who .top{display:block}#site #who h3{margin-top:auto;padding-top:clamp(16px,3svh,36px);font-size:clamp(22px,min(2.6vw,3.8svh),38px)}#site #who .aside{font-size:clamp(16px,min(1.6vw,2.6svh),24px)}#site #off{margin:14px 0 auto}#site #off svg{width:clamp(66px,min(7.6vw,11.2svh),104px)}
+#site #record{position:absolute;right:-9.6vw;top:50%;transform:translateY(-50%);width:min(43vw,82svh);margin:0}}
 </style>
 <section id="who" class="pad">
   <div class="top">
